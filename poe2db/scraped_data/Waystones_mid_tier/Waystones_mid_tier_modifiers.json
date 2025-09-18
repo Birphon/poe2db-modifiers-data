@@ -1,0 +1,1355 @@
+{
+  "metadata": {
+    "scrapedAt": "2025-09-18T10:36:17.594Z",
+    "totalRecords": 56,
+    "license": "CC BY-NC-SA 3.0",
+    "source": "poe2db.tw",
+    "page": "Waystones_mid_tier"
+  },
+  "modifiers": [
+    {
+      "modalId": "collapseOnenormal1MapMonsterAdditionalPacks",
+      "modalType": "normal",
+      "family": "MapMonsterAdditionalPacks",
+      "modifierName": "Hallowed",
+      "levelRequirement": 1,
+      "valueRange": "9–11",
+      "modifierEffect": "01 Area contains  additional packs of Undead10% increased Rarity of Items found in this Area10% increased Waystones found in Area",
+      "fullDescription": "01 Area contains (9–11) additional packs of Undead10% increased Rarity of Items found in this Area10% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMonsterAdditionalPacks",
+      "modalType": "normal",
+      "family": "MapMonsterAdditionalPacks",
+      "modifierName": "Beastly",
+      "levelRequirement": 1,
+      "valueRange": "9–11",
+      "modifierEffect": "01 Area contains  additional packs of Beasts5% increased Pack size10% increased Waystones found in Area",
+      "fullDescription": "01 Area contains (9–11) additional packs of Beasts5% increased Pack size10% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMonsterAdditionalPacks",
+      "modalType": "normal",
+      "family": "MapMonsterAdditionalPacks",
+      "modifierName": "Rusted",
+      "levelRequirement": 1,
+      "valueRange": "9–11",
+      "modifierEffect": "01 Area contains  additional packs of Ezomyte Monsters5% increased Pack size10% increased Waystones found in Area",
+      "fullDescription": "01 Area contains (9–11) additional packs of Ezomyte Monsters5% increased Pack size10% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMonsterAdditionalPacks",
+      "modalType": "normal",
+      "family": "MapMonsterAdditionalPacks",
+      "modifierName": "Faridun's",
+      "levelRequirement": 1,
+      "valueRange": "9–11",
+      "modifierEffect": "01 Area contains  additional packs of Faridun Monsters10% increased Rarity of Items found in this Area10% increased Waystones found in Area",
+      "fullDescription": "01 Area contains (9–11) additional packs of Faridun Monsters10% increased Rarity of Items found in this Area10% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMonsterAdditionalPacks",
+      "modalType": "normal",
+      "family": "MapMonsterAdditionalPacks",
+      "modifierName": "Sacrificial",
+      "levelRequirement": 1,
+      "valueRange": "9–11",
+      "modifierEffect": "01 Area contains  additional packs of Vaal Monsters18% increased Magic Monsters10% increased Waystones found in Area",
+      "fullDescription": "01 Area contains (9–11) additional packs of Vaal Monsters18% increased Magic Monsters10% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMonsterAdditionalPacks",
+      "modalType": "normal",
+      "family": "MapMonsterAdditionalPacks",
+      "modifierName": "Baron's",
+      "levelRequirement": 1,
+      "valueRange": "9–11",
+      "modifierEffect": "01 Area contains  additional packs of Iron Guards13% increased number of Rare Monsters10% increased Waystones found in Area",
+      "fullDescription": "01 Area contains (9–11) additional packs of Iron Guards13% increased number of Rare Monsters10% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMonsterAdditionalPacks",
+      "modalType": "normal",
+      "family": "MapMonsterAdditionalPacks",
+      "modifierName": "Perennial's",
+      "levelRequirement": 1,
+      "valueRange": "9–11",
+      "modifierEffect": "01 Area contains  additional packs of Plagued Monsters10% increased Rarity of Items found in this Area10% increased Waystones found in Area",
+      "fullDescription": "01 Area contains (9–11) additional packs of Plagued Monsters10% increased Rarity of Items found in this Area10% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMonsterAdditionalPacks",
+      "modalType": "normal",
+      "family": "MapMonsterAdditionalPacks",
+      "modifierName": "Doryani's",
+      "levelRequirement": 1,
+      "valueRange": "9–11",
+      "modifierEffect": "01 Area contains  additional packs of Transcended Monsters13% increased number of Rare Monsters10% increased Waystones found in Area",
+      "fullDescription": "01 Area contains (9–11) additional packs of Transcended Monsters13% increased number of Rare Monsters10% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMonsterAdditionalPacks",
+      "modalType": "normal",
+      "family": "MapMonsterAdditionalPacks",
+      "modifierName": "Brambled",
+      "levelRequirement": 1,
+      "valueRange": "9–11",
+      "modifierEffect": "01 Area contains  additional packs of Bramble Monsters5% increased Pack size10% increased Waystones found in Area",
+      "fullDescription": "01 Area contains (9–11) additional packs of Bramble Monsters5% increased Pack size10% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMonsterFireDamage",
+      "modalType": "normal",
+      "family": "MapMonsterFireDamage",
+      "modifierName": "Infernal",
+      "levelRequirement": 1,
+      "valueRange": "21–25",
+      "modifierEffect": "01 28% increased Magic MonstersMonsters deal % of Damage as Extra Fire15% increased Waystones found in Area",
+      "fullDescription": "01 28% increased Magic MonstersMonsters deal (21–25)% of Damage as Extra Fire15% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMonsterColdDamage",
+      "modalType": "normal",
+      "family": "MapMonsterColdDamage",
+      "modifierName": "Frostbitten",
+      "levelRequirement": 1,
+      "valueRange": "21–25",
+      "modifierEffect": "01 Monsters deal % of Damage as Extra Cold22% increased Rarity of Items found in this Area15% increased Waystones found in Area",
+      "fullDescription": "01 Monsters deal (21–25)% of Damage as Extra Cold22% increased Rarity of Items found in this Area15% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMonsterLightningDamage",
+      "modalType": "normal",
+      "family": "MapMonsterLightningDamage",
+      "modifierName": "Thunderous",
+      "levelRequirement": 1,
+      "valueRange": "21–25",
+      "modifierEffect": "01 Monsters deal % of Damage as Extra Lightning10% increased Pack size15% increased Waystones found in Area",
+      "fullDescription": "01 Monsters deal (21–25)% of Damage as Extra Lightning10% increased Pack size15% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMonsterDamage",
+      "modalType": "normal",
+      "family": "MapMonsterDamage",
+      "modifierName": "Painful",
+      "levelRequirement": 1,
+      "valueRange": "21–25",
+      "modifierEffect": "01 28% increased number of Rare Monsters% increased Monster Damage20% increased Waystones found in Area",
+      "fullDescription": "01 28% increased number of Rare Monsters(21–25)% increased Monster Damage20% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapMonsterFast",
+      "modalType": "normal",
+      "family": "MapMonsterFast",
+      "modifierName": "of Fleeting",
+      "levelRequirement": 1,
+      "valueRange": "16–20",
+      "modifierEffect": "01 % increased Monster Attack Speed(16–20)% increased Monster Movement Speed(16–20)% increased Monster Cast Speed12% increased Pack size25% increased Waystones found in Area",
+      "fullDescription": "01 (16–20)% increased Monster Attack Speed(16–20)% increased Monster Movement Speed(16–20)% increased Monster Cast Speed12% increased Pack size25% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapMonsterCriticalStrikesAndDamage",
+      "modalType": "normal",
+      "family": "MapMonsterCriticalStrikesAndDamage",
+      "modifierName": "of Destruction",
+      "levelRequirement": 1,
+      "valueRange": "200–240",
+      "modifierEffect": "01 Monsters have % increased Critical Hit Chance+(21–25)% to Monster Critical Damage Bonus10% increased Pack size15% increased Waystones found in Area",
+      "fullDescription": "01 Monsters have (200–240)% increased Critical Hit Chance+(21–25)% to Monster Critical Damage Bonus10% increased Pack size15% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMonsterLife",
+      "modalType": "normal",
+      "family": "MapMonsterLife",
+      "modifierName": "Tough",
+      "levelRequirement": 1,
+      "valueRange": "30–39",
+      "modifierEffect": "01 26% increased number of Rare Monsters% more Monster Life15% increased Waystones found in Area",
+      "fullDescription": "01 26% increased number of Rare Monsters(30–39)% more Monster Life15% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapMonstersAllResistances",
+      "modalType": "normal",
+      "family": "MapMonstersAllResistances",
+      "modifierName": "of the Prism",
+      "levelRequirement": 1,
+      "valueRange": "30–34",
+      "modifierEffect": "01 % Monster Elemental Resistances18% increased Rarity of Items found in this Area10% increased Waystones found in Area",
+      "fullDescription": "01 +(30–34)% Monster Elemental Resistances18% increased Rarity of Items found in this Area10% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapPoisoning",
+      "modalType": "normal",
+      "family": "MapPoisoning",
+      "modifierName": "of Venom",
+      "levelRequirement": 1,
+      "valueRange": "20–30",
+      "modifierEffect": "01 Monsters have % chance to Poison on Hit7% increased Pack size10% increased Waystones found in Area",
+      "fullDescription": "01 Monsters have (20–30)% chance to Poison on Hit7% increased Pack size10% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapBleeding",
+      "modalType": "normal",
+      "family": "MapBleeding",
+      "modifierName": "of Puncturing",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "01 27% increased Magic MonstersMonsters have % chance to inflict Bleeding on Hit10% increased Waystones found in Area",
+      "fullDescription": "01 27% increased Magic MonstersMonsters have (10–15)% chance to inflict Bleeding on Hit10% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapMonstersStunAndAilmentThreshold",
+      "modalType": "normal",
+      "family": "MapMonstersStunAndAilmentThreshold",
+      "modifierName": "of the Unwavering",
+      "levelRequirement": 1,
+      "valueRange": "50–59",
+      "modifierEffect": "01 30% increased Magic MonstersMonsters have % increased Ailment ThresholdMonsters have (50–59)% increased Stun Threshold10% increased Waystones found in Area",
+      "fullDescription": "01 30% increased Magic MonstersMonsters have (50–59)% increased Ailment ThresholdMonsters have (50–59)% increased Stun Threshold10% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapMonstersArmourBreak",
+      "modalType": "normal",
+      "family": "MapMonstersArmourBreak",
+      "modifierName": "of Shattering",
+      "levelRequirement": 1,
+      "valueRange": "25–30",
+      "modifierEffect": "01 21% increased number of Rare MonstersMonsters Break Armour equal to % of Physical Damage dealt10% increased Waystones found in Area",
+      "fullDescription": "01 21% increased number of Rare MonstersMonsters Break Armour equal to (25–30)% of Physical Damage dealt10% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMonstersAccuracy",
+      "modalType": "normal",
+      "family": "MapMonstersAccuracy",
+      "modifierName": "Precise",
+      "levelRequirement": 1,
+      "valueRange": "25–35",
+      "modifierEffect": "01 Monsters have % increased Accuracy Rating7% increased Pack size10% increased Waystones found in Area",
+      "fullDescription": "01 Monsters have (25–35)% increased Accuracy Rating7% increased Pack size10% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMonsterChaosDamage",
+      "modalType": "normal",
+      "family": "MapMonsterChaosDamage",
+      "modifierName": "Profane",
+      "levelRequirement": 1,
+      "valueRange": "21–25",
+      "modifierEffect": "01 Monsters deal % of Damage as Extra Chaos23% increased Rarity of Items found in this Area15% increased Waystones found in Area",
+      "fullDescription": "01 Monsters deal (21–25)% of Damage as Extra Chaos23% increased Rarity of Items found in this Area15% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapMonstersStunBuildup",
+      "modalType": "normal",
+      "family": "MapMonstersStunBuildup",
+      "modifierName": "of Impact",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 30% increased Magic MonstersMonsters have 100% increased Stun Buildup15% increased Waystones found in Area",
+      "fullDescription": "01 30% increased Magic MonstersMonsters have 100% increased Stun Buildup15% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapMonstersAilmentChance",
+      "modalType": "normal",
+      "family": "MapMonstersAilmentChance",
+      "modifierName": "of Overpowering",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Monsters have 100% increased Freeze BuildupMonsters have 100% increased Shock ChanceMonsters inflict 100% increased Flammability Magnitude18% increased Rarity of Items found in this Area15% increased Waystones found in Area",
+      "fullDescription": "01 Monsters have 100% increased Freeze BuildupMonsters have 100% increased Shock ChanceMonsters inflict 100% increased Flammability Magnitude18% increased Rarity of Items found in this Area15% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.817Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapMonsterMultipleProjectiles",
+      "modalType": "normal",
+      "family": "MapMonsterMultipleProjectiles",
+      "modifierName": "of Splitting",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Monsters fire 2 additional Projectiles14% increased Pack size25% increased Waystones found in Area",
+      "fullDescription": "01 Monsters fire 2 additional Projectiles14% increased Pack size25% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapSpreadGroundEffect",
+      "modalType": "normal",
+      "family": "MapSpreadGroundEffect",
+      "modifierName": "Flaming",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 33% increased Magic MonstersArea has patches of Ignited Ground15% increased Waystones found in Areamap ground effect patches per 100 tiles [16]map ground effect radius [14]",
+      "fullDescription": "01 33% increased Magic MonstersArea has patches of Ignited Ground15% increased Waystones found in Areamap ground effect patches per 100 tiles [16]map ground effect radius [14]",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapSpreadGroundEffect",
+      "modalType": "normal",
+      "family": "MapSpreadGroundEffect",
+      "modifierName": "Sleet",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Area has patches of Chilled Ground20% increased Rarity of Items found in this Area15% increased Waystones found in Areamap ground effect patches per 100 tiles [20]map ground effect radius [16]",
+      "fullDescription": "01 Area has patches of Chilled Ground20% increased Rarity of Items found in this Area15% increased Waystones found in Areamap ground effect patches per 100 tiles [20]map ground effect radius [16]",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapSpreadGroundEffect",
+      "modalType": "normal",
+      "family": "MapSpreadGroundEffect",
+      "modifierName": "Shocking",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Area has patches of Shocked Ground10% increased Pack size15% increased Waystones found in Areamap ground effect patches per 100 tiles [20]map ground effect radius [16]",
+      "fullDescription": "01 Area has patches of Shocked Ground10% increased Pack size15% increased Waystones found in Areamap ground effect patches per 100 tiles [20]map ground effect radius [16]",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapMonstersElementalPenetration",
+      "modalType": "normal",
+      "family": "MapMonstersElementalPenetration",
+      "modifierName": "of Penetration",
+      "levelRequirement": 1,
+      "valueRange": "10–12",
+      "modifierEffect": "01 Monster Damage Penetrates % Elemental Resistances25% increased Rarity of Items found in this Area20% increased Waystones found in Area",
+      "fullDescription": "01 Monster Damage Penetrates (10–12)% Elemental Resistances25% increased Rarity of Items found in this Area20% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapPlayerMaxResists",
+      "modalType": "normal",
+      "family": "MapPlayerMaxResists",
+      "modifierName": "of Exposure",
+      "levelRequirement": 1,
+      "valueRange": "-9–-7",
+      "modifierEffect": "01 % maximum Player Resistances13% increased Pack size25% increased Waystones found in Area",
+      "fullDescription": "01 (-9–-7)% maximum Player Resistances13% increased Pack size25% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapPlayersGainReducedFlaskCharges",
+      "modalType": "normal",
+      "family": "MapPlayersGainReducedFlaskCharges",
+      "modifierName": "of Drought",
+      "levelRequirement": 1,
+      "valueRange": "25–29",
+      "modifierEffect": "01 Players gain % reduced Flask Charges9% increased Pack size15% increased Waystones found in Area",
+      "fullDescription": "01 Players gain (25–29)% reduced Flask Charges9% increased Pack size15% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapPlayerReducedRegen",
+      "modalType": "normal",
+      "family": "MapPlayerReducedRegen",
+      "modifierName": "of Smothering",
+      "levelRequirement": 1,
+      "valueRange": "30–35",
+      "modifierEffect": "01 Players have % less Recovery Rate of Life and Energy Shield22% increased Rarity of Items found in this Area20% increased Waystones found in Area",
+      "fullDescription": "01 Players have (30–35)% less Recovery Rate of Life and Energy Shield22% increased Rarity of Items found in this Area20% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapPlayerCooldownRecovery",
+      "modalType": "normal",
+      "family": "MapPlayerCooldownRecovery",
+      "modifierName": "of Fatigue",
+      "levelRequirement": 1,
+      "valueRange": "20–25",
+      "modifierEffect": "01 Players have % less Cooldown Recovery Rate19% increased Rarity of Items found in this Area15% increased Waystones found in Area",
+      "fullDescription": "01 Players have (20–25)% less Cooldown Recovery Rate19% increased Rarity of Items found in this Area15% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapMonstersBaseSelfCriticalMultiplier",
+      "modalType": "normal",
+      "family": "MapMonstersBaseSelfCriticalMultiplier",
+      "modifierName": "of Obstruction",
+      "levelRequirement": 1,
+      "valueRange": "20–25",
+      "modifierEffect": "01 24% increased number of Rare MonstersMonsters take % reduced Extra Damage from Critical Hits10% increased Waystones found in Area",
+      "fullDescription": "01 24% increased number of Rare MonstersMonsters take (20–25)% reduced Extra Damage from Critical Hits10% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMonstersCurseEffectOnSelfFinal",
+      "modalType": "normal",
+      "family": "MapMonstersCurseEffectOnSelfFinal",
+      "modifierName": "Hexwarded",
+      "levelRequirement": 1,
+      "valueRange": "30–40",
+      "modifierEffect": "01 % less effect of Curses on Monsters16% increased Rarity of Items found in this Area10% increased Waystones found in Area",
+      "fullDescription": "01 (30–40)% less effect of Curses on Monsters16% increased Rarity of Items found in this Area10% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMonstersStealChargesOnHit",
+      "modalType": "normal",
+      "family": "MapMonstersStealChargesOnHit",
+      "modifierName": "Enervating",
+      "levelRequirement": 1,
+      "valueRange": "15–20",
+      "modifierEffect": "01 Monsters have % chance to steal Power, Frenzy and Endurance charges on Hit7% increased Pack size10% increased Waystones found in Area",
+      "fullDescription": "01 Monsters have (15–20)% chance to steal Power, Frenzy and Endurance charges on Hit7% increased Pack size10% increased Waystones found in Area",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1MapAbyssalAbyssMonsterExperience",
+      "modalType": "desecrated",
+      "family": "MapAbyssalAbyssMonsterExperience",
+      "modifierName": "Abyssal",
+      "levelRequirement": 1,
+      "valueRange": "50–100",
+      "modifierEffect": "1 16% increased Pack sizeAbyssal Monsters grant % increased Experiencemap map item drop chance +% [20]",
+      "fullDescription": "1 16% increased Pack sizeAbyssal Monsters grant (50–100)% increased Experiencemap map item drop chance +% [20]",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1MapAbyssalAdditionalPits",
+      "modalType": "desecrated",
+      "family": "MapAbyssalAdditionalPits",
+      "modifierName": "Abyssal",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "1 25% increased Rarity of Items found in this AreaAbysses have  additional Pitsmap map item drop chance +% [20]",
+      "fullDescription": "1 25% increased Rarity of Items found in this AreaAbysses have (2–3) additional Pitsmap map item drop chance +% [20]",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1MapAbyssalIncreasedAbyssMonsters",
+      "modalType": "desecrated",
+      "family": "MapAbyssalIncreasedAbyssMonsters",
+      "modifierName": "Abyssal",
+      "levelRequirement": 1,
+      "valueRange": "50–100",
+      "modifierEffect": "1 12% increased Pack sizeAbysses in Area spawn % increased Monstersmap map item drop chance +% [20]",
+      "fullDescription": "1 12% increased Pack sizeAbysses in Area spawn (50–100)% increased Monstersmap map item drop chance +% [20]",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1MapAbyssalOverrun",
+      "modalType": "desecrated",
+      "family": "MapAbyssalOverrun",
+      "modifierName": "Abyssal",
+      "levelRequirement": 1,
+      "valueRange": "14–18",
+      "modifierEffect": "1 10% increased Pack sizeAbysses have  additional PitsArea is overrun by the Abyssalmap abyss num additional rare monsters [3]map map item drop chance +% [25]",
+      "fullDescription": "1 10% increased Pack sizeAbysses have (14–18) additional PitsArea is overrun by the Abyssalmap abyss num additional rare monsters [3]map map item drop chance +% [25]",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1MapAbyssCracksAlwaysLeadToDepths",
+      "modalType": "desecrated",
+      "family": "MapAbyssCracksAlwaysLeadToDepths",
+      "modifierName": "Abyssal",
+      "levelRequirement": 78,
+      "valueRange": "",
+      "modifierEffect": "78 25% increased Rarity of Items found in this AreaAbysses lead to an Abyssal Bossmap map item drop chance +% [10]",
+      "fullDescription": "78 25% increased Rarity of Items found in this AreaAbysses lead to an Abyssal Bossmap map item drop chance +% [10]",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "78",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1MapAbyssCracksAlwaysLeadToDepths",
+      "modalType": "desecrated",
+      "family": "MapAbyssCracksAlwaysLeadToDepths",
+      "modifierName": "Abyssal",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "1 25% increased Rarity of Items found in this AreaAbysses lead to an Abyssal Depthsmap map item drop chance +% [20]",
+      "fullDescription": "1 25% increased Rarity of Items found in this AreaAbysses lead to an Abyssal Depthsmap map item drop chance +% [20]",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1MapAbyssContainsHarvester",
+      "modalType": "desecrated",
+      "family": "MapAbyssContainsHarvester",
+      "modifierName": "Abyssal",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "1 12% increased Pack sizeArea contains an additional Incubator Queenmap map item drop chance +% [25]",
+      "fullDescription": "1 12% increased Pack sizeArea contains an additional Incubator Queenmap map item drop chance +% [25]",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1MapAbyssCracksAllMagicMonsterChance",
+      "modalType": "desecrated",
+      "family": "MapAbyssCracksAllMagicMonsterChance",
+      "modifierName": "Abyssal",
+      "levelRequirement": 1,
+      "valueRange": "50–80",
+      "modifierEffect": "1 40% increased Magic MonstersAbyss Pits have % chance to spawn all Monsters as at least MagicAbyss Cracks have (40–60)% chance to spawn all Monsters as at least Magicmap map item drop chance +% [25]",
+      "fullDescription": "1 40% increased Magic MonstersAbyss Pits have (50–80)% chance to spawn all Monsters as at least MagicAbyss Cracks have (40–60)% chance to spawn all Monsters as at least Magicmap map item drop chance +% [25]",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1MapAbyssDifficultyRewardIncreasePerPit",
+      "modalType": "desecrated",
+      "family": "MapAbyssDifficultyRewardIncreasePerPit",
+      "modifierName": "Abyssal",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "1 12% increased Pack sizeMonsters from Abysses have increased Difficulty and Reward for each closed Pit in that Abyssmap map item drop chance +% [20]",
+      "fullDescription": "1 12% increased Pack sizeMonsters from Abysses have increased Difficulty and Reward for each closed Pit in that Abyssmap map item drop chance +% [20]",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1MapAbyssGuaranteeRewards",
+      "modalType": "desecrated",
+      "family": "MapAbyssGuaranteeRewards",
+      "modifierName": "Abyssal",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "1 40% increased Magic Monsters30% increased number of Rare MonstersAbyss Pits in Area always have Rewardsmap map item drop chance +% [25]",
+      "fullDescription": "1 40% increased Magic Monsters30% increased number of Rare MonstersAbyss Pits in Area always have Rewardsmap map item drop chance +% [25]",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1MapAbyssRareMonstersAbyssalModifier",
+      "modalType": "desecrated",
+      "family": "MapAbyssRareMonstersAbyssalModifier",
+      "modifierName": "Abyssal",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "1 30% increased number of Rare MonstersNatural Rare Monsters in Area have 1 extra Abyssal Modifiermap map item drop chance +% [25]",
+      "fullDescription": "1 30% increased number of Rare MonstersNatural Rare Monsters in Area have 1 extra Abyssal Modifiermap map item drop chance +% [25]",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated2MapAbyssRareMonstersSoulEater",
+      "modalType": "desecrated",
+      "family": "MapAbyssRareMonstersSoulEater",
+      "modifierName": "of Consumption",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "1 18% increased Pack sizeNatural Rare Monsters in Area Eat the Souls of slain Monsters in their PresencePlayers steal the Eaten Souls of Slain Rare Monsters in Areamap map item drop chance +% [25]",
+      "fullDescription": "1 18% increased Pack sizeNatural Rare Monsters in Area Eat the Souls of slain Monsters in their PresencePlayers steal the Eaten Souls of Slain Rare Monsters in Areamap map item drop chance +% [25]",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated2MapAbyssDamageCycle",
+      "modalType": "desecrated",
+      "family": "MapAbyssDamageCycle",
+      "modifierName": "of Cycling",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "1 50% increased number of Rare MonstersPlayers and their Minions deal no damage for 3 out of every 10 secondsmap map item drop chance +% [40]",
+      "fullDescription": "1 50% increased number of Rare MonstersPlayers and their Minions deal no damage for 3 out of every 10 secondsmap map item drop chance +% [40]",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated2MapUberModActionSpeed",
+      "modalType": "desecrated",
+      "family": "MapUberModActionSpeed",
+      "modifierName": "of Deceleration",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "1 45% increased Rarity of Items found in this AreaPlayers have 3% less Movement and Skill Speed for each time they've used a Skill Recentlymap map item drop chance +% [25]",
+      "fullDescription": "1 45% increased Rarity of Items found in this AreaPlayers have 3% less Movement and Skill Speed for each time they've used a Skill Recentlymap map item drop chance +% [25]",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated2MapUberModVines",
+      "modalType": "desecrated",
+      "family": "MapUberModVines",
+      "modifierName": "of Grasping",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "1 22% increased Pack sizeMonsters inflict 1 Grasping Vine on Hitmap map item drop chance +% [30]",
+      "fullDescription": "1 22% increased Pack sizeMonsters inflict 1 Grasping Vine on Hitmap map item drop chance +% [30]",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated2MapUberModMarkedForDeath",
+      "modalType": "desecrated",
+      "family": "MapUberModMarkedForDeath",
+      "modifierName": "of Retribution",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "1 40% increased Rarity of Items found in this Area10% increased Pack sizePlayers are Marked for Death for 10 secondsafter killing a Rare or Unique monstermap map item drop chance +% [25]",
+      "fullDescription": "1 40% increased Rarity of Items found in this Area10% increased Pack sizePlayers are Marked for Death for 10 secondsafter killing a Rare or Unique monstermap map item drop chance +% [25]",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated2MapSpreadGroundEffect",
+      "modalType": "desecrated",
+      "family": "MapSpreadGroundEffect",
+      "modifierName": "of Siphoning",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "1 18% increased Pack sizeArea has patches of Mana Siphoning Groundmap ground effect patches per 100 tiles [10]map ground effect radius [16]map ground mana siphoning base lightning damage to deal per minute [7200]map ground mana siphoning mana degeneration per minute [1200]map map item drop chance +% [35]",
+      "fullDescription": "1 18% increased Pack sizeArea has patches of Mana Siphoning Groundmap ground effect patches per 100 tiles [10]map ground effect radius [16]map ground mana siphoning base lightning damage to deal per minute [7200]map ground mana siphoning mana degeneration per minute [1200]map map item drop chance +% [35]",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated2MapAbyssPackUnionofSouls",
+      "modalType": "desecrated",
+      "family": "MapAbyssPackUnionofSouls",
+      "modifierName": "of Union",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "1 22% increased Pack sizeNatural Monster Packs in Area are in a Union of Soulsmap map item drop chance +% [20]map monsters actor scale +% granted to pack members on death [3]map monsters damage +% granted to pack members on death [5]",
+      "fullDescription": "1 22% increased Pack sizeNatural Monster Packs in Area are in a Union of Soulsmap map item drop chance +% [20]map monsters actor scale +% granted to pack members on death [3]map monsters damage +% granted to pack members on death [5]",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated2MapAbyssRaresBossUnionofSouls",
+      "modalType": "desecrated",
+      "family": "MapAbyssRaresBossUnionofSouls",
+      "modifierName": "of Union",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "1 50% increased number of Rare MonstersNatural Rare Monsters in Area are in a Union of Souls with the Map Bossmap map item drop chance +% [25]",
+      "fullDescription": "1 50% increased number of Rare MonstersNatural Rare Monsters in Area are in a Union of Souls with the Map Bossmap map item drop chance +% [25]",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Waystones_mid_tier#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:10.818Z"
+    }
+  ]
+}

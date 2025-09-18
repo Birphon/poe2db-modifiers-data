@@ -1,0 +1,419 @@
+{
+  "metadata": {
+    "scrapedAt": "2025-09-18T10:36:17.583Z",
+    "totalRecords": 17,
+    "license": "CC BY-NC-SA 3.0",
+    "source": "poe2db.tw",
+    "page": "Ritual_Precursor_Tablet"
+  },
+  "modifiers": [
+    {
+      "modalId": "collapseOnenormal1MapDroppedItemQuantityIncrease",
+      "modalType": "normal",
+      "family": "MapDroppedItemQuantityIncrease",
+      "modifierName": "Plundering",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "01 % increased Quantity of Items found in your Maps",
+      "fullDescription": "01 (3–7)% increased Quantity of Items found in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Ritual_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:54.541Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapDroppedItemRarityIncrease",
+      "modalType": "normal",
+      "family": "MapDroppedItemRarityIncrease",
+      "modifierName": "Collector's",
+      "levelRequirement": 1,
+      "valueRange": "7–10",
+      "modifierEffect": "01 % increased Rarity of Items found in your Maps",
+      "fullDescription": "01 (7–10)% increased Rarity of Items found in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Ritual_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:54.541Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapPackSizeIncrease",
+      "modalType": "normal",
+      "family": "MapPackSizeIncrease",
+      "modifierName": "Breeding",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "01 % increased Pack Size in your Maps",
+      "fullDescription": "01 (3–7)% increased Pack Size in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Ritual_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:54.541Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMagicPackIncrease",
+      "modalType": "normal",
+      "family": "MapMagicPackIncrease",
+      "modifierName": "Teeming",
+      "levelRequirement": 1,
+      "valueRange": "15–25",
+      "modifierEffect": "01 % increased Magic Monsters",
+      "fullDescription": "01 (15–25)% increased Magic Monsters",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Ritual_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:54.541Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapRarePackIncrease",
+      "modalType": "normal",
+      "family": "MapRarePackIncrease",
+      "modifierName": "Brimming",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "01 % increased number of Rare Monsters",
+      "fullDescription": "01 (10–15)% increased number of Rare Monsters",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Ritual_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:54.541Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapDroppedGoldIncrease",
+      "modalType": "normal",
+      "family": "MapDroppedGoldIncrease",
+      "modifierName": "Bountiful",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "01 % increased Gold found in your Maps",
+      "fullDescription": "01 (10–15)% increased Gold found in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Ritual_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:54.541Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapExperienceGainIncrease",
+      "modalType": "normal",
+      "family": "MapExperienceGainIncrease",
+      "modifierName": "Elevated",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 % increased Experience gain in your Maps",
+      "fullDescription": "01 (5–10)% increased Experience gain in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Ritual_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:54.541Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapAdditionalChests",
+      "modalType": "normal",
+      "family": "MapAdditionalChests",
+      "modifierName": "Treasurer's",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Your Maps contain an additional Rare Chest",
+      "fullDescription": "01 Your Maps contain an additional Rare Chest",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Ritual_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:54.542Z"
+    },
+    {
+      "modalId": "collapseOnenormal2RitualTributeIncrease",
+      "modalType": "normal",
+      "family": "RitualTributeIncrease",
+      "modifierName": "of Sacrifice",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 Monsters Sacrificed at Ritual Altars in your Maps grant % increased Tribute",
+      "fullDescription": "01 Monsters Sacrificed at Ritual Altars in your Maps grant (5–10)% increased Tribute",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Ritual_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:54.542Z"
+    },
+    {
+      "modalId": "collapseOnenormal2RitualRerollCostIncrease",
+      "modalType": "normal",
+      "family": "RitualRerollCostIncrease",
+      "modifierName": "of the Dogma",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "01 Rerolling Favours at Ritual Altars in your Maps costs % reduced Tribute",
+      "fullDescription": "01 Rerolling Favours at Ritual Altars in your Maps costs (10–15)% reduced Tribute",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Ritual_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:54.542Z"
+    },
+    {
+      "modalId": "collapseOnenormal2RitualDeferCostIncrease",
+      "modalType": "normal",
+      "family": "RitualDeferCostIncrease",
+      "modifierName": "of Devotion",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "01 Deferring Favours at Ritual Altars in your Maps costs % reduced Tribute",
+      "fullDescription": "01 Deferring Favours at Ritual Altars in your Maps costs (10–15)% reduced Tribute",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Ritual_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:54.542Z"
+    },
+    {
+      "modalId": "collapseOnenormal2RitualDeferSpeed",
+      "modalType": "normal",
+      "family": "RitualDeferSpeed",
+      "modifierName": "of the Appeal",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "01 Favours Deferred at Ritual Altars in your Maps reappear % sooner",
+      "fullDescription": "01 Favours Deferred at Ritual Altars in your Maps reappear (10–15)% sooner",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Ritual_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:54.542Z"
+    },
+    {
+      "modalId": "collapseOnenormal2RitualAdditionalReroll",
+      "modalType": "normal",
+      "family": "RitualAdditionalReroll",
+      "modifierName": "of Prayers",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Ritual Altars in your Maps allow rerolling Favours an additional time",
+      "fullDescription": "01 Ritual Altars in your Maps allow rerolling Favours an additional time",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Ritual_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:54.542Z"
+    },
+    {
+      "modalId": "collapseOnenormal2RitualChanceForNoCost",
+      "modalType": "normal",
+      "family": "RitualChanceForNoCost",
+      "modifierName": "of the Occult",
+      "levelRequirement": 1,
+      "valueRange": "1–3",
+      "modifierEffect": "01 Favours Rerolled at Ritual Altars in your Maps have % chance to cost no Tribute",
+      "fullDescription": "01 Favours Rerolled at Ritual Altars in your Maps have (1–3)% chance to cost no Tribute",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Ritual_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:54.542Z"
+    },
+    {
+      "modalId": "collapseOnenormal2RitualRareMonsters",
+      "modalType": "normal",
+      "family": "RitualRareMonsters",
+      "modifierName": "of the Foundling",
+      "levelRequirement": 1,
+      "valueRange": "15–25",
+      "modifierEffect": "01 Revived Monsters from Ritual Altars in your Maps have % increased chance to be Magic",
+      "fullDescription": "01 Revived Monsters from Ritual Altars in your Maps have (15–25)% increased chance to be Magic",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Ritual_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:54.542Z"
+    },
+    {
+      "modalId": "collapseOnenormal2RitualMagicMonsters",
+      "modalType": "normal",
+      "family": "RitualMagicMonsters",
+      "modifierName": "of the Cult",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "01 Revived Monsters from Ritual Altars in your Maps have % increased chance to be Rare",
+      "fullDescription": "01 Revived Monsters from Ritual Altars in your Maps have (10–15)% increased chance to be Rare",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Ritual_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:54.542Z"
+    },
+    {
+      "modalId": "collapseOnenormal2RitualOmenChance",
+      "modalType": "normal",
+      "family": "RitualOmenChance",
+      "modifierName": "of Omens",
+      "levelRequirement": 1,
+      "valueRange": "15–25",
+      "modifierEffect": "01 Ritual Favours in your Maps have % increased chance to be Omens",
+      "fullDescription": "01 Ritual Favours in your Maps have (15–25)% increased chance to be Omens",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Ritual_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:54.542Z"
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "metadata": {
+    "scrapedAt": "2025-09-18T10:36:17.589Z",
+    "totalRecords": 16,
+    "license": "CC BY-NC-SA 3.0",
+    "source": "poe2db.tw",
+    "page": "Overseer_Precursor_Tablet"
+  },
+  "modifiers": [
+    {
+      "modalId": "collapseOnenormal1MapDroppedItemQuantityIncrease",
+      "modalType": "normal",
+      "family": "MapDroppedItemQuantityIncrease",
+      "modifierName": "Plundering",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "01 % increased Quantity of Items found in your Maps",
+      "fullDescription": "01 (3–7)% increased Quantity of Items found in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Overseer_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:02.963Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapDroppedItemRarityIncrease",
+      "modalType": "normal",
+      "family": "MapDroppedItemRarityIncrease",
+      "modifierName": "Collector's",
+      "levelRequirement": 1,
+      "valueRange": "7–10",
+      "modifierEffect": "01 % increased Rarity of Items found in your Maps",
+      "fullDescription": "01 (7–10)% increased Rarity of Items found in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Overseer_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:02.963Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapPackSizeIncrease",
+      "modalType": "normal",
+      "family": "MapPackSizeIncrease",
+      "modifierName": "Breeding",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "01 % increased Pack Size in your Maps",
+      "fullDescription": "01 (3–7)% increased Pack Size in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Overseer_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:02.963Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMagicPackIncrease",
+      "modalType": "normal",
+      "family": "MapMagicPackIncrease",
+      "modifierName": "Teeming",
+      "levelRequirement": 1,
+      "valueRange": "15–25",
+      "modifierEffect": "01 % increased Magic Monsters",
+      "fullDescription": "01 (15–25)% increased Magic Monsters",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Overseer_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:02.963Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapRarePackIncrease",
+      "modalType": "normal",
+      "family": "MapRarePackIncrease",
+      "modifierName": "Brimming",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "01 % increased number of Rare Monsters",
+      "fullDescription": "01 (10–15)% increased number of Rare Monsters",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Overseer_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:02.963Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapDroppedGoldIncrease",
+      "modalType": "normal",
+      "family": "MapDroppedGoldIncrease",
+      "modifierName": "Bountiful",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "01 % increased Gold found in your Maps",
+      "fullDescription": "01 (10–15)% increased Gold found in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Overseer_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:02.963Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapExperienceGainIncrease",
+      "modalType": "normal",
+      "family": "MapExperienceGainIncrease",
+      "modifierName": "Elevated",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 % increased Experience gain in your Maps",
+      "fullDescription": "01 (5–10)% increased Experience gain in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Overseer_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:02.963Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapAdditionalChests",
+      "modalType": "normal",
+      "family": "MapAdditionalChests",
+      "modifierName": "Treasurer's",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Your Maps contain an additional Rare Chest",
+      "fullDescription": "01 Your Maps contain an additional Rare Chest",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Overseer_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:02.963Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapBossAdditionalStrongbox",
+      "modalType": "normal",
+      "family": "MapBossAdditionalStrongbox",
+      "modifierName": "of Compartments",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Areas with Map Bosses contain an additional Strongbox",
+      "fullDescription": "01 Areas with Map Bosses contain an additional Strongbox",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Overseer_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:02.963Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapBossAdditionalShrine",
+      "modalType": "normal",
+      "family": "MapBossAdditionalShrine",
+      "modifierName": "of Worship",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Areas with Map Bosses contain an additional Shrine",
+      "fullDescription": "01 Areas with Map Bosses contain an additional Shrine",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Overseer_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:02.963Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapBossAdditionalEssence",
+      "modalType": "normal",
+      "family": "MapBossAdditionalEssence",
+      "modifierName": "of Crystals",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Areas with Map Bosses contain an additional Essence",
+      "fullDescription": "01 Areas with Map Bosses contain an additional Essence",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Overseer_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:02.963Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapBossAdditionalSpirit",
+      "modalType": "normal",
+      "family": "MapBossAdditionalSpirit",
+      "modifierName": "of Wisps",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Areas with Map Bosses contain an additional Azmeri Spirit",
+      "fullDescription": "01 Areas with Map Bosses contain an additional Azmeri Spirit",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Overseer_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:02.963Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapBossWaystoneChance",
+      "modalType": "normal",
+      "family": "MapBossWaystoneChance",
+      "modifierName": "of Pathways",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 % increased Quantity of Waystones dropped by Map Bosses",
+      "fullDescription": "01 (5–10)% increased Quantity of Waystones dropped by Map Bosses",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Overseer_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:02.963Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapBossExperience",
+      "modalType": "normal",
+      "family": "MapBossExperience",
+      "modifierName": "of Conquering",
+      "levelRequirement": 1,
+      "valueRange": "20–40",
+      "modifierEffect": "01 Map Bosses grant % increased Experience",
+      "fullDescription": "01 Map Bosses grant (20–40)% increased Experience",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Overseer_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:02.963Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapBossRarity",
+      "modalType": "normal",
+      "family": "MapBossRarity",
+      "modifierName": "of Treasure",
+      "levelRequirement": 1,
+      "valueRange": "15–20",
+      "modifierEffect": "01 % increased Rarity of Items dropped by Map Bosses",
+      "fullDescription": "01 (15–20)% increased Rarity of Items dropped by Map Bosses",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Overseer_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:02.963Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MapBossQuantity",
+      "modalType": "normal",
+      "family": "MapBossQuantity",
+      "modifierName": "of Hoards",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "01 % increased Quantity of Items dropped by Map Bosses",
+      "fullDescription": "01 (10–15)% increased Quantity of Items dropped by Map Bosses",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Overseer_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:36:02.963Z"
+    }
+  ]
+}

@@ -1,0 +1,1479 @@
+{
+  "metadata": {
+    "scrapedAt": "2025-09-18T10:36:17.545Z",
+    "totalRecords": 57,
+    "license": "CC BY-NC-SA 3.0",
+    "source": "poe2db.tw",
+    "page": "Mana_Flasks"
+  },
+  "modifiers": [
+    {
+      "modalId": "collapseOnenormal2FlaskRechargeRate",
+      "modalType": "normal",
+      "family": "FlaskRechargeRate",
+      "modifierName": "of the Medic",
+      "levelRequirement": 8,
+      "valueRange": "21–25",
+      "modifierEffect": "08 % Chance to gain a Charge when you Kill an Enemy",
+      "fullDescription": "08 (21–25)% Chance to gain a Charge when you Kill an Enemy",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "8",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskRechargeRate",
+      "modalType": "normal",
+      "family": "FlaskRechargeRate",
+      "modifierName": "of the Doctor",
+      "levelRequirement": 26,
+      "valueRange": "26–30",
+      "modifierEffect": "026 % Chance to gain a Charge when you Kill an Enemy",
+      "fullDescription": "026 (26–30)% Chance to gain a Charge when you Kill an Enemy",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "26",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskRechargeRate",
+      "modalType": "normal",
+      "family": "FlaskRechargeRate",
+      "modifierName": "of the Surgeon",
+      "levelRequirement": 45,
+      "valueRange": "31–35",
+      "modifierEffect": "045 % Chance to gain a Charge when you Kill an Enemy",
+      "fullDescription": "045 (31–35)% Chance to gain a Charge when you Kill an Enemy",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "45",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskRechargeRate",
+      "modalType": "normal",
+      "family": "FlaskRechargeRate",
+      "modifierName": "of the Constant",
+      "levelRequirement": 1,
+      "valueRange": "23–30",
+      "modifierEffect": "01 % increased Charges gained",
+      "fullDescription": "01 (23–30)% increased Charges gained",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskRechargeRate",
+      "modalType": "normal",
+      "family": "FlaskRechargeRate",
+      "modifierName": "of the Continuous",
+      "levelRequirement": 13,
+      "valueRange": "31–38",
+      "modifierEffect": "013 % increased Charges gained",
+      "fullDescription": "013 (31–38)% increased Charges gained",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "13",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskRechargeRate",
+      "modalType": "normal",
+      "family": "FlaskRechargeRate",
+      "modifierName": "of the Endless",
+      "levelRequirement": 33,
+      "valueRange": "39–46",
+      "modifierEffect": "033 % increased Charges gained",
+      "fullDescription": "033 (39–46)% increased Charges gained",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "33",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskRechargeRate",
+      "modalType": "normal",
+      "family": "FlaskRechargeRate",
+      "modifierName": "of the Bottomless",
+      "levelRequirement": 48,
+      "valueRange": "47–54",
+      "modifierEffect": "048 % increased Charges gained",
+      "fullDescription": "048 (47–54)% increased Charges gained",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "48",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskRechargeRate",
+      "modalType": "normal",
+      "family": "FlaskRechargeRate",
+      "modifierName": "of the Perpetual",
+      "levelRequirement": 63,
+      "valueRange": "55–62",
+      "modifierEffect": "063 % increased Charges gained",
+      "fullDescription": "063 (55–62)% increased Charges gained",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "63",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskRechargeRate",
+      "modalType": "normal",
+      "family": "FlaskRechargeRate",
+      "modifierName": "of the Eternal",
+      "levelRequirement": 82,
+      "valueRange": "63–70",
+      "modifierEffect": "082 % increased Charges gained",
+      "fullDescription": "082 (63–70)% increased Charges gained",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "82",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskChargesUsed",
+      "modalType": "normal",
+      "family": "FlaskChargesUsed",
+      "modifierName": "of the Apprentice",
+      "levelRequirement": 1,
+      "valueRange": "15–17",
+      "modifierEffect": "01 % reduced Charges per use",
+      "fullDescription": "01 (15–17)% reduced Charges per use",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskChargesUsed",
+      "modalType": "normal",
+      "family": "FlaskChargesUsed",
+      "modifierName": "of the Practitioner",
+      "levelRequirement": 14,
+      "valueRange": "18–20",
+      "modifierEffect": "014 % reduced Charges per use",
+      "fullDescription": "014 (18–20)% reduced Charges per use",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "14",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskChargesUsed",
+      "modalType": "normal",
+      "family": "FlaskChargesUsed",
+      "modifierName": "of the Mixologist",
+      "levelRequirement": 34,
+      "valueRange": "21–23",
+      "modifierEffect": "034 % reduced Charges per use",
+      "fullDescription": "034 (21–23)% reduced Charges per use",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "34",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskChargesUsed",
+      "modalType": "normal",
+      "family": "FlaskChargesUsed",
+      "modifierName": "of the Distiller",
+      "levelRequirement": 49,
+      "valueRange": "24–26",
+      "modifierEffect": "049 % reduced Charges per use",
+      "fullDescription": "049 (24–26)% reduced Charges per use",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "49",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskChargesUsed",
+      "modalType": "normal",
+      "family": "FlaskChargesUsed",
+      "modifierName": "of the Brewer",
+      "levelRequirement": 64,
+      "valueRange": "27–29",
+      "modifierEffect": "064 % reduced Charges per use",
+      "fullDescription": "064 (27–29)% reduced Charges per use",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "64",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskChargesUsed",
+      "modalType": "normal",
+      "family": "FlaskChargesUsed",
+      "modifierName": "of the Chemist",
+      "levelRequirement": 83,
+      "valueRange": "30–32",
+      "modifierEffect": "083 % reduced Charges per use",
+      "fullDescription": "083 (30–32)% reduced Charges per use",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "83",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskNumCharges",
+      "modalType": "normal",
+      "family": "FlaskNumCharges",
+      "modifierName": "of the Wide",
+      "levelRequirement": 1,
+      "valueRange": "23–30",
+      "modifierEffect": "01 % increased Charges",
+      "fullDescription": "01 (23–30)% increased Charges",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskNumCharges",
+      "modalType": "normal",
+      "family": "FlaskNumCharges",
+      "modifierName": "of the Copious",
+      "levelRequirement": 12,
+      "valueRange": "31–38",
+      "modifierEffect": "012 % increased Charges",
+      "fullDescription": "012 (31–38)% increased Charges",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "12",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskNumCharges",
+      "modalType": "normal",
+      "family": "FlaskNumCharges",
+      "modifierName": "of the Plentiful",
+      "levelRequirement": 32,
+      "valueRange": "39–46",
+      "modifierEffect": "032 % increased Charges",
+      "fullDescription": "032 (39–46)% increased Charges",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "32",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskNumCharges",
+      "modalType": "normal",
+      "family": "FlaskNumCharges",
+      "modifierName": "of the Bountiful",
+      "levelRequirement": 47,
+      "valueRange": "47–54",
+      "modifierEffect": "047 % increased Charges",
+      "fullDescription": "047 (47–54)% increased Charges",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "47",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskNumCharges",
+      "modalType": "normal",
+      "family": "FlaskNumCharges",
+      "modifierName": "of the Abundant",
+      "levelRequirement": 62,
+      "valueRange": "55–62",
+      "modifierEffect": "062 % increased Charges",
+      "fullDescription": "062 (55–62)% increased Charges",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "62",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskNumCharges",
+      "modalType": "normal",
+      "family": "FlaskNumCharges",
+      "modifierName": "of the Ample",
+      "levelRequirement": 81,
+      "valueRange": "63–70",
+      "modifierEffect": "081 % increased Charges",
+      "fullDescription": "081 (63–70)% increased Charges",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "81",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoveryAmount",
+      "modalType": "normal",
+      "family": "FlaskRecoveryAmount",
+      "modifierName": "Aged",
+      "levelRequirement": 13,
+      "valueRange": "61–68",
+      "modifierEffect": "Life,Mana013 % increased Mana RecoveredRemoves 15% of Mana Recovered from Life when used",
+      "fullDescription": "Life,Mana013 (61–68)% increased Mana RecoveredRemoves 15% of Mana Recovered from Life when used",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "13",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoveryAmount",
+      "modalType": "normal",
+      "family": "FlaskRecoveryAmount",
+      "modifierName": "Fermented",
+      "levelRequirement": 30,
+      "valueRange": "69–76",
+      "modifierEffect": "Life,Mana030 % increased Mana RecoveredRemoves 15% of Mana Recovered from Life when used",
+      "fullDescription": "Life,Mana030 (69–76)% increased Mana RecoveredRemoves 15% of Mana Recovered from Life when used",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "30",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoveryAmount",
+      "modalType": "normal",
+      "family": "FlaskRecoveryAmount",
+      "modifierName": "Congealed",
+      "levelRequirement": 47,
+      "valueRange": "77–84",
+      "modifierEffect": "Life,Mana047 % increased Mana RecoveredRemoves 15% of Mana Recovered from Life when used",
+      "fullDescription": "Life,Mana047 (77–84)% increased Mana RecoveredRemoves 15% of Mana Recovered from Life when used",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "47",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoveryAmount",
+      "modalType": "normal",
+      "family": "FlaskRecoveryAmount",
+      "modifierName": "Turbid",
+      "levelRequirement": 64,
+      "valueRange": "85–92",
+      "modifierEffect": "Life,Mana064 % increased Mana RecoveredRemoves 15% of Mana Recovered from Life when used",
+      "fullDescription": "Life,Mana064 (85–92)% increased Mana RecoveredRemoves 15% of Mana Recovered from Life when used",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "64",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoveryAmount",
+      "modalType": "normal",
+      "family": "FlaskRecoveryAmount",
+      "modifierName": "Caustic",
+      "levelRequirement": 81,
+      "valueRange": "93–100",
+      "modifierEffect": "Life,Mana081 % increased Mana RecoveredRemoves 15% of Mana Recovered from Life when used",
+      "fullDescription": "Life,Mana081 (93–100)% increased Mana RecoveredRemoves 15% of Mana Recovered from Life when used",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "81",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoveryAmount",
+      "modalType": "normal",
+      "family": "FlaskRecoveryAmount",
+      "modifierName": "Opaque",
+      "levelRequirement": 1,
+      "valueRange": "41–45",
+      "modifierEffect": "01 % increased Amount Recovered",
+      "fullDescription": "01 (41–45)% increased Amount Recovered",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoveryAmount",
+      "modalType": "normal",
+      "family": "FlaskRecoveryAmount",
+      "modifierName": "Compact",
+      "levelRequirement": 11,
+      "valueRange": "46–50",
+      "modifierEffect": "011 % increased Amount Recovered",
+      "fullDescription": "011 (46–50)% increased Amount Recovered",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "11",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoveryAmount",
+      "modalType": "normal",
+      "family": "FlaskRecoveryAmount",
+      "modifierName": "Full-bodied",
+      "levelRequirement": 23,
+      "valueRange": "51–55",
+      "modifierEffect": "023 % increased Amount Recovered",
+      "fullDescription": "023 (51–55)% increased Amount Recovered",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "23",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoveryAmount",
+      "modalType": "normal",
+      "family": "FlaskRecoveryAmount",
+      "modifierName": "Abundant",
+      "levelRequirement": 34,
+      "valueRange": "56–60",
+      "modifierEffect": "034 % increased Amount Recovered",
+      "fullDescription": "034 (56–60)% increased Amount Recovered",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "34",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoveryAmount",
+      "modalType": "normal",
+      "family": "FlaskRecoveryAmount",
+      "modifierName": "Substantial",
+      "levelRequirement": 46,
+      "valueRange": "61–65",
+      "modifierEffect": "046 % increased Amount Recovered",
+      "fullDescription": "046 (61–65)% increased Amount Recovered",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "46",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoveryAmount",
+      "modalType": "normal",
+      "family": "FlaskRecoveryAmount",
+      "modifierName": "Concentrated",
+      "levelRequirement": 56,
+      "valueRange": "66–70",
+      "modifierEffect": "056 % increased Amount Recovered",
+      "fullDescription": "056 (66–70)% increased Amount Recovered",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "56",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoveryAmount",
+      "modalType": "normal",
+      "family": "FlaskRecoveryAmount",
+      "modifierName": "Potent",
+      "levelRequirement": 67,
+      "valueRange": "71–75",
+      "modifierEffect": "067 % increased Amount Recovered",
+      "fullDescription": "067 (71–75)% increased Amount Recovered",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "67",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoveryAmount",
+      "modalType": "normal",
+      "family": "FlaskRecoveryAmount",
+      "modifierName": "Saturated",
+      "levelRequirement": 83,
+      "valueRange": "76–80",
+      "modifierEffect": "083 % increased Amount Recovered",
+      "fullDescription": "083 (76–80)% increased Amount Recovered",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "83",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoveryAmount",
+      "modalType": "normal",
+      "family": "FlaskRecoveryAmount",
+      "modifierName": "Sustained",
+      "levelRequirement": 2,
+      "valueRange": "51–60",
+      "modifierEffect": "02 % more Recovery if used while on Low Mana",
+      "fullDescription": "02 (51–60)% more Recovery if used while on Low Mana",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "2",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoveryAmount",
+      "modalType": "normal",
+      "family": "FlaskRecoveryAmount",
+      "modifierName": "Tenacious",
+      "levelRequirement": 25,
+      "valueRange": "61–70",
+      "modifierEffect": "025 % more Recovery if used while on Low Mana",
+      "fullDescription": "025 (61–70)% more Recovery if used while on Low Mana",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "25",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoveryAmount",
+      "modalType": "normal",
+      "family": "FlaskRecoveryAmount",
+      "modifierName": "Persistent",
+      "levelRequirement": 44,
+      "valueRange": "71–80",
+      "modifierEffect": "044 % more Recovery if used while on Low Mana",
+      "fullDescription": "044 (71–80)% more Recovery if used while on Low Mana",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "44",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoveryAmount",
+      "modalType": "normal",
+      "family": "FlaskRecoveryAmount",
+      "modifierName": "Persevering",
+      "levelRequirement": 63,
+      "valueRange": "81–90",
+      "modifierEffect": "063 % more Recovery if used while on Low Mana",
+      "fullDescription": "063 (81–90)% more Recovery if used while on Low Mana",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "63",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoveryAmount",
+      "modalType": "normal",
+      "family": "FlaskRecoveryAmount",
+      "modifierName": "Prolonged",
+      "levelRequirement": 82,
+      "valueRange": "91–100",
+      "modifierEffect": "082 % more Recovery if used while on Low Mana",
+      "fullDescription": "082 (91–100)% more Recovery if used while on Low Mana",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "82",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskGainCharge",
+      "modalType": "normal",
+      "family": "FlaskGainCharge",
+      "modifierName": "of the Foliage",
+      "levelRequirement": 8,
+      "valueRange": "",
+      "modifierEffect": "08 Gains 0.15 Charges per Second",
+      "fullDescription": "08 Gains 0.15 Charges per Second",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "8",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskGainCharge",
+      "modalType": "normal",
+      "family": "FlaskGainCharge",
+      "modifierName": "of the Verdant",
+      "levelRequirement": 26,
+      "valueRange": "",
+      "modifierEffect": "026 Gains 0.2 Charges per Second",
+      "fullDescription": "026 Gains 0.2 Charges per Second",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "26",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskGainCharge",
+      "modalType": "normal",
+      "family": "FlaskGainCharge",
+      "modifierName": "of the Sylvan",
+      "levelRequirement": 45,
+      "valueRange": "",
+      "modifierEffect": "045 Gains 0.25 Charges per Second",
+      "fullDescription": "045 Gains 0.25 Charges per Second",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "45",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskBuffWhileHealing",
+      "modalType": "normal",
+      "family": "FlaskBuffWhileHealing",
+      "modifierName": "Seething",
+      "levelRequirement": 42,
+      "valueRange": "",
+      "modifierEffect": "042 50% reduced Amount RecoveredInstant Recovery",
+      "fullDescription": "042 50% reduced Amount RecoveredInstant Recovery",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "42",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskHealsOthers",
+      "modalType": "normal",
+      "family": "FlaskHealsOthers",
+      "modifierName": "Novice's",
+      "levelRequirement": 10,
+      "valueRange": "51–56",
+      "modifierEffect": "Life,Minion010 Grants % of Life Recovery to Minions",
+      "fullDescription": "Life,Minion010 Grants (51–56)% of Life Recovery to Minions",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary craftingminion",
+          "tag": "minion"
+        },
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "10",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskHealsOthers",
+      "modalType": "normal",
+      "family": "FlaskHealsOthers",
+      "modifierName": "Acolyte's",
+      "levelRequirement": 28,
+      "valueRange": "57–62",
+      "modifierEffect": "Life,Minion028 Grants % of Life Recovery to Minions",
+      "fullDescription": "Life,Minion028 Grants (57–62)% of Life Recovery to Minions",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary craftingminion",
+          "tag": "minion"
+        },
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "28",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskHealsOthers",
+      "modalType": "normal",
+      "family": "FlaskHealsOthers",
+      "modifierName": "Summoner's",
+      "levelRequirement": 46,
+      "valueRange": "63–68",
+      "modifierEffect": "Life,Minion046 Grants % of Life Recovery to Minions",
+      "fullDescription": "Life,Minion046 Grants (63–68)% of Life Recovery to Minions",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary craftingminion",
+          "tag": "minion"
+        },
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "46",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskHealsOthers",
+      "modalType": "normal",
+      "family": "FlaskHealsOthers",
+      "modifierName": "Conjurer's",
+      "levelRequirement": 64,
+      "valueRange": "69–74",
+      "modifierEffect": "Life,Minion064 Grants % of Life Recovery to Minions",
+      "fullDescription": "Life,Minion064 Grants (69–74)% of Life Recovery to Minions",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary craftingminion",
+          "tag": "minion"
+        },
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "64",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskHealsOthers",
+      "modalType": "normal",
+      "family": "FlaskHealsOthers",
+      "modifierName": "Necromancer's",
+      "levelRequirement": 82,
+      "valueRange": "75–80",
+      "modifierEffect": "Life,Minion082 Grants % of Life Recovery to Minions",
+      "fullDescription": "Life,Minion082 Grants (75–80)% of Life Recovery to Minions",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary craftingminion",
+          "tag": "minion"
+        },
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "82",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoverySpeed",
+      "modalType": "normal",
+      "family": "FlaskRecoverySpeed",
+      "modifierName": "Dense",
+      "levelRequirement": 1,
+      "valueRange": "41–45",
+      "modifierEffect": "01 % increased Recovery rate",
+      "fullDescription": "01 (41–45)% increased Recovery rate",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoverySpeed",
+      "modalType": "normal",
+      "family": "FlaskRecoverySpeed",
+      "modifierName": "Undiluted",
+      "levelRequirement": 15,
+      "valueRange": "46–50",
+      "modifierEffect": "015 % increased Recovery rate",
+      "fullDescription": "015 (46–50)% increased Recovery rate",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "15",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoverySpeed",
+      "modalType": "normal",
+      "family": "FlaskRecoverySpeed",
+      "modifierName": "Hearty",
+      "levelRequirement": 31,
+      "valueRange": "51–55",
+      "modifierEffect": "031 % increased Recovery rate",
+      "fullDescription": "031 (51–55)% increased Recovery rate",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "31",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoverySpeed",
+      "modalType": "normal",
+      "family": "FlaskRecoverySpeed",
+      "modifierName": "Viscous",
+      "levelRequirement": 46,
+      "valueRange": "56–60",
+      "modifierEffect": "046 % increased Recovery rate",
+      "fullDescription": "046 (56–60)% increased Recovery rate",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "46",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoverySpeed",
+      "modalType": "normal",
+      "family": "FlaskRecoverySpeed",
+      "modifierName": "Condensed",
+      "levelRequirement": 61,
+      "valueRange": "61–65",
+      "modifierEffect": "061 % increased Recovery rate",
+      "fullDescription": "061 (61–65)% increased Recovery rate",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "61",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoverySpeed",
+      "modalType": "normal",
+      "family": "FlaskRecoverySpeed",
+      "modifierName": "Catalysed",
+      "levelRequirement": 81,
+      "valueRange": "66–70",
+      "modifierEffect": "081 % increased Recovery rate",
+      "fullDescription": "081 (66–70)% increased Recovery rate",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "81",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoverySpeed",
+      "modalType": "normal",
+      "family": "FlaskRecoverySpeed",
+      "modifierName": "Simmering",
+      "levelRequirement": 3,
+      "valueRange": "20–23",
+      "modifierEffect": "03 % of Recovery applied Instantly",
+      "fullDescription": "03 (20–23)% of Recovery applied Instantly",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "3",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoverySpeed",
+      "modalType": "normal",
+      "family": "FlaskRecoverySpeed",
+      "modifierName": "Effervescent",
+      "levelRequirement": 27,
+      "valueRange": "24–27",
+      "modifierEffect": "027 % of Recovery applied Instantly",
+      "fullDescription": "027 (24–27)% of Recovery applied Instantly",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "27",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlaskRecoverySpeed",
+      "modalType": "normal",
+      "family": "FlaskRecoverySpeed",
+      "modifierName": "Bubbling",
+      "levelRequirement": 46,
+      "valueRange": "28–30",
+      "modifierEffect": "046 % of Recovery applied Instantly",
+      "fullDescription": "046 (28–30)% of Recovery applied Instantly",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "46",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Mana_Flasks#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:35:04.676Z"
+    }
+  ]
+}

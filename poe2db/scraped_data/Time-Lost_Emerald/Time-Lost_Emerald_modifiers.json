@@ -1,0 +1,3951 @@
+{
+  "metadata": {
+    "scrapedAt": "2025-09-18T10:36:17.535Z",
+    "totalRecords": 135,
+    "license": "CC BY-NC-SA 3.0",
+    "source": "poe2db.tw",
+    "page": "Time-Lost_Emerald"
+  },
+  "modifiers": [
+    {
+      "modalId": "collapseOnenormal1JewelRadiusLargerRadius",
+      "modalType": "normal",
+      "family": "JewelRadiusLargerRadius",
+      "modifierName": "Greater",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "11 Upgrades Radius to Mediumlocal jewel effect base radius [150]",
+      "fullDescription": "11 Upgrades Radius to Mediumlocal jewel effect base radius [150]",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal1JewelRadiusLargerRadius",
+      "modalType": "normal",
+      "family": "JewelRadiusLargerRadius",
+      "modifierName": "Grand",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "11 Upgrades Radius to Largelocal jewel effect base radius [300]",
+      "fullDescription": "11 Upgrades Radius to Largelocal jewel effect base radius [300]",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal2JewelRadiusSmallNodeEffect",
+      "modalType": "normal",
+      "family": "JewelRadiusSmallNodeEffect",
+      "modifierName": "of Potency",
+      "levelRequirement": 1,
+      "valueRange": "15–25",
+      "modifierEffect": "11 % increased Effect of Small Passive Skills in Radius",
+      "fullDescription": "11 (15–25)% increased Effect of Small Passive Skills in Radius",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal2JewelRadiusSmallNodeEffect",
+      "modalType": "normal",
+      "family": "JewelRadiusSmallNodeEffect",
+      "modifierName": "of Influence",
+      "levelRequirement": 1,
+      "valueRange": "15–25",
+      "modifierEffect": "11 % increased Effect of Small Passive Skills in Radius",
+      "fullDescription": "11 (15–25)% increased Effect of Small Passive Skills in Radius",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal2JewelRadiusNotableEffect",
+      "modalType": "normal",
+      "family": "JewelRadiusNotableEffect",
+      "modifierName": "of Supremacy",
+      "levelRequirement": 1,
+      "valueRange": "15–25",
+      "modifierEffect": "11 % increased Effect of Notable Passive Skills in Radius",
+      "fullDescription": "11 (15–25)% increased Effect of Notable Passive Skills in Radius",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedAccuracyPercent",
+      "modalType": "normal",
+      "family": "IncreasedAccuracyPercent",
+      "modifierName": "Accurate",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Attack11 % increased Accuracy Rating",
+      "fullDescription": "Attack11 (1–2)% increased Accuracy Rating",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal2AilmentChance",
+      "modalType": "normal",
+      "family": "AilmentChance",
+      "modifierName": "of Ailing",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "Ailment11 % increased chance to inflict Ailments",
+      "fullDescription": "Ailment11 (3–7)% increased chance to inflict Ailments",
+      "badges": [
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal1AilmentEffect",
+      "modalType": "normal",
+      "family": "AilmentEffect",
+      "modifierName": "Acrimonious",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "Damage,Ailment11 % increased Magnitude of Ailments you inflict",
+      "fullDescription": "Damage,Ailment11 (3–7)% increased Magnitude of Ailments you inflict",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal2AilmentThreshold",
+      "modalType": "normal",
+      "family": "AilmentThreshold",
+      "modifierName": "of Enduring",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "11 % increased Elemental Ailment Threshold",
+      "fullDescription": "11 (2–3)% increased Elemental Ailment Threshold",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CriticalStrikeChanceIncrease",
+      "modalType": "normal",
+      "family": "CriticalStrikeChanceIncrease",
+      "modifierName": "of Deadliness",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "Attack,Critical11 % increased Critical Hit Chance for Attacks",
+      "fullDescription": "Attack,Critical11 (3–7)% increased Critical Hit Chance for Attacks",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcrit",
+          "tag": "critical"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CriticalStrikeMultiplier",
+      "modalType": "normal",
+      "family": "CriticalStrikeMultiplier",
+      "modifierName": "of Demolishing",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Attack,Critical11 % increased Critical Damage Bonus for Attack Damage",
+      "fullDescription": "Attack,Critical11 (5–10)% increased Critical Damage Bonus for Attack Damage",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcrit",
+          "tag": "critical"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal1AttackDamage",
+      "modalType": "normal",
+      "family": "AttackDamage",
+      "modifierName": "Combat",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Damage,Attack11 % increased Attack Damage",
+      "fullDescription": "Damage,Attack11 (1–2)% increased Attack Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal2IncreasedAttackSpeed",
+      "modalType": "normal",
+      "family": "IncreasedAttackSpeed",
+      "modifierName": "of Alacrity",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Attack,Speed11 % increased Attack Speed",
+      "fullDescription": "Attack,Speed11 (1–2)% increased Attack Speed",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SpecificWeaponDamage",
+      "modalType": "normal",
+      "family": "SpecificWeaponDamage",
+      "modifierName": "Sinister",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "Damage,Attack11 % increased Damage with Axes",
+      "fullDescription": "Damage,Attack11 (2–3)% increased Damage with Axes",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SpecificWeaponDamage",
+      "modalType": "normal",
+      "family": "SpecificWeaponDamage",
+      "modifierName": "Perforating",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "Damage,Attack11 % increased Damage with Bows",
+      "fullDescription": "Damage,Attack11 (2–3)% increased Damage with Bows",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SpecificWeaponDamage",
+      "modalType": "normal",
+      "family": "SpecificWeaponDamage",
+      "modifierName": "Lethal",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "Damage,Attack11 % increased Damage with Daggers",
+      "fullDescription": "Damage,Attack11 (2–3)% increased Damage with Daggers",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SpecificWeaponDamage",
+      "modalType": "normal",
+      "family": "SpecificWeaponDamage",
+      "modifierName": "Monk's",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Damage,Attack11 % increased Damage with Quarterstaves",
+      "fullDescription": "Damage,Attack11 (1–2)% increased Damage with Quarterstaves",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SpecificWeaponDamage",
+      "modalType": "normal",
+      "family": "SpecificWeaponDamage",
+      "modifierName": "Vicious",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Damage,Attack11 % increased Damage with Swords",
+      "fullDescription": "Damage,Attack11 (1–2)% increased Damage with Swords",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SpecificWeaponSpeed",
+      "modalType": "normal",
+      "family": "SpecificWeaponSpeed",
+      "modifierName": "of Cleaving",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Attack,Speed11 % increased Attack Speed with Axes",
+      "fullDescription": "Attack,Speed11 (1–2)% increased Attack Speed with Axes",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SpecificWeaponSpeed",
+      "modalType": "normal",
+      "family": "SpecificWeaponSpeed",
+      "modifierName": "of Nocking",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Attack,Speed11 % increased Attack Speed with Bows",
+      "fullDescription": "Attack,Speed11 (1–2)% increased Attack Speed with Bows",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SpecificWeaponSpeed",
+      "modalType": "normal",
+      "family": "SpecificWeaponSpeed",
+      "modifierName": "of Slicing",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Attack,Speed11 % increased Attack Speed with Daggers",
+      "fullDescription": "Attack,Speed11 (1–2)% increased Attack Speed with Daggers",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SpecificWeaponSpeed",
+      "modalType": "normal",
+      "family": "SpecificWeaponSpeed",
+      "modifierName": "of Sequencing",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Attack,Speed11 % increased Attack Speed with Quarterstaves",
+      "fullDescription": "Attack,Speed11 (1–2)% increased Attack Speed with Quarterstaves",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SpecificWeaponSpeed",
+      "modalType": "normal",
+      "family": "SpecificWeaponSpeed",
+      "modifierName": "of Fencing",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Attack,Speed11 % increased Attack Speed with Swords",
+      "fullDescription": "Attack,Speed11 (1–2)% increased Attack Speed with Swords",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BlindEffect",
+      "modalType": "normal",
+      "family": "BlindEffect",
+      "modifierName": "Stifling",
+      "levelRequirement": 1,
+      "valueRange": "3–5",
+      "modifierEffect": "11 % increased Blind Effect",
+      "fullDescription": "11 (3–5)% increased Blind Effect",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal2BlindOnHit",
+      "modalType": "normal",
+      "family": "BlindOnHit",
+      "modifierName": "of Blinding",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "Attack11 1% chance to Blind Enemies on Hit with Attacks",
+      "fullDescription": "Attack11 1% chance to Blind Enemies on Hit with Attacks",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal1DamageVsRareOrUnique",
+      "modalType": "normal",
+      "family": "DamageVsRareOrUnique",
+      "modifierName": "Slaying",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "Damage11 % increased Damage with Hits against Rare and Unique Enemies",
+      "fullDescription": "Damage11 (2–3)% increased Damage with Hits against Rare and Unique Enemies",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SpecificWeaponAccuracy",
+      "modalType": "normal",
+      "family": "SpecificWeaponAccuracy",
+      "modifierName": "Precise",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Attack11 % increased Accuracy Rating with Bows",
+      "fullDescription": "Attack11 (1–2)% increased Accuracy Rating with Bows",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ChainFromTerrain",
+      "modalType": "normal",
+      "family": "ChainFromTerrain",
+      "modifierName": "of Chaining",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "11 Projectiles have % chance to Chain an additional time from terrain",
+      "fullDescription": "11 Projectiles have (1–2)% chance to Chain an additional time from terrain",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CharmDuration",
+      "modalType": "normal",
+      "family": "CharmDuration",
+      "modifierName": "of the Woodland",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "11 % increased Charm Effect Duration",
+      "fullDescription": "11 (1–2)% increased Charm Effect Duration",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.098Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CharmChargesGained",
+      "modalType": "normal",
+      "family": "CharmChargesGained",
+      "modifierName": "of the Thicker",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "11 % increased Charm Charges gained",
+      "fullDescription": "11 (3–7)% increased Charm Charges gained",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1CharmDamageWhileUsing",
+      "modalType": "normal",
+      "family": "CharmDamageWhileUsing",
+      "modifierName": "Verdant",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "11 % increased Damage while you have an active Charm",
+      "fullDescription": "11 (2–3)% increased Damage while you have an active Charm",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CooldownRecovery",
+      "modalType": "normal",
+      "family": "CooldownRecovery",
+      "modifierName": "of Chronomancy",
+      "levelRequirement": 1,
+      "valueRange": "1–3",
+      "modifierEffect": "11 % increased Cooldown Recovery Rate",
+      "fullDescription": "11 (1–3)% increased Cooldown Recovery Rate",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1CriticalAilmentEffect",
+      "modalType": "normal",
+      "family": "CriticalAilmentEffect",
+      "modifierName": "Rancorous",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Damage,Critical,Ailment11 % increased Magnitude of Damaging Ailments you inflict with Critical Hits",
+      "fullDescription": "Damage,Critical,Ailment11 (5–10)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcrit",
+          "tag": "critical"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1CrossbowDamage",
+      "modalType": "normal",
+      "family": "CrossbowDamage",
+      "modifierName": "Bolting",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "Damage,Attack11 % increased Damage with Crossbows",
+      "fullDescription": "Damage,Attack11 (2–3)% increased Damage with Crossbows",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CrossbowReloadSpeed",
+      "modalType": "normal",
+      "family": "CrossbowReloadSpeed",
+      "modifierName": "of Reloading",
+      "levelRequirement": 1,
+      "valueRange": "5–7",
+      "modifierEffect": "Attack,Speed11 % increased Crossbow Reload Speed",
+      "fullDescription": "Attack,Speed11 (5–7)% increased Crossbow Reload Speed",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CrossbowSpeed",
+      "modalType": "normal",
+      "family": "CrossbowSpeed",
+      "modifierName": "of Rapidity",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Attack,Speed11 % increased Attack Speed with Crossbows",
+      "fullDescription": "Attack,Speed11 (1–2)% increased Attack Speed with Crossbows",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SpecificWeaponCritChance",
+      "modalType": "normal",
+      "family": "SpecificWeaponCritChance",
+      "modifierName": "of Backstabbing",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "Attack,Critical11 % increased Critical Hit Chance with Daggers",
+      "fullDescription": "Attack,Critical11 (3–7)% increased Critical Hit Chance with Daggers",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcrit",
+          "tag": "critical"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DamagingAilmentDuration",
+      "modalType": "normal",
+      "family": "DamagingAilmentDuration",
+      "modifierName": "of Suffusion",
+      "levelRequirement": 1,
+      "valueRange": "3–5",
+      "modifierEffect": "Ailment11 % increased Duration of Damaging Ailments on Enemies",
+      "fullDescription": "Ailment11 (3–5)% increased Duration of Damaging Ailments on Enemies",
+      "badges": [
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DazeBuildup",
+      "modalType": "normal",
+      "family": "DazeBuildup",
+      "modifierName": "of Dazing",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "11 1% chance to Daze on Hit",
+      "fullDescription": "11 1% chance to Daze on Hit",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DebuffTime",
+      "modalType": "normal",
+      "family": "DebuffTime",
+      "modifierName": "of Diminishing",
+      "levelRequirement": 1,
+      "valueRange": "3–5",
+      "modifierEffect": "11 Debuffs on you expire % faster",
+      "fullDescription": "11 Debuffs on you expire (3–5)% faster",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ElementalAilmentDuration",
+      "modalType": "normal",
+      "family": "ElementalAilmentDuration",
+      "modifierName": "of Suffering",
+      "levelRequirement": 1,
+      "valueRange": "3–5",
+      "modifierEffect": "Elemental,Ailment11 % increased Duration of Ignite, Shock and Chill on Enemies",
+      "fullDescription": "Elemental,Ailment11 (3–5)% increased Duration of Ignite, Shock and Chill on Enemies",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary ",
+          "tag": "elemental"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1ElementalDamagePercent",
+      "modalType": "normal",
+      "family": "ElementalDamagePercent",
+      "modifierName": "Prismatic",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Damage,Elemental11 % increased Elemental Damage",
+      "fullDescription": "Damage,Elemental11 (1–2)% increased Elemental Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary ",
+          "tag": "elemental"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1EvasionRatingPercent",
+      "modalType": "normal",
+      "family": "EvasionRatingPercent",
+      "modifierName": "Evasive",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "Defences11 % increased Evasion Rating",
+      "fullDescription": "Defences11 (2–3)% increased Evasion Rating",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FasterAilmentDamage",
+      "modalType": "normal",
+      "family": "FasterAilmentDamage",
+      "modifierName": "of Decrepifying",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "Ailment11 Damaging Ailments deal damage % faster",
+      "fullDescription": "Ailment11 Damaging Ailments deal damage (2–3)% faster",
+      "badges": [
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlailCriticalChance",
+      "modalType": "normal",
+      "family": "FlailCriticalChance",
+      "modifierName": "of Thrashing",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "Attack,Critical11 % increased Critical Hit Chance with Flails",
+      "fullDescription": "Attack,Critical11 (3–7)% increased Critical Hit Chance with Flails",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcrit",
+          "tag": "critical"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FlailDamage",
+      "modalType": "normal",
+      "family": "FlailDamage",
+      "modifierName": "Flailing",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Damage,Attack11 % increased Damage with Flails",
+      "fullDescription": "Damage,Attack11 (1–2)% increased Damage with Flails",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2BeltFlaskChargesGained",
+      "modalType": "normal",
+      "family": "BeltFlaskChargesGained",
+      "modifierName": "of Gathering",
+      "levelRequirement": 1,
+      "valueRange": "3–5",
+      "modifierEffect": "11 % increased Flask Charges gained",
+      "fullDescription": "11 (3–5)% increased Flask Charges gained",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskDuration",
+      "modalType": "normal",
+      "family": "FlaskDuration",
+      "modifierName": "of Prolonging",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "11 % increased Flask Effect Duration",
+      "fullDescription": "11 (1–2)% increased Flask Effect Duration",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ForkingProjectiles",
+      "modalType": "normal",
+      "family": "ForkingProjectiles",
+      "modifierName": "of Forking",
+      "levelRequirement": 1,
+      "valueRange": "5–7",
+      "modifierEffect": "11 Projectiles have % chance for an additional Projectile when Forking",
+      "fullDescription": "11 Projectiles have (5–7)% chance for an additional Projectile when Forking",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1HeraldDamage",
+      "modalType": "normal",
+      "family": "HeraldDamage",
+      "modifierName": "Heralding",
+      "levelRequirement": 1,
+      "valueRange": "2–4",
+      "modifierEffect": "11 Herald Skills deal % increased Damage",
+      "fullDescription": "11 Herald Skills deal (2–4)% increased Damage",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskLifeRecovery",
+      "modalType": "normal",
+      "family": "FlaskLifeRecovery",
+      "modifierName": "of Recovery",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "Life11 % increased Life Recovery from Flasks",
+      "fullDescription": "Life11 (2–3)% increased Life Recovery from Flasks",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskChargeGenerationPercent",
+      "modalType": "normal",
+      "family": "FlaskChargeGenerationPercent",
+      "modifierName": "of Pathfinding",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "11 % increased Life Flask Charges gained",
+      "fullDescription": "11 (5–10)% increased Life Flask Charges gained",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskChargeGenerationPercent",
+      "modalType": "normal",
+      "family": "FlaskChargeGenerationPercent",
+      "modifierName": "of Fountains",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "11 % increased Mana Flask Charges gained",
+      "fullDescription": "11 (5–10)% increased Mana Flask Charges gained",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LightningDamagePercentage",
+      "modalType": "normal",
+      "family": "LightningDamagePercentage",
+      "modifierName": "Humming",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Damage,Elemental,Lightning11 % increased Lightning Damage",
+      "fullDescription": "Damage,Elemental,Lightning11 (1–2)% increased Lightning Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary ",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LightningResistancePenetration",
+      "modalType": "normal",
+      "family": "LightningResistancePenetration",
+      "modifierName": "Surging",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Damage,Elemental,Lightning11 Damage Penetrates % Lightning Resistance",
+      "fullDescription": "Damage,Elemental,Lightning11 Damage Penetrates (1–2)% Lightning Resistance",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary ",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FlaskManaRecovery",
+      "modalType": "normal",
+      "family": "FlaskManaRecovery",
+      "modifierName": "of Quenching",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Mana11 % increased Mana Recovery from Flasks",
+      "fullDescription": "Mana11 (1–2)% increased Mana Recovery from Flasks",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary ",
+          "tag": "mana"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ManaLeechAmount",
+      "modalType": "normal",
+      "family": "ManaLeechAmount",
+      "modifierName": "of Thirsting",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Mana11 % increased amount of Mana Leeched",
+      "fullDescription": "Mana11 (1–2)% increased amount of Mana Leeched",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary ",
+          "tag": "mana"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CurseCastSpeed",
+      "modalType": "normal",
+      "family": "CurseCastSpeed",
+      "modifierName": "of Targeting",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "Speed,Curse11 Mark Skills have % increased Use Speed",
+      "fullDescription": "Speed,Curse11 Mark Skills have (2–3)% increased Use Speed",
+      "badges": [
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "Curse",
+          "class": "badge bg-primary ",
+          "tag": "curse"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MarkDuration",
+      "modalType": "normal",
+      "family": "MarkDuration",
+      "modifierName": "of Tracking",
+      "levelRequirement": 1,
+      "valueRange": "3–4",
+      "modifierEffect": "11 Mark Skills have % increased Skill Effect Duration",
+      "fullDescription": "11 Mark Skills have (3–4)% increased Skill Effect Duration",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1CurseEffectiveness",
+      "modalType": "normal",
+      "family": "CurseEffectiveness",
+      "modifierName": "Marking",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "Caster,Curse11 % increased Effect of your Mark Skills",
+      "fullDescription": "Caster,Curse11 (2–3)% increased Effect of your Mark Skills",
+      "badges": [
+        {
+          "text": "Caster",
+          "class": "badge bg-primary craftingcaster",
+          "tag": "caster"
+        },
+        {
+          "text": "Curse",
+          "class": "badge bg-primary ",
+          "tag": "curse"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MinionAccuracyRating",
+      "modalType": "normal",
+      "family": "MinionAccuracyRating",
+      "modifierName": "Training",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "Attack,Minion11 % increased Minion Accuracy Rating",
+      "fullDescription": "Attack,Minion11 (2–3)% increased Minion Accuracy Rating",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary ",
+          "tag": "minion"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MinionReviveSpeed",
+      "modalType": "normal",
+      "family": "MinionReviveSpeed",
+      "modifierName": "of Revival",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "Minion11 Minions Revive % faster",
+      "fullDescription": "Minion11 Minions Revive (3–7)% faster",
+      "badges": [
+        {
+          "text": "Minion",
+          "class": "badge bg-primary ",
+          "tag": "minion"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MovementVelocity",
+      "modalType": "normal",
+      "family": "MovementVelocity",
+      "modifierName": "of Speed",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "Speed11 1% increased Movement Speed",
+      "fullDescription": "Speed11 1% increased Movement Speed",
+      "badges": [
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ChanceToPierce",
+      "modalType": "normal",
+      "family": "ChanceToPierce",
+      "modifierName": "of Piercing",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "11 % chance to Pierce an Enemy",
+      "fullDescription": "11 (5–10)% chance to Pierce an Enemy",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2PinBuildup",
+      "modalType": "normal",
+      "family": "PinBuildup",
+      "modifierName": "of Pinning",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "11 % increased Pin Buildup",
+      "fullDescription": "11 (5–10)% increased Pin Buildup",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2PoisonChanceIncrease",
+      "modalType": "normal",
+      "family": "PoisonChanceIncrease",
+      "modifierName": "of Poisoning",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "11 1% chance to Poison on Hit",
+      "fullDescription": "11 1% chance to Poison on Hit",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1PoisonEffect",
+      "modalType": "normal",
+      "family": "PoisonEffect",
+      "modifierName": "Venomous",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "Damage,Ailment11 % increased Magnitude of Poison you inflict",
+      "fullDescription": "Damage,Ailment11 (3–7)% increased Magnitude of Poison you inflict",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2PoisonDuration",
+      "modalType": "normal",
+      "family": "PoisonDuration",
+      "modifierName": "of Infection",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "Chaos,Ailment11 % increased Poison Duration",
+      "fullDescription": "Chaos,Ailment11 (3–7)% increased Poison Duration",
+      "badges": [
+        {
+          "text": "Chaos",
+          "class": "badge bg-primary craftingchaos",
+          "tag": "chaos"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1ProjectileDamage",
+      "modalType": "normal",
+      "family": "ProjectileDamage",
+      "modifierName": "Archer's",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Damage11 % increased Projectile Damage",
+      "fullDescription": "Damage11 (1–2)% increased Projectile Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1ProjectileSpeed",
+      "modalType": "normal",
+      "family": "ProjectileSpeed",
+      "modifierName": "Soaring",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "Speed11 % increased Projectile Speed",
+      "fullDescription": "Speed11 (2–3)% increased Projectile Speed",
+      "badges": [
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2QuarterstaffFreezeBuildup",
+      "modalType": "normal",
+      "family": "QuarterstaffFreezeBuildup",
+      "modifierName": "of Glaciers",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "11 % increased Freeze Buildup with Quarterstaves",
+      "fullDescription": "11 (5–10)% increased Freeze Buildup with Quarterstaves",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1EquipmentModifierEffect",
+      "modalType": "normal",
+      "family": "EquipmentModifierEffect",
+      "modifierName": "Fletching",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "11 % increased bonuses gained from Equipped Quiver",
+      "fullDescription": "11 (2–3)% increased bonuses gained from Equipped Quiver",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ShockChanceIncrease",
+      "modalType": "normal",
+      "family": "ShockChanceIncrease",
+      "modifierName": "of Shocking",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "11 % increased chance to Shock",
+      "fullDescription": "11 (2–3)% increased chance to Shock",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ShockDuration",
+      "modalType": "normal",
+      "family": "ShockDuration",
+      "modifierName": "of Paralyzing",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "Elemental,Lightning,Ailment11 % increased Shock Duration",
+      "fullDescription": "Elemental,Lightning,Ailment11 (2–3)% increased Shock Duration",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary ",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1ShockEffect",
+      "modalType": "normal",
+      "family": "ShockEffect",
+      "modifierName": "Jolting",
+      "levelRequirement": 1,
+      "valueRange": "5–7",
+      "modifierEffect": "Elemental,Lightning,Ailment11 % increased Magnitude of Shock you inflict",
+      "fullDescription": "Elemental,Lightning,Ailment11 (5–7)% increased Magnitude of Shock you inflict",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary ",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SlowPotency",
+      "modalType": "normal",
+      "family": "SlowPotency",
+      "modifierName": "of Hastening",
+      "levelRequirement": 1,
+      "valueRange": "2–5",
+      "modifierEffect": "11 % reduced Slowing Potency of Debuffs on You",
+      "fullDescription": "11 (2–5)% reduced Slowing Potency of Debuffs on You",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SpearAttackSpeed",
+      "modalType": "normal",
+      "family": "SpearAttackSpeed",
+      "modifierName": "of Spearing",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Attack,Speed11 % increased Attack Speed with Spears",
+      "fullDescription": "Attack,Speed11 (1–2)% increased Attack Speed with Spears",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SpearCriticalDamage",
+      "modalType": "normal",
+      "family": "SpearCriticalDamage",
+      "modifierName": "of Hunting",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Attack,Critical11 % increased Critical Damage Bonus with Spears",
+      "fullDescription": "Attack,Critical11 (5–10)% increased Critical Damage Bonus with Spears",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcrit",
+          "tag": "critical"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SpearDamage",
+      "modalType": "normal",
+      "family": "SpearDamage",
+      "modifierName": "Spearheaded",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Damage,Attack11 % increased Damage with Spears",
+      "fullDescription": "Damage,Attack11 (1–2)% increased Damage with Spears",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2IncreasedStunThresholdIfNoRecentStun",
+      "modalType": "normal",
+      "family": "IncreasedStunThresholdIfNoRecentStun",
+      "modifierName": "of Stoutness",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "11 % increased Stun Threshold if you haven't been Stunned Recently",
+      "fullDescription": "11 (2–3)% increased Stun Threshold if you haven't been Stunned Recently",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1TrapDamage",
+      "modalType": "normal",
+      "family": "TrapDamage",
+      "modifierName": "Trapping",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Damage11 % increased Trap Damage",
+      "fullDescription": "Damage11 (1–2)% increased Trap Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2TrapAndMineThrowSpeed",
+      "modalType": "normal",
+      "family": "TrapAndMineThrowSpeed",
+      "modifierName": "of Preparation",
+      "levelRequirement": 1,
+      "valueRange": "2–4",
+      "modifierEffect": "Speed11 % increased Trap Throwing Speed",
+      "fullDescription": "Speed11 (2–4)% increased Trap Throwing Speed",
+      "badges": [
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1UnarmedDamage",
+      "modalType": "normal",
+      "family": "UnarmedDamage",
+      "modifierName": "Punching",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Damage,Attack11 % increased Damage with Unarmed Attacks",
+      "fullDescription": "Damage,Attack11 (1–2)% increased Damage with Unarmed Attacks",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal2UnarmedAttackSpeed",
+      "modalType": "normal",
+      "family": "UnarmedAttackSpeed",
+      "modifierName": "of Jabbing",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Attack,Speed11 % increased Unarmed Attack Speed",
+      "fullDescription": "Attack,Speed11 (1–2)% increased Unarmed Attack Speed",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1ProjectileDamageIfMeleeHitRecently",
+      "modalType": "normal",
+      "family": "ProjectileDamageIfMeleeHitRecently",
+      "modifierName": "Retreating",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "Damage,Attack11 % increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds",
+      "fullDescription": "Damage,Attack11 (2–3)% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.099Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MeleeDamageIfProjectileHitRecently",
+      "modalType": "normal",
+      "family": "MeleeDamageIfProjectileHitRecently",
+      "modifierName": "Engaging",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "Damage,Attack11 % increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds",
+      "fullDescription": "Damage,Attack11 (2–3)% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnenormal1AllDamage",
+      "modalType": "normal",
+      "family": "AllDamage",
+      "modifierName": "Parrying",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "11 % increased Parry Damage",
+      "fullDescription": "11 (2–3)% increased Parry Damage",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ParriedDebuff",
+      "modalType": "normal",
+      "family": "ParriedDebuff",
+      "modifierName": "of Unsettling",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "11 % increased Parried Debuff Duration",
+      "fullDescription": "11 (5–10)% increased Parried Debuff Duration",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnenormal2StunThresholdDuringParry",
+      "modalType": "normal",
+      "family": "StunThresholdDuringParry",
+      "modifierName": "of Biding",
+      "levelRequirement": 1,
+      "valueRange": "8–12",
+      "modifierEffect": "11 % increased Stun Threshold while Parrying",
+      "fullDescription": "11 (8–12)% increased Stun Threshold while Parrying",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnenormal1CompanionDamage",
+      "modalType": "normal",
+      "family": "CompanionDamage",
+      "modifierName": "Kinship",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "Damage,Minion11 Companions deal % increased Damage",
+      "fullDescription": "Damage,Minion11 Companions deal (2–3)% increased Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary ",
+          "tag": "minion"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnenormal1CompanionLife",
+      "modalType": "normal",
+      "family": "CompanionLife",
+      "modifierName": "Kindred",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "Life,Minion11 Companions have % increased maximum Life",
+      "fullDescription": "Life,Minion11 Companions have (2–3)% increased maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary ",
+          "tag": "minion"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnenormal1HazardDamage",
+      "modalType": "normal",
+      "family": "HazardDamage",
+      "modifierName": "Hazardous",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "Damage11 % increased Hazard Damage",
+      "fullDescription": "Damage11 (2–3)% increased Hazard Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Defences,Attack1 % increased Armour(4–8)% increased Attack Damage",
+      "fullDescription": "Defences,Attack1 (5–10)% increased Armour(4–8)% increased Attack Damage",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "1 % increased Damage with Warcries(4–8)% increased Warcry Buff Effect",
+      "fullDescription": "1 (5–10)% increased Damage with Warcries(4–8)% increased Warcry Buff Effect",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Defences1 % increased Evasion Rating(4–8)% increased Totem Damage",
+      "fullDescription": "Defences1 (5–10)% increased Evasion Rating(4–8)% increased Totem Damage",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Defences1 % increased maximum Energy Shield(4–8)% increased Totem Damage",
+      "fullDescription": "Defences1 (5–10)% increased maximum Energy Shield(4–8)% increased Totem Damage",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Defences1 % increased Armour(4–8)% increased Totem Damage",
+      "fullDescription": "Defences1 (5–10)% increased Armour(4–8)% increased Totem Damage",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Defences1 % increased Evasion Rating(4–8)% increased Thorns damage",
+      "fullDescription": "Defences1 (5–10)% increased Evasion Rating(4–8)% increased Thorns damage",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Defences1 % increased maximum Energy Shield(4–8)% increased Thorns damage",
+      "fullDescription": "Defences1 (5–10)% increased maximum Energy Shield(4–8)% increased Thorns damage",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Defences1 % increased Armour(4–8)% increased Thorns damage",
+      "fullDescription": "Defences1 (5–10)% increased Armour(4–8)% increased Thorns damage",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "4–8",
+      "modifierEffect": "Defences,Caster1 % increased Spell Damage(5–10)% increased Evasion Rating",
+      "fullDescription": "Defences,Caster1 (4–8)% increased Spell Damage(5–10)% increased Evasion Rating",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "Caster",
+          "class": "badge bg-primary craftingcaster",
+          "tag": "caster"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "4–8",
+      "modifierEffect": "Defences,Caster1 % increased Spell Damage(5–10)% increased maximum Energy Shield",
+      "fullDescription": "Defences,Caster1 (4–8)% increased Spell Damage(5–10)% increased maximum Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "Caster",
+          "class": "badge bg-primary craftingcaster",
+          "tag": "caster"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "4–8",
+      "modifierEffect": "Defences,Caster1 % increased Spell Damage(5–10)% increased Armour",
+      "fullDescription": "Defences,Caster1 (4–8)% increased Spell Damage(5–10)% increased Armour",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "Caster",
+          "class": "badge bg-primary craftingcaster",
+          "tag": "caster"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Ailment1 15% increased chance to Poison% increased Magnitude of Poison you inflict",
+      "fullDescription": "Ailment1 15% increased chance to Poison(5–10)% increased Magnitude of Poison you inflict",
+      "badges": [
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Defences,Minion1 % increased Evasion RatingMinions deal (4–8)% increased Damage",
+      "fullDescription": "Defences,Minion1 (5–10)% increased Evasion RatingMinions deal (4–8)% increased Damage",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary ",
+          "tag": "minion"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Defences,Minion1 % increased maximum Energy ShieldMinions deal (4–8)% increased Damage",
+      "fullDescription": "Defences,Minion1 (5–10)% increased maximum Energy ShieldMinions deal (4–8)% increased Damage",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary ",
+          "tag": "minion"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Defences,Minion1 % increased ArmourMinions deal (4–8)% increased Damage",
+      "fullDescription": "Defences,Minion1 (5–10)% increased ArmourMinions deal (4–8)% increased Damage",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary ",
+          "tag": "minion"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "4–8",
+      "modifierEffect": "Elemental,Lightning1 % increased Lightning DamageDamage Penetrates (4–7)% Lightning Resistance",
+      "fullDescription": "Elemental,Lightning1 (4–8)% increased Lightning DamageDamage Penetrates (4–7)% Lightning Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary ",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "10–20",
+      "modifierEffect": "1 % increased Magnitude of Abyssal Wasting you inflict",
+      "fullDescription": "1 (10–20)% increased Magnitude of Abyssal Wasting you inflict",
+      "badges": [
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Defences,Attack1 % increased maximum Energy Shield(4–8)% increased Attack Damage",
+      "fullDescription": "Defences,Attack1 (5–10)% increased maximum Energy Shield(4–8)% increased Attack Damage",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Defences,Attack1 % increased Evasion Rating(4–8)% increased Attack Damage",
+      "fullDescription": "Defences,Attack1 (5–10)% increased Evasion Rating(4–8)% increased Attack Damage",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "8–15",
+      "modifierEffect": "Aura1 % increased Presence Area of EffectAura Skills have (2–4)% increased Magnitudes",
+      "fullDescription": "Aura1 (8–15)% increased Presence Area of EffectAura Skills have (2–4)% increased Magnitudes",
+      "badges": [
+        {
+          "text": "Aura",
+          "class": "badge bg-primary ",
+          "tag": "aura"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Ailment1 15% increased chance to inflict Bleeding% increased Magnitude of Bleeding you inflict",
+      "fullDescription": "Ailment1 15% increased chance to inflict Bleeding(5–10)% increased Magnitude of Bleeding you inflict",
+      "badges": [
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "4–8",
+      "modifierEffect": "Chaos1 % increased Chaos Damage(3–6)% increased Withered Magnitude",
+      "fullDescription": "Chaos1 (4–8)% increased Chaos Damage(3–6)% increased Withered Magnitude",
+      "badges": [
+        {
+          "text": "Chaos",
+          "class": "badge bg-primary craftingchaos",
+          "tag": "chaos"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "4–8",
+      "modifierEffect": "Elemental,Cold1 % increased Cold DamageDamage Penetrates (4–7)% Cold Resistance",
+      "fullDescription": "Elemental,Cold1 (4–8)% increased Cold DamageDamage Penetrates (4–7)% Cold Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary ",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Minion1 Companions deal % increased DamageCompanions have (5–10)% increased maximum Life",
+      "fullDescription": "Minion1 Companions deal (5–10)% increased DamageCompanions have (5–10)% increased maximum Life",
+      "badges": [
+        {
+          "text": "Minion",
+          "class": "badge bg-primary ",
+          "tag": "minion"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "4–8",
+      "modifierEffect": "Elemental,Ailment1 % increased Elemental Damage(4–8)% increased Magnitude of Ailments you inflict",
+      "fullDescription": "Elemental,Ailment1 (4–8)% increased Elemental Damage(4–8)% increased Magnitude of Ailments you inflict",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary ",
+          "tag": "elemental"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "4–8",
+      "modifierEffect": "Elemental1 % increased Exposure Effect",
+      "fullDescription": "Elemental1 (4–8)% increased Exposure Effect",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary ",
+          "tag": "elemental"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "4–8",
+      "modifierEffect": "Elemental,Fire1 % increased Fire DamageDamage Penetrates (4–7)% Fire Resistance",
+      "fullDescription": "Elemental,Fire1 (4–8)% increased Fire DamageDamage Penetrates (4–7)% Fire Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary ",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "4–8",
+      "modifierEffect": "Defences,Physical1 % increased Global Physical DamageBreak (4–8)% increased Armour",
+      "fullDescription": "Defences,Physical1 (4–8)% increased Global Physical DamageBreak (4–8)% increased Armour",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated1AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "Lightless",
+      "levelRequirement": 1,
+      "valueRange": "4–8",
+      "modifierEffect": "Minion1 Minions have % increased maximum Lifeminion area of effect +% [3,6]",
+      "fullDescription": "Minion1 Minions have (4–8)% increased maximum Lifeminion area of effect +% [3,6]",
+      "badges": [
+        {
+          "text": "Minion",
+          "class": "badge bg-primary ",
+          "tag": "minion"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated2AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "of the Abyss",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Attribute1 % increased Dexterity",
+      "fullDescription": "Attribute1 (1–2)% increased Dexterity",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary ",
+          "tag": "attribute"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated2AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "of the Abyss",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Attribute1 % increased Intelligence",
+      "fullDescription": "Attribute1 (1–2)% increased Intelligence",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary ",
+          "tag": "attribute"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "collapseOnedesecrated2AbyssJewelMod",
+      "modalType": "desecrated",
+      "family": "AbyssJewelMod",
+      "modifierName": "of the Abyss",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Attribute1 % increased Strength",
+      "fullDescription": "Attribute1 (1–2)% increased Strength",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary ",
+          "tag": "attribute"
+        },
+        {
+          "text": "",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "VaalOrbCorruptedEnchantment",
+      "modalType": "vaal_corrupted",
+      "family": "",
+      "modifierName": "1",
+      "levelRequirement": 0,
+      "valueRange": "",
+      "modifierEffect": "1",
+      "fullDescription": "1",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "VaalOrbCorruptedEnchantment",
+      "modalType": "vaal_corrupted",
+      "family": "",
+      "modifierName": "1",
+      "levelRequirement": 0,
+      "valueRange": "",
+      "modifierEffect": "1",
+      "fullDescription": "1",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "VaalOrbCorruptedEnchantment",
+      "modalType": "vaal_corrupted",
+      "family": "",
+      "modifierName": "1",
+      "levelRequirement": 0,
+      "valueRange": "",
+      "modifierEffect": "1",
+      "fullDescription": "1",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "VaalOrbCorruptedEnchantment",
+      "modalType": "vaal_corrupted",
+      "family": "",
+      "modifierName": "1",
+      "levelRequirement": 0,
+      "valueRange": "",
+      "modifierEffect": "1",
+      "fullDescription": "1",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "VaalOrbCorruptedEnchantment",
+      "modalType": "vaal_corrupted",
+      "family": "",
+      "modifierName": "1",
+      "levelRequirement": 0,
+      "valueRange": "",
+      "modifierEffect": "1",
+      "fullDescription": "1",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "VaalOrbCorruptedEnchantment",
+      "modalType": "vaal_corrupted",
+      "family": "",
+      "modifierName": "1",
+      "levelRequirement": 0,
+      "valueRange": "",
+      "modifierEffect": "1",
+      "fullDescription": "1",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "VaalOrbCorruptedEnchantment",
+      "modalType": "vaal_corrupted",
+      "family": "",
+      "modifierName": "1",
+      "levelRequirement": 0,
+      "valueRange": "",
+      "modifierEffect": "1",
+      "fullDescription": "1",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "VaalOrbCorruptedEnchantment",
+      "modalType": "vaal_corrupted",
+      "family": "",
+      "modifierName": "1",
+      "levelRequirement": 0,
+      "valueRange": "",
+      "modifierEffect": "1",
+      "fullDescription": "1",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "VaalOrbCorruptedEnchantment",
+      "modalType": "vaal_corrupted",
+      "family": "",
+      "modifierName": "1",
+      "levelRequirement": 0,
+      "valueRange": "",
+      "modifierEffect": "1",
+      "fullDescription": "1",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "VaalOrbCorruptedEnchantment",
+      "modalType": "vaal_corrupted",
+      "family": "",
+      "modifierName": "1",
+      "levelRequirement": 0,
+      "valueRange": "",
+      "modifierEffect": "1",
+      "fullDescription": "1",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    },
+    {
+      "modalId": "VaalOrbCorruptedEnchantment",
+      "modalType": "vaal_corrupted",
+      "family": "",
+      "modifierName": "1",
+      "levelRequirement": 0,
+      "valueRange": "",
+      "modifierEffect": "1",
+      "fullDescription": "1",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Time-Lost_Emerald#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:34:22.100Z"
+    }
+  ]
+}

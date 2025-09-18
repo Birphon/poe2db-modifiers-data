@@ -1,0 +1,39 @@
+-- PoE2 Precursor_Tablet Modifiers Database
+-- License: CC BY-NC-SA 3.0
+-- Source: poe2db.tw
+-- Scraped: 2025-09-18T10:36:17.588Z
+
+CREATE TABLE IF NOT EXISTS poe2_precursor_tablet_modifiers (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    modal_id TEXT,
+    modal_type TEXT,
+    family TEXT,
+    modifier_name TEXT,
+    level_requirement INTEGER,
+    value_range TEXT,
+    modifier_effect TEXT,
+    full_description TEXT,
+    badges TEXT, -- JSON string
+    source_url TEXT,
+    scraped_at DATETIME
+);
+
+DELETE FROM poe2_precursor_tablet_modifiers;
+
+INSERT INTO poe2_precursor_tablet_modifiers (modal_id, modal_type, family, modifier_name, level_requirement, value_range, modifier_effect, full_description, badges, source_url, scraped_at) VALUES
+('collapseOnenormal1MapDroppedItemQuantityIncrease', 'normal', 'MapDroppedItemQuantityIncrease', 'Plundering', 1, '3–7', '01 % increased Quantity of Items found in your Maps', '01 (3–7)% increased Quantity of Items found in your Maps', '[{"text":"0","class":"badge rounded-pill bg-danger","tag":""},{"text":"1","class":"d-none badge rounded-pill bg-secondary","tag":""}]', 'https://poe2db.tw/us/Precursor_Tablet#ModifiersCalc', '2025-09-18T10:35:58.748Z'),
+('collapseOnenormal1MapDroppedItemRarityIncrease', 'normal', 'MapDroppedItemRarityIncrease', 'Collector''s', 1, '7–10', '01 % increased Rarity of Items found in your Maps', '01 (7–10)% increased Rarity of Items found in your Maps', '[{"text":"0","class":"badge rounded-pill bg-danger","tag":""},{"text":"1","class":"d-none badge rounded-pill bg-secondary","tag":""}]', 'https://poe2db.tw/us/Precursor_Tablet#ModifiersCalc', '2025-09-18T10:35:58.748Z'),
+('collapseOnenormal1MapPackSizeIncrease', 'normal', 'MapPackSizeIncrease', 'Breeding', 1, '3–7', '01 % increased Pack Size in your Maps', '01 (3–7)% increased Pack Size in your Maps', '[{"text":"0","class":"badge rounded-pill bg-danger","tag":""},{"text":"1","class":"d-none badge rounded-pill bg-secondary","tag":""}]', 'https://poe2db.tw/us/Precursor_Tablet#ModifiersCalc', '2025-09-18T10:35:58.748Z'),
+('collapseOnenormal1MapMagicPackIncrease', 'normal', 'MapMagicPackIncrease', 'Teeming', 1, '15–25', '01 % increased Magic Monsters', '01 (15–25)% increased Magic Monsters', '[{"text":"0","class":"badge rounded-pill bg-danger","tag":""},{"text":"1","class":"d-none badge rounded-pill bg-secondary","tag":""}]', 'https://poe2db.tw/us/Precursor_Tablet#ModifiersCalc', '2025-09-18T10:35:58.749Z'),
+('collapseOnenormal1MapRarePackIncrease', 'normal', 'MapRarePackIncrease', 'Brimming', 1, '10–15', '01 % increased number of Rare Monsters', '01 (10–15)% increased number of Rare Monsters', '[{"text":"0","class":"badge rounded-pill bg-danger","tag":""},{"text":"1","class":"d-none badge rounded-pill bg-secondary","tag":""}]', 'https://poe2db.tw/us/Precursor_Tablet#ModifiersCalc', '2025-09-18T10:35:58.749Z'),
+('collapseOnenormal1MapDroppedGoldIncrease', 'normal', 'MapDroppedGoldIncrease', 'Bountiful', 1, '10–15', '01 % increased Gold found in your Maps', '01 (10–15)% increased Gold found in your Maps', '[{"text":"0","class":"badge rounded-pill bg-danger","tag":""},{"text":"1","class":"d-none badge rounded-pill bg-secondary","tag":""}]', 'https://poe2db.tw/us/Precursor_Tablet#ModifiersCalc', '2025-09-18T10:35:58.749Z'),
+('collapseOnenormal1MapExperienceGainIncrease', 'normal', 'MapExperienceGainIncrease', 'Elevated', 1, '5–10', '01 % increased Experience gain in your Maps', '01 (5–10)% increased Experience gain in your Maps', '[{"text":"0","class":"badge rounded-pill bg-danger","tag":""},{"text":"1","class":"d-none badge rounded-pill bg-secondary","tag":""}]', 'https://poe2db.tw/us/Precursor_Tablet#ModifiersCalc', '2025-09-18T10:35:58.749Z'),
+('collapseOnenormal1MapAdditionalChests', 'normal', 'MapAdditionalChests', 'Treasurer''s', 1, '', '01 Your Maps contain an additional Rare Chest', '01 Your Maps contain an additional Rare Chest', '[{"text":"0","class":"badge rounded-pill bg-danger","tag":""},{"text":"1","class":"d-none badge rounded-pill bg-secondary","tag":""}]', 'https://poe2db.tw/us/Precursor_Tablet#ModifiersCalc', '2025-09-18T10:35:58.749Z'),
+('collapseOnenormal2MapDroppedMapsIncrease', 'normal', 'MapDroppedMapsIncrease', 'of the Cartographer', 1, '10–20', '01 % increased Quantity of Waystones found in your Maps', '01 (10–20)% increased Quantity of Waystones found in your Maps', '[{"text":"0","class":"badge rounded-pill bg-danger","tag":""},{"text":"1","class":"d-none badge rounded-pill bg-secondary","tag":""}]', 'https://poe2db.tw/us/Precursor_Tablet#ModifiersCalc', '2025-09-18T10:35:58.749Z'),
+('collapseOnenormal2MapRareMonstersAdditionalModifier', 'normal', 'MapRareMonstersAdditionalModifier', 'of the Nemesis', 1, '20–30', '01 Rare Monsters in your Maps have a % chance to have an additional Modifier', '01 Rare Monsters in your Maps have a (20–30)% chance to have an additional Modifier', '[{"text":"0","class":"badge rounded-pill bg-danger","tag":""},{"text":"1","class":"d-none badge rounded-pill bg-secondary","tag":""}]', 'https://poe2db.tw/us/Precursor_Tablet#ModifiersCalc', '2025-09-18T10:35:58.749Z'),
+('collapseOnenormal2MapAdditionalShrine', 'normal', 'MapAdditionalShrine', 'of Shrines', 1, '30–50', '01 Your Maps have % increased chance to contain Shrines', '01 Your Maps have (30–50)% increased chance to contain Shrines', '[{"text":"0","class":"badge rounded-pill bg-danger","tag":""},{"text":"1","class":"d-none badge rounded-pill bg-secondary","tag":""}]', 'https://poe2db.tw/us/Precursor_Tablet#ModifiersCalc', '2025-09-18T10:35:58.749Z'),
+('collapseOnenormal2MapAdditionalStrongbox', 'normal', 'MapAdditionalStrongbox', 'of Strongboxes', 1, '30–50', '01 Your Maps have % increased chance to contain Strongboxes', '01 Your Maps have (30–50)% increased chance to contain Strongboxes', '[{"text":"0","class":"badge rounded-pill bg-danger","tag":""},{"text":"1","class":"d-none badge rounded-pill bg-secondary","tag":""}]', 'https://poe2db.tw/us/Precursor_Tablet#ModifiersCalc', '2025-09-18T10:35:58.749Z'),
+('collapseOnenormal2MapAdditionalEssence', 'normal', 'MapAdditionalEssence', 'of the Essence', 1, '30–50', '01 Your Maps have % increased chance to contain Essences', '01 Your Maps have (30–50)% increased chance to contain Essences', '[{"text":"0","class":"badge rounded-pill bg-danger","tag":""},{"text":"1","class":"d-none badge rounded-pill bg-secondary","tag":""}]', 'https://poe2db.tw/us/Precursor_Tablet#ModifiersCalc', '2025-09-18T10:35:58.749Z'),
+('collapseOnenormal2MapAdditionalSpirit', 'normal', 'MapAdditionalSpirit', 'of Spirits', 1, '30–50', '01 Your Maps have % increased chance to contain Azmeri Spirits', '01 Your Maps have (30–50)% increased chance to contain Azmeri Spirits', '[{"text":"0","class":"badge rounded-pill bg-danger","tag":""},{"text":"1","class":"d-none badge rounded-pill bg-secondary","tag":""}]', 'https://poe2db.tw/us/Precursor_Tablet#ModifiersCalc', '2025-09-18T10:35:58.749Z'),
+('collapseOnenormal2MapAdditionalExile', 'normal', 'MapAdditionalExile', 'of the Exile', 1, '15–25', '01 Your Maps have % increased chance to contain Rogue Exiles', '01 Your Maps have (15–25)% increased chance to contain Rogue Exiles', '[{"text":"0","class":"badge rounded-pill bg-danger","tag":""},{"text":"1","class":"d-none badge rounded-pill bg-secondary","tag":""}]', 'https://poe2db.tw/us/Precursor_Tablet#ModifiersCalc', '2025-09-18T10:35:58.749Z'),
+('collapseOnenormal2MapAdditionalModifier', 'normal', 'MapAdditionalModifier', 'of Undertaking', 1, '', '01 Your Maps have 1 additional random Modifier', '01 Your Maps have 1 additional random Modifier', '[{"text":"0","class":"badge rounded-pill bg-danger","tag":""},{"text":"1","class":"d-none badge rounded-pill bg-secondary","tag":""}]', 'https://poe2db.tw/us/Precursor_Tablet#ModifiersCalc', '2025-09-18T10:35:58.749Z');
