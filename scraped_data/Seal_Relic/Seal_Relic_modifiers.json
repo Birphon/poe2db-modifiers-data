@@ -1,0 +1,1299 @@
+{
+  "metadata": {
+    "scrapedAt": "2025-09-18T10:08:13.052Z",
+    "totalRecords": 56,
+    "license": "CC BY-NC-SA 3.0",
+    "source": "poe2db.tw",
+    "page": "Seal_Relic"
+  },
+  "modifiers": [
+    {
+      "modalId": "collapseOnenormal1SanctumMaximumLife",
+      "family": "SanctumMaximumLife",
+      "modifierName": "Steadfast",
+      "levelRequirement": 1,
+      "valueRange": "5–8",
+      "modifierEffect": "01 % increased maximum Life",
+      "fullDescription": "01 (5–8)% increased maximum Life",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMaximumLife",
+      "family": "SanctumMaximumLife",
+      "modifierName": "Enduring",
+      "levelRequirement": 40,
+      "valueRange": "9–12",
+      "modifierEffect": "040 % increased maximum Life",
+      "fullDescription": "040 (9–12)% increased maximum Life",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "40",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMaximumLife",
+      "family": "SanctumMaximumLife",
+      "modifierName": "Adamant",
+      "levelRequirement": 55,
+      "valueRange": "13–16",
+      "modifierEffect": "055 % increased maximum Life",
+      "fullDescription": "055 (13–16)% increased maximum Life",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "55",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMaximumLife",
+      "family": "SanctumMaximumLife",
+      "modifierName": "Ardent",
+      "levelRequirement": 67,
+      "valueRange": "17–20",
+      "modifierEffect": "067 % increased maximum Life",
+      "fullDescription": "067 (17–20)% increased maximum Life",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "67",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMaximumLife",
+      "family": "SanctumMaximumLife",
+      "modifierName": "Resolute",
+      "levelRequirement": 76,
+      "valueRange": "21–25",
+      "modifierEffect": "076 % increased maximum Life",
+      "fullDescription": "076 (21–25)% increased maximum Life",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "76",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMaximumHonour",
+      "family": "SanctumMaximumHonour",
+      "modifierName": "Honourable",
+      "levelRequirement": 1,
+      "valueRange": "9–12",
+      "modifierEffect": "01 % increased maximum Honour",
+      "fullDescription": "01 (9–12)% increased maximum Honour",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMaximumHonour",
+      "family": "SanctumMaximumHonour",
+      "modifierName": "Moral",
+      "levelRequirement": 40,
+      "valueRange": "13–16",
+      "modifierEffect": "040 % increased maximum Honour",
+      "fullDescription": "040 (13–16)% increased maximum Honour",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "40",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMaximumHonour",
+      "family": "SanctumMaximumHonour",
+      "modifierName": "Principled",
+      "levelRequirement": 55,
+      "valueRange": "17–20",
+      "modifierEffect": "055 % increased maximum Honour",
+      "fullDescription": "055 (17–20)% increased maximum Honour",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "55",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMaximumHonour",
+      "family": "SanctumMaximumHonour",
+      "modifierName": "Respected",
+      "levelRequirement": 67,
+      "valueRange": "21–24",
+      "modifierEffect": "067 % increased maximum Honour",
+      "fullDescription": "067 (21–24)% increased maximum Honour",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "67",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMaximumHonour",
+      "family": "SanctumMaximumHonour",
+      "modifierName": "Venerable",
+      "levelRequirement": 76,
+      "valueRange": "25–30",
+      "modifierEffect": "076 % increased maximum Honour",
+      "fullDescription": "076 (25–30)% increased maximum Honour",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "76",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumResolveRecovery",
+      "family": "SanctumResolveRecovery",
+      "modifierName": "Revitalising",
+      "levelRequirement": 1,
+      "valueRange": "6–10",
+      "modifierEffect": "01 % increased Honour restored",
+      "fullDescription": "01 (6–10)% increased Honour restored",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumResolveRecovery",
+      "family": "SanctumResolveRecovery",
+      "modifierName": "Galvanising",
+      "levelRequirement": 50,
+      "valueRange": "11–15",
+      "modifierEffect": "050 % increased Honour restored",
+      "fullDescription": "050 (11–15)% increased Honour restored",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "50",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumResolveRecovery",
+      "family": "SanctumResolveRecovery",
+      "modifierName": "Enlivening",
+      "levelRequirement": 70,
+      "valueRange": "16–20",
+      "modifierEffect": "070 % increased Honour restored",
+      "fullDescription": "070 (16–20)% increased Honour restored",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "70",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumResolveRecovery",
+      "family": "SanctumResolveRecovery",
+      "modifierName": "Emboldening",
+      "levelRequirement": 75,
+      "valueRange": "21–24",
+      "modifierEffect": "075 % increased Honour restored",
+      "fullDescription": "075 (21–24)% increased Honour restored",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "75",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumResolveRecovery",
+      "family": "SanctumResolveRecovery",
+      "modifierName": "Brightening",
+      "levelRequirement": 80,
+      "valueRange": "25–29",
+      "modifierEffect": "080 % increased Honour restored",
+      "fullDescription": "080 (25–29)% increased Honour restored",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "80",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumMonstersDoubleGoldChance",
+      "family": "SanctumMonstersDoubleGoldChance",
+      "modifierName": "of Dampening",
+      "levelRequirement": 1,
+      "valueRange": "5–6",
+      "modifierEffect": "01 Monsters have % chance to drop double Sacred Water",
+      "fullDescription": "01 Monsters have (5–6)% chance to drop double Sacred Water",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumMonstersDoubleGoldChance",
+      "family": "SanctumMonstersDoubleGoldChance",
+      "modifierName": "of Soaking",
+      "levelRequirement": 35,
+      "valueRange": "7–8",
+      "modifierEffect": "035 Monsters have % chance to drop double Sacred Water",
+      "fullDescription": "035 Monsters have (7–8)% chance to drop double Sacred Water",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "35",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumMonstersDoubleGoldChance",
+      "family": "SanctumMonstersDoubleGoldChance",
+      "modifierName": "of Drenching",
+      "levelRequirement": 54,
+      "valueRange": "9–10",
+      "modifierEffect": "054 Monsters have % chance to drop double Sacred Water",
+      "fullDescription": "054 Monsters have (9–10)% chance to drop double Sacred Water",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "54",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumMonstersDoubleGoldChance",
+      "family": "SanctumMonstersDoubleGoldChance",
+      "modifierName": "of Saturating",
+      "levelRequirement": 70,
+      "valueRange": "11–15",
+      "modifierEffect": "070 Monsters have % chance to drop double Sacred Water",
+      "fullDescription": "070 Monsters have (11–15)% chance to drop double Sacred Water",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "70",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumFountainDoubleGoldChance",
+      "family": "SanctumFountainDoubleGoldChance",
+      "modifierName": "of Flowing",
+      "levelRequirement": 1,
+      "valueRange": "5–6",
+      "modifierEffect": "01 Fountains have % chance to grant double Sacred Water",
+      "fullDescription": "01 Fountains have (5–6)% chance to grant double Sacred Water",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumFountainDoubleGoldChance",
+      "family": "SanctumFountainDoubleGoldChance",
+      "modifierName": "of Brimming",
+      "levelRequirement": 35,
+      "valueRange": "7–8",
+      "modifierEffect": "035 Fountains have % chance to grant double Sacred Water",
+      "fullDescription": "035 Fountains have (7–8)% chance to grant double Sacred Water",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "35",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumFountainDoubleGoldChance",
+      "family": "SanctumFountainDoubleGoldChance",
+      "modifierName": "of Overflowing",
+      "levelRequirement": 54,
+      "valueRange": "9–10",
+      "modifierEffect": "054 Fountains have % chance to grant double Sacred Water",
+      "fullDescription": "054 Fountains have (9–10)% chance to grant double Sacred Water",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "54",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumFountainDoubleGoldChance",
+      "family": "SanctumFountainDoubleGoldChance",
+      "modifierName": "of Abundance",
+      "levelRequirement": 70,
+      "valueRange": "11–15",
+      "modifierEffect": "070 Fountains have % chance to grant double Sacred Water",
+      "fullDescription": "070 Fountains have (11–15)% chance to grant double Sacred Water",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "70",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumStartingGold",
+      "family": "SanctumStartingGold",
+      "modifierName": "Commoner's",
+      "levelRequirement": 1,
+      "valueRange": "30–39",
+      "modifierEffect": "01 Gain  Sacred Water at the start of the Trial",
+      "fullDescription": "01 Gain (30–39) Sacred Water at the start of the Trial",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumStartingGold",
+      "family": "SanctumStartingGold",
+      "modifierName": "Djinn's",
+      "levelRequirement": 55,
+      "valueRange": "50–59",
+      "modifierEffect": "055 Gain  Sacred Water at the start of the Trial",
+      "fullDescription": "055 Gain (50–59) Sacred Water at the start of the Trial",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "55",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumStartingGold",
+      "family": "SanctumStartingGold",
+      "modifierName": "Sekhema's",
+      "levelRequirement": 67,
+      "valueRange": "40–49",
+      "modifierEffect": "067 Gain  Sacred Water at the start of the Trial",
+      "fullDescription": "067 Gain (40–49) Sacred Water at the start of the Trial",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "67",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumRelicQuantity",
+      "family": "SanctumRelicQuantity",
+      "modifierName": "of Discovery",
+      "levelRequirement": 1,
+      "valueRange": "6–10",
+      "modifierEffect": "01 % increased quantity of Relics dropped by Monsters",
+      "fullDescription": "01 (6–10)% increased quantity of Relics dropped by Monsters",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumRelicQuantity",
+      "family": "SanctumRelicQuantity",
+      "modifierName": "of Learning",
+      "levelRequirement": 50,
+      "valueRange": "11–15",
+      "modifierEffect": "050 % increased quantity of Relics dropped by Monsters",
+      "fullDescription": "050 (11–15)% increased quantity of Relics dropped by Monsters",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "50",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumRelicQuantity",
+      "family": "SanctumRelicQuantity",
+      "modifierName": "of Investigation",
+      "levelRequirement": 80,
+      "valueRange": "16–20",
+      "modifierEffect": "080 % increased quantity of Relics dropped by Monsters",
+      "fullDescription": "080 (16–20)% increased quantity of Relics dropped by Monsters",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "80",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumDefences",
+      "family": "SanctumDefences",
+      "modifierName": "Reinforced",
+      "levelRequirement": 1,
+      "valueRange": "20–29",
+      "modifierEffect": "01 % increased Defences",
+      "fullDescription": "01 (20–29)% increased Defences",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumDefences",
+      "family": "SanctumDefences",
+      "modifierName": "Layered",
+      "levelRequirement": 50,
+      "valueRange": "30–39",
+      "modifierEffect": "050 % increased Defences",
+      "fullDescription": "050 (30–39)% increased Defences",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "50",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumDefences",
+      "family": "SanctumDefences",
+      "modifierName": "Thickened",
+      "levelRequirement": 65,
+      "valueRange": "40–49",
+      "modifierEffect": "065 % increased Defences",
+      "fullDescription": "065 (40–49)% increased Defences",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "65",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumDefences",
+      "family": "SanctumDefences",
+      "modifierName": "Girded",
+      "levelRequirement": 75,
+      "valueRange": "50–70",
+      "modifierEffect": "075 % increased Defences",
+      "fullDescription": "075 (50–70)% increased Defences",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "75",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumTrapDamage",
+      "family": "SanctumTrapDamage",
+      "modifierName": "Light-footed",
+      "levelRequirement": 1,
+      "valueRange": "6–8",
+      "modifierEffect": "01 Traps deal % reduced Damage",
+      "fullDescription": "01 Traps deal (6–8)% reduced Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumTrapDamage",
+      "family": "SanctumTrapDamage",
+      "modifierName": "Acrobatic",
+      "levelRequirement": 55,
+      "valueRange": "9–11",
+      "modifierEffect": "055 Traps deal % reduced Damage",
+      "fullDescription": "055 Traps deal (9–11)% reduced Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "55",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumTrapDamage",
+      "family": "SanctumTrapDamage",
+      "modifierName": "Limber",
+      "levelRequirement": 78,
+      "valueRange": "12–15",
+      "modifierEffect": "078 Traps deal % reduced Damage",
+      "fullDescription": "078 Traps deal (12–15)% reduced Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "78",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMovementSpeed",
+      "family": "SanctumMovementSpeed",
+      "modifierName": "Nimble",
+      "levelRequirement": 1,
+      "valueRange": "3–4",
+      "modifierEffect": "01 % increased Movement Speed",
+      "fullDescription": "01 (3–4)% increased Movement Speed",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMovementSpeed",
+      "family": "SanctumMovementSpeed",
+      "modifierName": "Swift",
+      "levelRequirement": 55,
+      "valueRange": "5–6",
+      "modifierEffect": "055 % increased Movement Speed",
+      "fullDescription": "055 (5–6)% increased Movement Speed",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "55",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMovementSpeed",
+      "family": "SanctumMovementSpeed",
+      "modifierName": "Hasted",
+      "levelRequirement": 78,
+      "valueRange": "7–10",
+      "modifierEffect": "078 % increased Movement Speed",
+      "fullDescription": "078 (7–10)% increased Movement Speed",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "78",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumDodgeRollDistance",
+      "family": "SanctumDodgeRollDistance",
+      "modifierName": "of Lunging",
+      "levelRequirement": 1,
+      "valueRange": "0.3–0.4",
+      "modifierEffect": "01  metres to Dodge Roll distance",
+      "fullDescription": "01 +(0.3–0.4) metres to Dodge Roll distance",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumDodgeRollDistance",
+      "family": "SanctumDodgeRollDistance",
+      "modifierName": "of Eluding",
+      "levelRequirement": 70,
+      "valueRange": "0.5–0.7",
+      "modifierEffect": "070  metres to Dodge Roll distance",
+      "fullDescription": "070 +(0.5–0.7) metres to Dodge Roll distance",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "70",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumSlowResistance",
+      "family": "SanctumSlowResistance",
+      "modifierName": "of Unyielding",
+      "levelRequirement": 1,
+      "valueRange": "8–11",
+      "modifierEffect": "01 % reduced Slowing Potency of Debuffs on You",
+      "fullDescription": "01 (8–11)% reduced Slowing Potency of Debuffs on You",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumSlowResistance",
+      "family": "SanctumSlowResistance",
+      "modifierName": "of Unrelenting",
+      "levelRequirement": 55,
+      "valueRange": "12–15",
+      "modifierEffect": "055 % reduced Slowing Potency of Debuffs on You",
+      "fullDescription": "055 (12–15)% reduced Slowing Potency of Debuffs on You",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "55",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumSlowResistance",
+      "family": "SanctumSlowResistance",
+      "modifierName": "of the Pathfinder",
+      "levelRequirement": 76,
+      "valueRange": "16–20",
+      "modifierEffect": "076 % reduced Slowing Potency of Debuffs on You",
+      "fullDescription": "076 (16–20)% reduced Slowing Potency of Debuffs on You",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "76",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.574Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumReducedCritDamage",
+      "family": "SanctumReducedCritDamage",
+      "modifierName": "of Stoutness",
+      "levelRequirement": 1,
+      "valueRange": "12–15",
+      "modifierEffect": "01 Hits against you have % reduced Critical Damage Bonus",
+      "fullDescription": "01 Hits against you have (12–15)% reduced Critical Damage Bonus",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.575Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumReducedCritDamage",
+      "family": "SanctumReducedCritDamage",
+      "modifierName": "of Tenacity",
+      "levelRequirement": 55,
+      "valueRange": "16–19",
+      "modifierEffect": "055 Hits against you have % reduced Critical Damage Bonus",
+      "fullDescription": "055 Hits against you have (16–19)% reduced Critical Damage Bonus",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "55",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.575Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumReducedCritDamage",
+      "family": "SanctumReducedCritDamage",
+      "modifierName": "of Unwavering",
+      "levelRequirement": 76,
+      "valueRange": "20–25",
+      "modifierEffect": "076 Hits against you have % reduced Critical Damage Bonus",
+      "fullDescription": "076 Hits against you have (20–25)% reduced Critical Damage Bonus",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "76",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.575Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumHonourResistance",
+      "family": "SanctumHonourResistance",
+      "modifierName": "of Worth",
+      "levelRequirement": 1,
+      "valueRange": "8–10",
+      "modifierEffect": "01 % to Honour Resistance",
+      "fullDescription": "01 +(8–10)% to Honour Resistance",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.575Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumHonourResistance",
+      "family": "SanctumHonourResistance",
+      "modifierName": "of Deserving",
+      "levelRequirement": 40,
+      "valueRange": "11–13",
+      "modifierEffect": "040 % to Honour Resistance",
+      "fullDescription": "040 +(11–13)% to Honour Resistance",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "40",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.575Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumHonourResistance",
+      "family": "SanctumHonourResistance",
+      "modifierName": "of Justification",
+      "levelRequirement": 55,
+      "valueRange": "14–16",
+      "modifierEffect": "055 % to Honour Resistance",
+      "fullDescription": "055 +(14–16)% to Honour Resistance",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "55",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.575Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumHonourResistance",
+      "family": "SanctumHonourResistance",
+      "modifierName": "of Entitlement",
+      "levelRequirement": 67,
+      "valueRange": "17–19",
+      "modifierEffect": "067 % to Honour Resistance",
+      "fullDescription": "067 +(17–19)% to Honour Resistance",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "67",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.575Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumHonourResistance",
+      "family": "SanctumHonourResistance",
+      "modifierName": "of Merit",
+      "levelRequirement": 76,
+      "valueRange": "20–22",
+      "modifierEffect": "076 % to Honour Resistance",
+      "fullDescription": "076 +(20–22)% to Honour Resistance",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "76",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.575Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumKeyDropChance",
+      "family": "SanctumKeyDropChance",
+      "modifierName": "of Access",
+      "levelRequirement": 1,
+      "valueRange": "6–10",
+      "modifierEffect": "01 % increased quantity of Keys dropped by Monsters",
+      "fullDescription": "01 (6–10)% increased quantity of Keys dropped by Monsters",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.575Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumKeyDropChance",
+      "family": "SanctumKeyDropChance",
+      "modifierName": "of Admission",
+      "levelRequirement": 50,
+      "valueRange": "11–15",
+      "modifierEffect": "050 % increased quantity of Keys dropped by Monsters",
+      "fullDescription": "050 (11–15)% increased quantity of Keys dropped by Monsters",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "50",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.575Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumKeyDropChance",
+      "family": "SanctumKeyDropChance",
+      "modifierName": "of Entry",
+      "levelRequirement": 65,
+      "valueRange": "16–20",
+      "modifierEffect": "065 % increased quantity of Keys dropped by Monsters",
+      "fullDescription": "065 (16–20)% increased quantity of Keys dropped by Monsters",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "65",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.575Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumKeyDropChance",
+      "family": "SanctumKeyDropChance",
+      "modifierName": "of Entrance",
+      "levelRequirement": 75,
+      "valueRange": "21–25",
+      "modifierEffect": "075 % increased quantity of Keys dropped by Monsters",
+      "fullDescription": "075 (21–25)% increased quantity of Keys dropped by Monsters",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "75",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Seal_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:23.575Z"
+    }
+  ]
+}

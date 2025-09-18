@@ -1,0 +1,379 @@
+{
+  "metadata": {
+    "scrapedAt": "2025-09-18T10:08:13.067Z",
+    "totalRecords": 16,
+    "license": "CC BY-NC-SA 3.0",
+    "source": "poe2db.tw",
+    "page": "Expedition_Precursor_Tablet"
+  },
+  "modifiers": [
+    {
+      "modalId": "collapseOnenormal1MapDroppedItemQuantityIncrease",
+      "family": "MapDroppedItemQuantityIncrease",
+      "modifierName": "Plundering",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "01 % increased Quantity of Items found in your Maps",
+      "fullDescription": "01 (3–7)% increased Quantity of Items found in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Expedition_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:43.745Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapDroppedItemRarityIncrease",
+      "family": "MapDroppedItemRarityIncrease",
+      "modifierName": "Collector's",
+      "levelRequirement": 1,
+      "valueRange": "7–10",
+      "modifierEffect": "01 % increased Rarity of Items found in your Maps",
+      "fullDescription": "01 (7–10)% increased Rarity of Items found in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Expedition_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:43.745Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapPackSizeIncrease",
+      "family": "MapPackSizeIncrease",
+      "modifierName": "Breeding",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "01 % increased Pack Size in your Maps",
+      "fullDescription": "01 (3–7)% increased Pack Size in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Expedition_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:43.745Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMagicPackIncrease",
+      "family": "MapMagicPackIncrease",
+      "modifierName": "Teeming",
+      "levelRequirement": 1,
+      "valueRange": "15–25",
+      "modifierEffect": "01 % increased Magic Monsters",
+      "fullDescription": "01 (15–25)% increased Magic Monsters",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Expedition_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:43.745Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapRarePackIncrease",
+      "family": "MapRarePackIncrease",
+      "modifierName": "Brimming",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "01 % increased number of Rare Monsters",
+      "fullDescription": "01 (10–15)% increased number of Rare Monsters",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Expedition_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:43.745Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapDroppedGoldIncrease",
+      "family": "MapDroppedGoldIncrease",
+      "modifierName": "Bountiful",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "01 % increased Gold found in your Maps",
+      "fullDescription": "01 (10–15)% increased Gold found in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Expedition_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:43.745Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapExperienceGainIncrease",
+      "family": "MapExperienceGainIncrease",
+      "modifierName": "Elevated",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 % increased Experience gain in your Maps",
+      "fullDescription": "01 (5–10)% increased Experience gain in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Expedition_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:43.745Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapAdditionalChests",
+      "family": "MapAdditionalChests",
+      "modifierName": "Treasurer's",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Your Maps contain an additional Rare Chest",
+      "fullDescription": "01 Your Maps contain an additional Rare Chest",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Expedition_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:43.745Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ExpeditionArtifactIncrease",
+      "family": "ExpeditionArtifactIncrease",
+      "modifierName": "of Verisium",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 % increased quantity of Artifacts dropped by Monsters in your Maps",
+      "fullDescription": "01 (5–10)% increased quantity of Artifacts dropped by Monsters in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Expedition_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:43.745Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ExpeditionExplosionPlacement",
+      "family": "ExpeditionExplosionPlacement",
+      "modifierName": "of the Detonator",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 % increased Explosive Placement Range in your Maps",
+      "fullDescription": "01 (5–10)% increased Explosive Placement Range in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Expedition_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:43.745Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ExpeditionRelicIncrease",
+      "family": "ExpeditionRelicIncrease",
+      "modifierName": "of the Writings",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Expeditions in your Maps have +1 Remnant",
+      "fullDescription": "01 Expeditions in your Maps have +1 Remnant",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Expedition_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:43.745Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ExpeditionExplosionRadius",
+      "family": "ExpeditionExplosionRadius",
+      "modifierName": "of the Demolition",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 % increased Explosive Radius in your Maps",
+      "fullDescription": "01 (5–10)% increased Explosive Radius in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Expedition_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:43.745Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ExpeditionLogbookIncrease",
+      "family": "ExpeditionLogbookIncrease",
+      "modifierName": "of Knowledge",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 % increased Quantity of Expedition Logbooks dropped by Runic Monsters in your Maps",
+      "fullDescription": "01 (5–10)% increased Quantity of Expedition Logbooks dropped by Runic Monsters in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Expedition_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:43.745Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ExpeditionRareMonsters",
+      "family": "ExpeditionRareMonsters",
+      "modifierName": "of Ancient Fiends",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "01 % increased number of Rare Expedition Monsters in your Maps",
+      "fullDescription": "01 (10–15)% increased number of Rare Expedition Monsters in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Expedition_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:43.745Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ExpeditionRelicModEffect",
+      "family": "ExpeditionRelicModEffect",
+      "modifierName": "of Relics",
+      "levelRequirement": 1,
+      "valueRange": "3–6",
+      "modifierEffect": "01 % increased Effect of Remnants in your Maps",
+      "fullDescription": "01 (3–6)% increased Effect of Remnants in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Expedition_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:43.745Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ExpeditionRunicMonsters",
+      "family": "ExpeditionRunicMonsters",
+      "modifierName": "of Runes",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 Your Maps contain % increased number of Runic Monster Markers",
+      "fullDescription": "01 Your Maps contain (5–10)% increased number of Runic Monster Markers",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Expedition_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:43.746Z"
+    }
+  ]
+}

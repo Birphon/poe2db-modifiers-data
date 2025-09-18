@@ -1,0 +1,885 @@
+{
+  "metadata": {
+    "scrapedAt": "2025-09-18T10:08:13.070Z",
+    "totalRecords": 38,
+    "license": "CC BY-NC-SA 3.0",
+    "source": "poe2db.tw",
+    "page": "Delirium_Precursor_Tablet"
+  },
+  "modifiers": [
+    {
+      "modalId": "collapseOnenormal1MapDroppedItemQuantityIncrease",
+      "family": "MapDroppedItemQuantityIncrease",
+      "modifierName": "Plundering",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "01 % increased Quantity of Items found in your Maps",
+      "fullDescription": "01 (3–7)% increased Quantity of Items found in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.203Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapDroppedItemRarityIncrease",
+      "family": "MapDroppedItemRarityIncrease",
+      "modifierName": "Collector's",
+      "levelRequirement": 1,
+      "valueRange": "7–10",
+      "modifierEffect": "01 % increased Rarity of Items found in your Maps",
+      "fullDescription": "01 (7–10)% increased Rarity of Items found in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.203Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapPackSizeIncrease",
+      "family": "MapPackSizeIncrease",
+      "modifierName": "Breeding",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "01 % increased Pack Size in your Maps",
+      "fullDescription": "01 (3–7)% increased Pack Size in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.203Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMagicPackIncrease",
+      "family": "MapMagicPackIncrease",
+      "modifierName": "Teeming",
+      "levelRequirement": 1,
+      "valueRange": "15–25",
+      "modifierEffect": "01 % increased Magic Monsters",
+      "fullDescription": "01 (15–25)% increased Magic Monsters",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.203Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapRarePackIncrease",
+      "family": "MapRarePackIncrease",
+      "modifierName": "Brimming",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "01 % increased number of Rare Monsters",
+      "fullDescription": "01 (10–15)% increased number of Rare Monsters",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.203Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapDroppedGoldIncrease",
+      "family": "MapDroppedGoldIncrease",
+      "modifierName": "Bountiful",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "01 % increased Gold found in your Maps",
+      "fullDescription": "01 (10–15)% increased Gold found in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.203Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapExperienceGainIncrease",
+      "family": "MapExperienceGainIncrease",
+      "modifierName": "Elevated",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 % increased Experience gain in your Maps",
+      "fullDescription": "01 (5–10)% increased Experience gain in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.203Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapAdditionalChests",
+      "family": "MapAdditionalChests",
+      "modifierName": "Treasurer's",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Your Maps contain an additional Rare Chest",
+      "fullDescription": "01 Your Maps contain an additional Rare Chest",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.203Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumMonsterSplinterIncrease",
+      "family": "DeliriumMonsterSplinterIncrease",
+      "modifierName": "of the Simulacrum",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 % increased Stack size of Simulacrum Splinters found in your Maps",
+      "fullDescription": "01 (5–10)% increased Stack size of Simulacrum Splinters found in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.203Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumRewardProgressIncrease",
+      "family": "DeliriumRewardProgressIncrease",
+      "modifierName": "of the Pursuit",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 Delirious Monsters Killed in your Maps provide % increased Reward Progress",
+      "fullDescription": "01 Delirious Monsters Killed in your Maps provide (5–10)% increased Reward Progress",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.203Z"
+    },
+    {
+      "modalId": "collapseOnenormal0DeliriumFogDissipationDelay",
+      "family": "DeliriumFogDissipationDelay",
+      "modifierName": "of Eternity",
+      "levelRequirement": 1,
+      "valueRange": "3–6",
+      "modifierEffect": "01 Delirium Fog in your Maps lasts  additional seconds before dissipating",
+      "fullDescription": "01 Delirium Fog in your Maps lasts (3–6) additional seconds before dissipating",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.203Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumFogDissipationDelay",
+      "family": "DeliriumFogDissipationDelay",
+      "modifierName": "of Eternity",
+      "levelRequirement": 1,
+      "valueRange": "3–6",
+      "modifierEffect": "01 Delirium Fog in your Maps lasts  additional seconds before dissipating",
+      "fullDescription": "01 Delirium Fog in your Maps lasts (3–6) additional seconds before dissipating",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.203Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumFogPersistence",
+      "family": "DeliriumFogPersistence",
+      "modifierName": "of the Unending",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "01 Delirium Fog in your Maps dissipates % slower",
+      "fullDescription": "01 Delirium Fog in your Maps dissipates (10–15)% slower",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.203Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumDifficultyIncrease",
+      "family": "DeliriumDifficultyIncrease",
+      "modifierName": "of Madness",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 Delirium in your Maps increases % faster with distance from the mirror",
+      "fullDescription": "01 Delirium in your Maps increases (5–10)% faster with distance from the mirror",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.203Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumPackSizeIncrease",
+      "family": "DeliriumPackSizeIncrease",
+      "modifierName": "of Persecution",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 Delirium Monsters in your Maps have % increased Pack Size",
+      "fullDescription": "01 Delirium Monsters in your Maps have (5–10)% increased Pack Size",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.203Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumDoodadsIncrease",
+      "family": "DeliriumDoodadsIncrease",
+      "modifierName": "of Mirrors",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 Delirium Fog in your Maps spawns % increased Fracturing Mirrors",
+      "fullDescription": "01 Delirium Fog in your Maps spawns (5–10)% increased Fracturing Mirrors",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.203Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumRareMonsterPause",
+      "family": "DeliriumRareMonsterPause",
+      "modifierName": "of Freeze Time",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Slaying Rare Monsters in your Maps pauses the Delirium Mirror Timer for 2 seconds",
+      "fullDescription": "01 Slaying Rare Monsters in your Maps pauses the Delirium Mirror Timer for 2 seconds",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.203Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumBossChance",
+      "family": "DeliriumBossChance",
+      "modifierName": "of Phobia",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 Delirium Encounters in your Maps are % more likely to spawn Unique Bosses",
+      "fullDescription": "01 Delirium Encounters in your Maps are (5–10)% more likely to spawn Unique Bosses",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.203Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumAdditionalRewardType",
+      "family": "DeliriumAdditionalRewardType",
+      "modifierName": "of Envy",
+      "levelRequirement": 1,
+      "valueRange": "3–8",
+      "modifierEffect": "01 Delirium Encounters in your Maps have % chance to generate an additional Reward",
+      "fullDescription": "01 Delirium Encounters in your Maps have (3–8)% chance to generate an additional Reward",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapDroppedItemQuantityIncrease",
+      "family": "MapDroppedItemQuantityIncrease",
+      "modifierName": "Plundering",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "01 % increased Quantity of Items found in your Maps",
+      "fullDescription": "01 (3–7)% increased Quantity of Items found in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapDroppedItemRarityIncrease",
+      "family": "MapDroppedItemRarityIncrease",
+      "modifierName": "Collector's",
+      "levelRequirement": 1,
+      "valueRange": "7–10",
+      "modifierEffect": "01 % increased Rarity of Items found in your Maps",
+      "fullDescription": "01 (7–10)% increased Rarity of Items found in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapPackSizeIncrease",
+      "family": "MapPackSizeIncrease",
+      "modifierName": "Breeding",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "01 % increased Pack Size in your Maps",
+      "fullDescription": "01 (3–7)% increased Pack Size in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapMagicPackIncrease",
+      "family": "MapMagicPackIncrease",
+      "modifierName": "Teeming",
+      "levelRequirement": 1,
+      "valueRange": "15–25",
+      "modifierEffect": "01 % increased Magic Monsters",
+      "fullDescription": "01 (15–25)% increased Magic Monsters",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapRarePackIncrease",
+      "family": "MapRarePackIncrease",
+      "modifierName": "Brimming",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "01 % increased number of Rare Monsters",
+      "fullDescription": "01 (10–15)% increased number of Rare Monsters",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapDroppedGoldIncrease",
+      "family": "MapDroppedGoldIncrease",
+      "modifierName": "Bountiful",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "01 % increased Gold found in your Maps",
+      "fullDescription": "01 (10–15)% increased Gold found in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapExperienceGainIncrease",
+      "family": "MapExperienceGainIncrease",
+      "modifierName": "Elevated",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 % increased Experience gain in your Maps",
+      "fullDescription": "01 (5–10)% increased Experience gain in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MapAdditionalChests",
+      "family": "MapAdditionalChests",
+      "modifierName": "Treasurer's",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Your Maps contain an additional Rare Chest",
+      "fullDescription": "01 Your Maps contain an additional Rare Chest",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumMonsterSplinterIncrease",
+      "family": "DeliriumMonsterSplinterIncrease",
+      "modifierName": "of the Simulacrum",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 % increased Stack size of Simulacrum Splinters found in your Maps",
+      "fullDescription": "01 (5–10)% increased Stack size of Simulacrum Splinters found in your Maps",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumRewardProgressIncrease",
+      "family": "DeliriumRewardProgressIncrease",
+      "modifierName": "of the Pursuit",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 Delirious Monsters Killed in your Maps provide % increased Reward Progress",
+      "fullDescription": "01 Delirious Monsters Killed in your Maps provide (5–10)% increased Reward Progress",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    },
+    {
+      "modalId": "collapseOnenormal0DeliriumFogDissipationDelay",
+      "family": "DeliriumFogDissipationDelay",
+      "modifierName": "of Eternity",
+      "levelRequirement": 1,
+      "valueRange": "3–6",
+      "modifierEffect": "01 Delirium Fog in your Maps lasts  additional seconds before dissipating",
+      "fullDescription": "01 Delirium Fog in your Maps lasts (3–6) additional seconds before dissipating",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumFogDissipationDelay",
+      "family": "DeliriumFogDissipationDelay",
+      "modifierName": "of Eternity",
+      "levelRequirement": 1,
+      "valueRange": "3–6",
+      "modifierEffect": "01 Delirium Fog in your Maps lasts  additional seconds before dissipating",
+      "fullDescription": "01 Delirium Fog in your Maps lasts (3–6) additional seconds before dissipating",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumFogPersistence",
+      "family": "DeliriumFogPersistence",
+      "modifierName": "of the Unending",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "01 Delirium Fog in your Maps dissipates % slower",
+      "fullDescription": "01 Delirium Fog in your Maps dissipates (10–15)% slower",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumDifficultyIncrease",
+      "family": "DeliriumDifficultyIncrease",
+      "modifierName": "of Madness",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 Delirium in your Maps increases % faster with distance from the mirror",
+      "fullDescription": "01 Delirium in your Maps increases (5–10)% faster with distance from the mirror",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumPackSizeIncrease",
+      "family": "DeliriumPackSizeIncrease",
+      "modifierName": "of Persecution",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 Delirium Monsters in your Maps have % increased Pack Size",
+      "fullDescription": "01 Delirium Monsters in your Maps have (5–10)% increased Pack Size",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumDoodadsIncrease",
+      "family": "DeliriumDoodadsIncrease",
+      "modifierName": "of Mirrors",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 Delirium Fog in your Maps spawns % increased Fracturing Mirrors",
+      "fullDescription": "01 Delirium Fog in your Maps spawns (5–10)% increased Fracturing Mirrors",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumRareMonsterPause",
+      "family": "DeliriumRareMonsterPause",
+      "modifierName": "of Freeze Time",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Slaying Rare Monsters in your Maps pauses the Delirium Mirror Timer for 2 seconds",
+      "fullDescription": "01 Slaying Rare Monsters in your Maps pauses the Delirium Mirror Timer for 2 seconds",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumBossChance",
+      "family": "DeliriumBossChance",
+      "modifierName": "of Phobia",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "01 Delirium Encounters in your Maps are % more likely to spawn Unique Bosses",
+      "fullDescription": "01 Delirium Encounters in your Maps are (5–10)% more likely to spawn Unique Bosses",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DeliriumAdditionalRewardType",
+      "family": "DeliriumAdditionalRewardType",
+      "modifierName": "of Envy",
+      "levelRequirement": 1,
+      "valueRange": "3–8",
+      "modifierEffect": "01 Delirium Encounters in your Maps have % chance to generate an additional Reward",
+      "fullDescription": "01 Delirium Encounters in your Maps have (3–8)% chance to generate an additional Reward",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Delirium_Precursor_Tablet#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:47.204Z"
+    }
+  ]
+}

@@ -1,0 +1,862 @@
+{
+  "metadata": {
+    "scrapedAt": "2025-09-18T10:08:13.049Z",
+    "totalRecords": 37,
+    "license": "CC BY-NC-SA 3.0",
+    "source": "poe2db.tw",
+    "page": "Vase_Relic"
+  },
+  "modifiers": [
+    {
+      "modalId": "collapseOnenormal2SanctumGoldOnRoomCompletion",
+      "family": "SanctumGoldOnRoomCompletion",
+      "modifierName": "of the Well",
+      "levelRequirement": 1,
+      "valueRange": "11–15",
+      "modifierEffect": "01 Gain  Sacred Water when you complete a Room",
+      "fullDescription": "01 Gain (11–15) Sacred Water when you complete a Room",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumGoldOnRoomCompletion",
+      "family": "SanctumGoldOnRoomCompletion",
+      "modifierName": "of the Fountain",
+      "levelRequirement": 56,
+      "valueRange": "16–20",
+      "modifierEffect": "056 Gain  Sacred Water when you complete a Room",
+      "fullDescription": "056 Gain (16–20) Sacred Water when you complete a Room",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "56",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumGoldOnRoomCompletion",
+      "family": "SanctumGoldOnRoomCompletion",
+      "modifierName": "of the Oasis",
+      "levelRequirement": 77,
+      "valueRange": "21–30",
+      "modifierEffect": "077 Gain  Sacred Water when you complete a Room",
+      "fullDescription": "077 Gain (21–30) Sacred Water when you complete a Room",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "77",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumResolveOnRoomComplete",
+      "family": "SanctumResolveOnRoomComplete",
+      "modifierName": "of Progress",
+      "levelRequirement": 60,
+      "valueRange": "10–14",
+      "modifierEffect": "060 Restore  Honour on room completion",
+      "fullDescription": "060 Restore (10–14) Honour on room completion",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumResolveOnRoomComplete",
+      "family": "SanctumResolveOnRoomComplete",
+      "modifierName": "of Advancement",
+      "levelRequirement": 70,
+      "valueRange": "15–19",
+      "modifierEffect": "070 Restore  Honour on room completion",
+      "fullDescription": "070 Restore (15–19) Honour on room completion",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "70",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumResolveOnRoomComplete",
+      "family": "SanctumResolveOnRoomComplete",
+      "modifierName": "of Headway",
+      "levelRequirement": 75,
+      "valueRange": "20–24",
+      "modifierEffect": "075 Restore  Honour on room completion",
+      "fullDescription": "075 Restore (20–24) Honour on room completion",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "75",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumResolveOnRoomComplete",
+      "family": "SanctumResolveOnRoomComplete",
+      "modifierName": "of Betterment",
+      "levelRequirement": 80,
+      "valueRange": "25–30",
+      "modifierEffect": "080 Restore  Honour on room completion",
+      "fullDescription": "080 Restore (25–30) Honour on room completion",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "80",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumRevealExtraRoomEachFloor",
+      "family": "SanctumRevealExtraRoomEachFloor",
+      "modifierName": "of Illumination",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "01  additional Rooms are revealed on the Trial Map",
+      "fullDescription": "01 (2–3) additional Rooms are revealed on the Trial Map",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumRevealExtraRoomEachFloor",
+      "family": "SanctumRevealExtraRoomEachFloor",
+      "modifierName": "of Clairvoyance",
+      "levelRequirement": 76,
+      "valueRange": "",
+      "modifierEffect": "076 4 additional Rooms are revealed on the Trial Map",
+      "fullDescription": "076 4 additional Rooms are revealed on the Trial Map",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "76",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumAvoidAfflictionChance",
+      "family": "SanctumAvoidAfflictionChance",
+      "modifierName": "of Dignity",
+      "levelRequirement": 1,
+      "valueRange": "6–7",
+      "modifierEffect": "01 % chance to Avoid gaining an Affliction",
+      "fullDescription": "01 (6–7)% chance to Avoid gaining an Affliction",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumAvoidAfflictionChance",
+      "family": "SanctumAvoidAfflictionChance",
+      "modifierName": "of Prestige",
+      "levelRequirement": 55,
+      "valueRange": "8–9",
+      "modifierEffect": "055 % chance to Avoid gaining an Affliction",
+      "fullDescription": "055 (8–9)% chance to Avoid gaining an Affliction",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "55",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumAvoidAfflictionChance",
+      "family": "SanctumAvoidAfflictionChance",
+      "modifierName": "of Glory",
+      "levelRequirement": 69,
+      "valueRange": "10–11",
+      "modifierEffect": "069 % chance to Avoid gaining an Affliction",
+      "fullDescription": "069 (10–11)% chance to Avoid gaining an Affliction",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "69",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumAvoidAfflictionChance",
+      "family": "SanctumAvoidAfflictionChance",
+      "modifierName": "of Honour",
+      "levelRequirement": 78,
+      "valueRange": "12–15",
+      "modifierEffect": "078 % chance to Avoid gaining an Affliction",
+      "fullDescription": "078 (12–15)% chance to Avoid gaining an Affliction",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "78",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMonstersIncreasedDamageTaken",
+      "family": "SanctumMonstersIncreasedDamageTaken",
+      "modifierName": "Crushing",
+      "levelRequirement": 1,
+      "valueRange": "11–15",
+      "modifierEffect": "01 Monsters take % increased Damage",
+      "fullDescription": "01 Monsters take (11–15)% increased Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMonstersIncreasedDamageTaken",
+      "family": "SanctumMonstersIncreasedDamageTaken",
+      "modifierName": "Punishing",
+      "levelRequirement": 56,
+      "valueRange": "16–20",
+      "modifierEffect": "056 Monsters take % increased Damage",
+      "fullDescription": "056 Monsters take (16–20)% increased Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "56",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMonstersIncreasedDamageTaken",
+      "family": "SanctumMonstersIncreasedDamageTaken",
+      "modifierName": "Annihilating",
+      "levelRequirement": 77,
+      "valueRange": "21–30",
+      "modifierEffect": "077 Monsters take % increased Damage",
+      "fullDescription": "077 Monsters take (21–30)% increased Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "77",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMonstersReducedDamage",
+      "family": "SanctumMonstersReducedDamage",
+      "modifierName": "Resilient",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Monsters deal 6% reduced Damage",
+      "fullDescription": "01 Monsters deal 6% reduced Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMonstersReducedDamage",
+      "family": "SanctumMonstersReducedDamage",
+      "modifierName": "Fortified",
+      "levelRequirement": 56,
+      "valueRange": "7–8",
+      "modifierEffect": "056 Monsters deal % reduced Damage",
+      "fullDescription": "056 Monsters deal (7–8)% reduced Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "56",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMonstersReducedDamage",
+      "family": "SanctumMonstersReducedDamage",
+      "modifierName": "Impenetrable",
+      "levelRequirement": 77,
+      "valueRange": "9–12",
+      "modifierEffect": "077 Monsters deal % reduced Damage",
+      "fullDescription": "077 Monsters deal (9–12)% reduced Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "77",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumAdditionalKeyChance",
+      "family": "SanctumAdditionalKeyChance",
+      "modifierName": "Pilferer's",
+      "levelRequirement": 1,
+      "valueRange": "7–9",
+      "modifierEffect": "01 When you gain a Key % chance to gain another",
+      "fullDescription": "01 When you gain a Key (7–9)% chance to gain another",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumAdditionalKeyChance",
+      "family": "SanctumAdditionalKeyChance",
+      "modifierName": "Picklock's",
+      "levelRequirement": 60,
+      "valueRange": "10–12",
+      "modifierEffect": "060 When you gain a Key % chance to gain another",
+      "fullDescription": "060 When you gain a Key (10–12)% chance to gain another",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumAdditionalKeyChance",
+      "family": "SanctumAdditionalKeyChance",
+      "modifierName": "Thief's",
+      "levelRequirement": 78,
+      "valueRange": "13–16",
+      "modifierEffect": "078 When you gain a Key % chance to gain another",
+      "fullDescription": "078 When you gain a Key (13–16)% chance to gain another",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "78",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumHonourOnGainKey",
+      "family": "SanctumHonourOnGainKey",
+      "modifierName": "of Donation",
+      "levelRequirement": 1,
+      "valueRange": "25–35",
+      "modifierEffect": "01 Restore  Honour on picking up a Key",
+      "fullDescription": "01 Restore (25–35) Honour on picking up a Key",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumHonourOnGainKey",
+      "family": "SanctumHonourOnGainKey",
+      "modifierName": "of Offering",
+      "levelRequirement": 45,
+      "valueRange": "30–39",
+      "modifierEffect": "045 Restore  Honour on picking up a Key",
+      "fullDescription": "045 Restore (30–39) Honour on picking up a Key",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "45",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumHonourOnGainKey",
+      "family": "SanctumHonourOnGainKey",
+      "modifierName": "of Entrusting",
+      "levelRequirement": 60,
+      "valueRange": "40–49",
+      "modifierEffect": "060 Restore  Honour on picking up a Key",
+      "fullDescription": "060 Restore (40–49) Honour on picking up a Key",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumHonourOnGainKey",
+      "family": "SanctumHonourOnGainKey",
+      "modifierName": "of Bestowing",
+      "levelRequirement": 72,
+      "valueRange": "50–59",
+      "modifierEffect": "072 Restore  Honour on picking up a Key",
+      "fullDescription": "072 Restore (50–59) Honour on picking up a Key",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "72",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumHonourOnGainKey",
+      "family": "SanctumHonourOnGainKey",
+      "modifierName": "of Bequeathing",
+      "levelRequirement": 78,
+      "valueRange": "60–75",
+      "modifierEffect": "078 Restore  Honour on picking up a Key",
+      "fullDescription": "078 Restore (60–75) Honour on picking up a Key",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "78",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMonsterSpeed",
+      "family": "SanctumMonsterSpeed",
+      "modifierName": "Time-warping",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Monsters have 4% reduced Attack, Cast and Movement Speed",
+      "fullDescription": "01 Monsters have 4% reduced Attack, Cast and Movement Speed",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMonsterSpeed",
+      "family": "SanctumMonsterSpeed",
+      "modifierName": "Chronomancy",
+      "levelRequirement": 60,
+      "valueRange": "",
+      "modifierEffect": "060 Monsters have 5% reduced Attack, Cast and Movement Speed",
+      "fullDescription": "060 Monsters have 5% reduced Attack, Cast and Movement Speed",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMonsterSpeed",
+      "family": "SanctumMonsterSpeed",
+      "modifierName": "Temporal",
+      "levelRequirement": 78,
+      "valueRange": "6–7",
+      "modifierEffect": "078 Monsters have % reduced Attack, Cast and Movement Speed",
+      "fullDescription": "078 Monsters have (6–7)% reduced Attack, Cast and Movement Speed",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "78",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumMaximumHonourResistance",
+      "family": "SanctumMaximumHonourResistance",
+      "modifierName": "of Excellence",
+      "levelRequirement": 60,
+      "valueRange": "2–3",
+      "modifierEffect": "060 % to Maximum Honour Resistance",
+      "fullDescription": "060 +(2–3)% to Maximum Honour Resistance",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumMaximumHonourResistance",
+      "family": "SanctumMaximumHonourResistance",
+      "modifierName": "of Brilliance",
+      "levelRequirement": 78,
+      "valueRange": "4–5",
+      "modifierEffect": "078 % to Maximum Honour Resistance",
+      "fullDescription": "078 +(4–5)% to Maximum Honour Resistance",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "78",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumChanceToPreventHonourDeath",
+      "family": "SanctumChanceToPreventHonourDeath",
+      "modifierName": "Cheater's",
+      "levelRequirement": 1,
+      "valueRange": "5–8",
+      "modifierEffect": "01 % chance if you were to lose all your Honour to have 1 Honour instead",
+      "fullDescription": "01 (5–8)% chance if you were to lose all your Honour to have 1 Honour instead",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumChanceToPreventHonourDeath",
+      "family": "SanctumChanceToPreventHonourDeath",
+      "modifierName": "Deceiver's",
+      "levelRequirement": 75,
+      "valueRange": "9–12",
+      "modifierEffect": "075 % chance if you were to lose all your Honour to have 1 Honour instead",
+      "fullDescription": "075 (9–12)% chance if you were to lose all your Honour to have 1 Honour instead",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "75",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumKeyUpgradeChance",
+      "family": "SanctumKeyUpgradeChance",
+      "modifierName": "Enhancing",
+      "levelRequirement": 1,
+      "valueRange": "3–4",
+      "modifierEffect": "01 % chance for each of your Keys to upgrade on completing a Floor",
+      "fullDescription": "01 (3–4)% chance for each of your Keys to upgrade on completing a Floor",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumKeyUpgradeChance",
+      "family": "SanctumKeyUpgradeChance",
+      "modifierName": "Reforging",
+      "levelRequirement": 60,
+      "valueRange": "5–6",
+      "modifierEffect": "060 % chance for each of your Keys to upgrade on completing a Floor",
+      "fullDescription": "060 (5–6)% chance for each of your Keys to upgrade on completing a Floor",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumKeyUpgradeChance",
+      "family": "SanctumKeyUpgradeChance",
+      "modifierName": "Upgrading",
+      "levelRequirement": 77,
+      "valueRange": "7–9",
+      "modifierEffect": "077 % chance for each of your Keys to upgrade on completing a Floor",
+      "fullDescription": "077 (7–9)% chance for each of your Keys to upgrade on completing a Floor",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "77",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Vase_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:19.287Z"
+    }
+  ]
+}

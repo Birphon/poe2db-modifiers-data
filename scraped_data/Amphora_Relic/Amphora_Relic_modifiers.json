@@ -1,0 +1,977 @@
+{
+  "metadata": {
+    "scrapedAt": "2025-09-18T10:08:13.046Z",
+    "totalRecords": 42,
+    "license": "CC BY-NC-SA 3.0",
+    "source": "poe2db.tw",
+    "page": "Amphora_Relic"
+  },
+  "modifiers": [
+    {
+      "modalId": "collapseOnenormal1SanctumMaximumHonour",
+      "family": "SanctumMaximumHonour",
+      "modifierName": "Honourable",
+      "levelRequirement": 1,
+      "valueRange": "17–20",
+      "modifierEffect": "01 % increased maximum Honour",
+      "fullDescription": "01 (17–20)% increased maximum Honour",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.926Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMaximumHonour",
+      "family": "SanctumMaximumHonour",
+      "modifierName": "Moral",
+      "levelRequirement": 40,
+      "valueRange": "21–24",
+      "modifierEffect": "040 % increased maximum Honour",
+      "fullDescription": "040 (21–24)% increased maximum Honour",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "40",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.926Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMaximumHonour",
+      "family": "SanctumMaximumHonour",
+      "modifierName": "Principled",
+      "levelRequirement": 55,
+      "valueRange": "25–30",
+      "modifierEffect": "055 % increased maximum Honour",
+      "fullDescription": "055 (25–30)% increased maximum Honour",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "55",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMaximumHonour",
+      "family": "SanctumMaximumHonour",
+      "modifierName": "Respected",
+      "levelRequirement": 67,
+      "valueRange": "31–35",
+      "modifierEffect": "067 % increased maximum Honour",
+      "fullDescription": "067 (31–35)% increased maximum Honour",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "67",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMaximumHonour",
+      "family": "SanctumMaximumHonour",
+      "modifierName": "Venerable",
+      "levelRequirement": 76,
+      "valueRange": "36–45",
+      "modifierEffect": "076 % increased maximum Honour",
+      "fullDescription": "076 (36–45)% increased maximum Honour",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "76",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumResolveRecovery",
+      "family": "SanctumResolveRecovery",
+      "modifierName": "Revitalising",
+      "levelRequirement": 1,
+      "valueRange": "16–20",
+      "modifierEffect": "01 % increased Honour restored",
+      "fullDescription": "01 (16–20)% increased Honour restored",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumResolveRecovery",
+      "family": "SanctumResolveRecovery",
+      "modifierName": "Galvanising",
+      "levelRequirement": 50,
+      "valueRange": "21–24",
+      "modifierEffect": "050 % increased Honour restored",
+      "fullDescription": "050 (21–24)% increased Honour restored",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "50",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumResolveRecovery",
+      "family": "SanctumResolveRecovery",
+      "modifierName": "Enlivening",
+      "levelRequirement": 70,
+      "valueRange": "25–29",
+      "modifierEffect": "070 % increased Honour restored",
+      "fullDescription": "070 (25–29)% increased Honour restored",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "70",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumResolveRecovery",
+      "family": "SanctumResolveRecovery",
+      "modifierName": "Emboldening",
+      "levelRequirement": 75,
+      "valueRange": "30–34",
+      "modifierEffect": "075 % increased Honour restored",
+      "fullDescription": "075 (30–34)% increased Honour restored",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "75",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumResolveRecovery",
+      "family": "SanctumResolveRecovery",
+      "modifierName": "Brightening",
+      "levelRequirement": 80,
+      "valueRange": "35–45",
+      "modifierEffect": "080 % increased Honour restored",
+      "fullDescription": "080 (35–45)% increased Honour restored",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "80",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumMerchantReducedCosts",
+      "family": "SanctumMerchantReducedCosts",
+      "modifierName": "of Charity",
+      "levelRequirement": 1,
+      "valueRange": "6–7",
+      "modifierEffect": "01 % reduced Merchant Prices",
+      "fullDescription": "01 (6–7)% reduced Merchant Prices",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumMerchantReducedCosts",
+      "family": "SanctumMerchantReducedCosts",
+      "modifierName": "of Diplomacy",
+      "levelRequirement": 74,
+      "valueRange": "8–10",
+      "modifierEffect": "074 % reduced Merchant Prices",
+      "fullDescription": "074 (8–10)% reduced Merchant Prices",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "74",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumMaximumResolveOnBossKill",
+      "family": "SanctumMaximumResolveOnBossKill",
+      "modifierName": "of Empowerment",
+      "levelRequirement": 1,
+      "valueRange": "40–59",
+      "modifierEffect": "01 Restore  Honour on killing a Boss",
+      "fullDescription": "01 Restore (40–59) Honour on killing a Boss",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumMaximumResolveOnBossKill",
+      "family": "SanctumMaximumResolveOnBossKill",
+      "modifierName": "of Championship",
+      "levelRequirement": 45,
+      "valueRange": "60–79",
+      "modifierEffect": "045 Restore  Honour on killing a Boss",
+      "fullDescription": "045 Restore (60–79) Honour on killing a Boss",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "45",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumMaximumResolveOnBossKill",
+      "family": "SanctumMaximumResolveOnBossKill",
+      "modifierName": "of Victory",
+      "levelRequirement": 60,
+      "valueRange": "80–99",
+      "modifierEffect": "060 Restore  Honour on killing a Boss",
+      "fullDescription": "060 Restore (80–99) Honour on killing a Boss",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumMaximumResolveOnBossKill",
+      "family": "SanctumMaximumResolveOnBossKill",
+      "modifierName": "of Conquest",
+      "levelRequirement": 72,
+      "valueRange": "100–119",
+      "modifierEffect": "072 Restore  Honour on killing a Boss",
+      "fullDescription": "072 Restore (100–119) Honour on killing a Boss",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "72",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumMaximumResolveOnBossKill",
+      "family": "SanctumMaximumResolveOnBossKill",
+      "modifierName": "of Triumph",
+      "levelRequirement": 78,
+      "valueRange": "120–150",
+      "modifierEffect": "078 Restore  Honour on killing a Boss",
+      "fullDescription": "078 Restore (120–150) Honour on killing a Boss",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "78",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumMaximumResolveOnFountainUse",
+      "family": "SanctumMaximumResolveOnFountainUse",
+      "modifierName": "of Refreshment",
+      "levelRequirement": 1,
+      "valueRange": "25–35",
+      "modifierEffect": "01 Restore  Honour on venerating a Maraketh Shrine",
+      "fullDescription": "01 Restore (25–35) Honour on venerating a Maraketh Shrine",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumMaximumResolveOnFountainUse",
+      "family": "SanctumMaximumResolveOnFountainUse",
+      "modifierName": "of Convalescence",
+      "levelRequirement": 45,
+      "valueRange": "30–39",
+      "modifierEffect": "045 Restore  Honour on venerating a Maraketh Shrine",
+      "fullDescription": "045 Restore (30–39) Honour on venerating a Maraketh Shrine",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "45",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumMaximumResolveOnFountainUse",
+      "family": "SanctumMaximumResolveOnFountainUse",
+      "modifierName": "of Youth",
+      "levelRequirement": 60,
+      "valueRange": "40–49",
+      "modifierEffect": "060 Restore  Honour on venerating a Maraketh Shrine",
+      "fullDescription": "060 Restore (40–49) Honour on venerating a Maraketh Shrine",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumMaximumResolveOnFountainUse",
+      "family": "SanctumMaximumResolveOnFountainUse",
+      "modifierName": "of Freshness",
+      "levelRequirement": 72,
+      "valueRange": "50–59",
+      "modifierEffect": "072 Restore  Honour on venerating a Maraketh Shrine",
+      "fullDescription": "072 Restore (50–59) Honour on venerating a Maraketh Shrine",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "72",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumMaximumResolveOnFountainUse",
+      "family": "SanctumMaximumResolveOnFountainUse",
+      "modifierName": "of Bloom",
+      "levelRequirement": 78,
+      "valueRange": "60–75",
+      "modifierEffect": "078 Restore  Honour on venerating a Maraketh Shrine",
+      "fullDescription": "078 Restore (60–75) Honour on venerating a Maraketh Shrine",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "78",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumRevealExtraRoomEachFloor",
+      "family": "SanctumRevealExtraRoomEachFloor",
+      "modifierName": "of Illumination",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 An additional Room is revealed on the Trial Map",
+      "fullDescription": "01 An additional Room is revealed on the Trial Map",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumRevealExtraRoomEachFloor",
+      "family": "SanctumRevealExtraRoomEachFloor",
+      "modifierName": "of Clairvoyance",
+      "levelRequirement": 76,
+      "valueRange": "",
+      "modifierEffect": "076 2 additional Rooms are revealed on the Trial Map",
+      "fullDescription": "076 2 additional Rooms are revealed on the Trial Map",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "76",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumGuardsIncreasedDamageTaken",
+      "family": "SanctumGuardsIncreasedDamageTaken",
+      "modifierName": "Transgressor's",
+      "levelRequirement": 1,
+      "valueRange": "11–15",
+      "modifierEffect": "01 Rare Monsters take % increased Damage",
+      "fullDescription": "01 Rare Monsters take (11–15)% increased Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumGuardsIncreasedDamageTaken",
+      "family": "SanctumGuardsIncreasedDamageTaken",
+      "modifierName": "Violator's",
+      "levelRequirement": 60,
+      "valueRange": "16–20",
+      "modifierEffect": "060 Rare Monsters take % increased Damage",
+      "fullDescription": "060 Rare Monsters take (16–20)% increased Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumGuardsIncreasedDamageTaken",
+      "family": "SanctumGuardsIncreasedDamageTaken",
+      "modifierName": "Disgrace's",
+      "levelRequirement": 78,
+      "valueRange": "21–30",
+      "modifierEffect": "078 Rare Monsters take % increased Damage",
+      "fullDescription": "078 Rare Monsters take (21–30)% increased Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "78",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumBossIncreasedDamageTaken",
+      "family": "SanctumBossIncreasedDamageTaken",
+      "modifierName": "Challenger's",
+      "levelRequirement": 1,
+      "valueRange": "11–15",
+      "modifierEffect": "01 Bosses take % increased Damage",
+      "fullDescription": "01 Bosses take (11–15)% increased Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumBossIncreasedDamageTaken",
+      "family": "SanctumBossIncreasedDamageTaken",
+      "modifierName": "Usurper's",
+      "levelRequirement": 60,
+      "valueRange": "16–20",
+      "modifierEffect": "060 Bosses take % increased Damage",
+      "fullDescription": "060 Bosses take (16–20)% increased Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumBossIncreasedDamageTaken",
+      "family": "SanctumBossIncreasedDamageTaken",
+      "modifierName": "Regicidal",
+      "levelRequirement": 78,
+      "valueRange": "21–30",
+      "modifierEffect": "078 Bosses take % increased Damage",
+      "fullDescription": "078 Bosses take (21–30)% increased Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "78",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumMerchantExtraOptions",
+      "family": "SanctumMerchantExtraOptions",
+      "modifierName": "Plentiful",
+      "levelRequirement": 60,
+      "valueRange": "",
+      "modifierEffect": "060 The Merchant has an additional Choice",
+      "fullDescription": "060 The Merchant has an additional Choice",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumGuardsReducedDamage",
+      "family": "SanctumGuardsReducedDamage",
+      "modifierName": "Bulwark",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Rare Monsters deal 5% reduced Damage",
+      "fullDescription": "01 Rare Monsters deal 5% reduced Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumGuardsReducedDamage",
+      "family": "SanctumGuardsReducedDamage",
+      "modifierName": "Bastion",
+      "levelRequirement": 60,
+      "valueRange": "6–7",
+      "modifierEffect": "060 Rare Monsters deal % reduced Damage",
+      "fullDescription": "060 Rare Monsters deal (6–7)% reduced Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumGuardsReducedDamage",
+      "family": "SanctumGuardsReducedDamage",
+      "modifierName": "Citadel",
+      "levelRequirement": 78,
+      "valueRange": "8–10",
+      "modifierEffect": "078 Rare Monsters deal % reduced Damage",
+      "fullDescription": "078 Rare Monsters deal (8–10)% reduced Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "78",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumBossReducedDamage",
+      "family": "SanctumBossReducedDamage",
+      "modifierName": "Aegis",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "01 Bosses deal 5% reduced Damage",
+      "fullDescription": "01 Bosses deal 5% reduced Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumBossReducedDamage",
+      "family": "SanctumBossReducedDamage",
+      "modifierName": "Vanguard",
+      "levelRequirement": 60,
+      "valueRange": "6–7",
+      "modifierEffect": "060 Bosses deal % reduced Damage",
+      "fullDescription": "060 Bosses deal (6–7)% reduced Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal1SanctumBossReducedDamage",
+      "family": "SanctumBossReducedDamage",
+      "modifierName": "Phalanx",
+      "levelRequirement": 78,
+      "valueRange": "8–10",
+      "modifierEffect": "078 Bosses deal % reduced Damage",
+      "fullDescription": "078 Bosses deal (8–10)% reduced Damage",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "78",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumHonourResistance",
+      "family": "SanctumHonourResistance",
+      "modifierName": "of Worth",
+      "levelRequirement": 1,
+      "valueRange": "15–20",
+      "modifierEffect": "01 % to Honour Resistance",
+      "fullDescription": "01 +(15–20)% to Honour Resistance",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumHonourResistance",
+      "family": "SanctumHonourResistance",
+      "modifierName": "of Deserving",
+      "levelRequirement": 40,
+      "valueRange": "21–25",
+      "modifierEffect": "040 % to Honour Resistance",
+      "fullDescription": "040 +(21–25)% to Honour Resistance",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "40",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumHonourResistance",
+      "family": "SanctumHonourResistance",
+      "modifierName": "of Justification",
+      "levelRequirement": 55,
+      "valueRange": "26–30",
+      "modifierEffect": "055 % to Honour Resistance",
+      "fullDescription": "055 +(26–30)% to Honour Resistance",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "55",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumHonourResistance",
+      "family": "SanctumHonourResistance",
+      "modifierName": "of Entitlement",
+      "levelRequirement": 67,
+      "valueRange": "31–35",
+      "modifierEffect": "067 % to Honour Resistance",
+      "fullDescription": "067 +(31–35)% to Honour Resistance",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "67",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SanctumHonourResistance",
+      "family": "SanctumHonourResistance",
+      "modifierName": "of Merit",
+      "levelRequirement": 76,
+      "valueRange": "36–40",
+      "modifierEffect": "076 % to Honour Resistance",
+      "fullDescription": "076 +(36–40)% to Honour Resistance",
+      "badges": [
+        {
+          "text": "0",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "76",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Amphora_Relic#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:07:14.927Z"
+    }
+  ]
+}

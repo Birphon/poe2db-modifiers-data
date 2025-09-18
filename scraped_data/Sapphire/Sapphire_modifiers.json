@@ -1,0 +1,1755 @@
+{
+  "metadata": {
+    "scrapedAt": "2025-09-18T10:08:13.021Z",
+    "totalRecords": 58,
+    "license": "CC BY-NC-SA 3.0",
+    "source": "poe2db.tw",
+    "page": "Sapphire"
+  },
+  "modifiers": [
+    {
+      "modalId": "collapseOnenormal2AilmentChance",
+      "family": "AilmentChance",
+      "modifierName": "of Ailing",
+      "levelRequirement": 1,
+      "valueRange": "5–15",
+      "modifierEffect": "Ailment11 % increased chance to inflict Ailments",
+      "fullDescription": "Ailment11 (5–15)% increased chance to inflict Ailments",
+      "badges": [
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1AilmentEffect",
+      "family": "AilmentEffect",
+      "modifierName": "Acrimonious",
+      "levelRequirement": 1,
+      "valueRange": "5–15",
+      "modifierEffect": "Damage,Ailment11 % increased Magnitude of Ailments you inflict",
+      "fullDescription": "Damage,Ailment11 (5–15)% increased Magnitude of Ailments you inflict",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1AreaOfEffect",
+      "family": "AreaOfEffect",
+      "modifierName": "Blasting",
+      "levelRequirement": 1,
+      "valueRange": "4–6",
+      "modifierEffect": "11 % increased Area of Effect",
+      "fullDescription": "11 (4–6)% increased Area of Effect",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1AuraEffect",
+      "family": "AuraEffect",
+      "modifierName": "Commanding",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "Aura11 Aura Skills have % increased Magnitudes",
+      "fullDescription": "Aura11 Aura Skills have (3–7)% increased Magnitudes",
+      "badges": [
+        {
+          "text": "Aura",
+          "class": "badge bg-primary ",
+          "tag": "aura"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2IncreasedCastSpeed",
+      "family": "IncreasedCastSpeed",
+      "modifierName": "of Enchanting",
+      "levelRequirement": 1,
+      "valueRange": "2–4",
+      "modifierEffect": "Caster,Speed11 % increased Cast Speed",
+      "fullDescription": "Caster,Speed11 (2–4)% increased Cast Speed",
+      "badges": [
+        {
+          "text": "Caster",
+          "class": "badge bg-primary craftingcaster",
+          "tag": "caster"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedChaosDamage",
+      "family": "IncreasedChaosDamage",
+      "modifierName": "Chaotic",
+      "levelRequirement": 1,
+      "valueRange": "6–12",
+      "modifierEffect": "Damage,Chaos11 % increased Chaos Damage",
+      "fullDescription": "Damage,Chaos11 (6–12)% increased Chaos Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Chaos",
+          "class": "badge bg-primary craftingchaos",
+          "tag": "chaos"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2IncreasedChillDuration",
+      "family": "IncreasedChillDuration",
+      "modifierName": "of Frost",
+      "levelRequirement": 1,
+      "valueRange": "15–25",
+      "modifierEffect": "Elemental,Cold,Ailment11 % increased Chill Duration on Enemies",
+      "fullDescription": "Elemental,Cold,Ailment11 (15–25)% increased Chill Duration on Enemies",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary ",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1ColdDamagePercentage",
+      "family": "ColdDamagePercentage",
+      "modifierName": "Chilling",
+      "levelRequirement": 1,
+      "valueRange": "5–15",
+      "modifierEffect": "Damage,Elemental,Cold11 % increased Cold Damage",
+      "fullDescription": "Damage,Elemental,Cold11 (5–15)% increased Cold Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary ",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1ColdResistancePenetration",
+      "family": "ColdResistancePenetration",
+      "modifierName": "Numbing",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Damage,Elemental,Cold11 Damage Penetrates % Cold Resistance",
+      "fullDescription": "Damage,Elemental,Cold11 Damage Penetrates (5–10)% Cold Resistance",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary ",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1AllDamage",
+      "family": "AllDamage",
+      "modifierName": "Necromantic",
+      "levelRequirement": 1,
+      "valueRange": "10–20",
+      "modifierEffect": "Damage11 % increased Damage if you have Consumed a Corpse Recently",
+      "fullDescription": "Damage11 (10–20)% increased Damage if you have Consumed a Corpse Recently",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1CriticalAilmentEffect",
+      "family": "CriticalAilmentEffect",
+      "modifierName": "Rancorous",
+      "levelRequirement": 1,
+      "valueRange": "10–20",
+      "modifierEffect": "Damage,Critical,Ailment11 % increased Magnitude of Damaging Ailments you inflict with Critical Hits",
+      "fullDescription": "Damage,Critical,Ailment11 (10–20)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcrit",
+          "tag": "critical"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CriticalStrikeChanceIncrease",
+      "family": "CriticalStrikeChanceIncrease",
+      "modifierName": "of Annihilation",
+      "levelRequirement": 1,
+      "valueRange": "5–15",
+      "modifierEffect": "Critical11 % increased Critical Hit Chance",
+      "fullDescription": "Critical11 (5–15)% increased Critical Hit Chance",
+      "badges": [
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcrit",
+          "tag": "critical"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CriticalStrikeMultiplier",
+      "family": "CriticalStrikeMultiplier",
+      "modifierName": "of Potency",
+      "levelRequirement": 1,
+      "valueRange": "10–20",
+      "modifierEffect": "Damage,Critical11 % increased Critical Damage Bonus",
+      "fullDescription": "Damage,Critical11 (10–20)% increased Critical Damage Bonus",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcrit",
+          "tag": "critical"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FormCritMultiplier",
+      "family": "FormCritMultiplier",
+      "modifierName": "of Unmaking",
+      "levelRequirement": 1,
+      "valueRange": "10–20",
+      "modifierEffect": "Damage,Caster,Critical11 % increased Critical Spell Damage Bonus",
+      "fullDescription": "Damage,Caster,Critical11 (10–20)% increased Critical Spell Damage Bonus",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Caster",
+          "class": "badge bg-primary craftingcaster",
+          "tag": "caster"
+        },
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcrit",
+          "tag": "critical"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1CurseAreaOfEffect",
+      "family": "CurseAreaOfEffect",
+      "modifierName": "Expanding",
+      "levelRequirement": 1,
+      "valueRange": "15–25",
+      "modifierEffect": "Caster,Curse11 % increased Area of Effect of Curses",
+      "fullDescription": "Caster,Curse11 (15–25)% increased Area of Effect of Curses",
+      "badges": [
+        {
+          "text": "Caster",
+          "class": "badge bg-primary craftingcaster",
+          "tag": "caster"
+        },
+        {
+          "text": "Curse",
+          "class": "badge bg-primary ",
+          "tag": "curse"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CurseDelay",
+      "family": "CurseDelay",
+      "modifierName": "of Chanting",
+      "levelRequirement": 1,
+      "valueRange": "5–15",
+      "modifierEffect": "Curse11 % faster Curse Activation",
+      "fullDescription": "Curse11 (5–15)% faster Curse Activation",
+      "badges": [
+        {
+          "text": "Curse",
+          "class": "badge bg-primary ",
+          "tag": "curse"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2BaseCurseDuration",
+      "family": "BaseCurseDuration",
+      "modifierName": "of Continuation",
+      "levelRequirement": 1,
+      "valueRange": "15–25",
+      "modifierEffect": "Curse11 % increased Curse Duration",
+      "fullDescription": "Curse11 (15–25)% increased Curse Duration",
+      "badges": [
+        {
+          "text": "Curse",
+          "class": "badge bg-primary ",
+          "tag": "curse"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1CurseEffectiveness",
+      "family": "CurseEffectiveness",
+      "modifierName": "Hexing",
+      "levelRequirement": 1,
+      "valueRange": "2–4",
+      "modifierEffect": "Caster,Curse11 % increased Curse Magnitudes",
+      "fullDescription": "Caster,Curse11 (2–4)% increased Curse Magnitudes",
+      "badges": [
+        {
+          "text": "Caster",
+          "class": "badge bg-primary craftingcaster",
+          "tag": "caster"
+        },
+        {
+          "text": "Curse",
+          "class": "badge bg-primary ",
+          "tag": "curse"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DamageRemovedFromManaBeforeLife",
+      "family": "DamageRemovedFromManaBeforeLife",
+      "modifierName": "of Mind",
+      "levelRequirement": 1,
+      "valueRange": "2–4",
+      "modifierEffect": "Life,Mana11 % of Damage is taken from Mana before Life",
+      "fullDescription": "Life,Mana11 (2–4)% of Damage is taken from Mana before Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Mana",
+          "class": "badge bg-primary ",
+          "tag": "mana"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DamagingAilmentDuration",
+      "family": "DamagingAilmentDuration",
+      "modifierName": "of Suffusion",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Ailment11 % increased Duration of Damaging Ailments on Enemies",
+      "fullDescription": "Ailment11 (5–10)% increased Duration of Damaging Ailments on Enemies",
+      "badges": [
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DebuffTime",
+      "family": "DebuffTime",
+      "modifierName": "of Diminishing",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "11 Debuffs on you expire % faster",
+      "fullDescription": "11 Debuffs on you expire (5–10)% faster",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1ElementalDamagePercent",
+      "family": "ElementalDamagePercent",
+      "modifierName": "Prismatic",
+      "levelRequirement": 1,
+      "valueRange": "5–15",
+      "modifierEffect": "Damage,Elemental11 % increased Elemental Damage",
+      "fullDescription": "Damage,Elemental11 (5–15)% increased Elemental Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary ",
+          "tag": "elemental"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Energy",
+      "family": "Energy",
+      "modifierName": "of Generation",
+      "levelRequirement": 1,
+      "valueRange": "4–8",
+      "modifierEffect": "11 Meta Skills gain % increased Energy",
+      "fullDescription": "11 Meta Skills gain (4–8)% increased Energy",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1EnergyShieldPercent",
+      "family": "EnergyShieldPercent",
+      "modifierName": "Shimmering",
+      "levelRequirement": 1,
+      "valueRange": "10–20",
+      "modifierEffect": "Defences11 % increased maximum Energy Shield",
+      "fullDescription": "Defences11 (10–20)% increased maximum Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1EnergyShieldDelay",
+      "family": "EnergyShieldDelay",
+      "modifierName": "Serene",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "Defences11 % faster start of Energy Shield Recharge",
+      "fullDescription": "Defences11 (10–15)% faster start of Energy Shield Recharge",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1EnergyShieldRegeneration",
+      "family": "EnergyShieldRegeneration",
+      "modifierName": "Fevered",
+      "levelRequirement": 1,
+      "valueRange": "10–20",
+      "modifierEffect": "Defences11 % increased Energy Shield Recharge Rate",
+      "fullDescription": "Defences11 (10–20)% increased Energy Shield Recharge Rate",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FasterAilmentDamage",
+      "family": "FasterAilmentDamage",
+      "modifierName": "of Decrepifying",
+      "levelRequirement": 1,
+      "valueRange": "3–7",
+      "modifierEffect": "Ailment11 Damaging Ailments deal damage % faster",
+      "fullDescription": "Ailment11 Damaging Ailments deal damage (3–7)% faster",
+      "badges": [
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FocusEnergyShield",
+      "family": "FocusEnergyShield",
+      "modifierName": "Focusing",
+      "levelRequirement": 1,
+      "valueRange": "30–50",
+      "modifierEffect": "Defences11 % increased Energy Shield from Equipped Focus",
+      "fullDescription": "Defences11 (30–50)% increased Energy Shield from Equipped Focus",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FreezeDamageIncrease",
+      "family": "FreezeDamageIncrease",
+      "modifierName": "of Freezing",
+      "levelRequirement": 1,
+      "valueRange": "10–20",
+      "modifierEffect": "11 % increased Freeze Buildup",
+      "fullDescription": "11 (10–20)% increased Freeze Buildup",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FreezeThreshold",
+      "family": "FreezeThreshold",
+      "modifierName": "of Snowbreathing",
+      "levelRequirement": 1,
+      "valueRange": "18–32",
+      "modifierEffect": "Damage11 % increased Freeze Threshold",
+      "fullDescription": "Damage11 (18–32)% increased Freeze Threshold",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2IgniteChanceIncrease",
+      "family": "IgniteChanceIncrease",
+      "modifierName": "of Ignition",
+      "levelRequirement": 1,
+      "valueRange": "10–20",
+      "modifierEffect": "11 % increased Flammability Magnitude",
+      "fullDescription": "11 (10–20)% increased Flammability Magnitude",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IgniteEffect",
+      "family": "IgniteEffect",
+      "modifierName": "Burning",
+      "levelRequirement": 1,
+      "valueRange": "5–15",
+      "modifierEffect": "11 % increased Ignite Magnitude",
+      "fullDescription": "11 (5–15)% increased Ignite Magnitude",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SkillEffectDuration",
+      "family": "SkillEffectDuration",
+      "modifierName": "of Lengthening",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "11 % increased Skill Effect Duration",
+      "fullDescription": "11 (5–10)% increased Skill Effect Duration",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MaximumLifeOnKillPercent",
+      "family": "MaximumLifeOnKillPercent",
+      "modifierName": "of Success",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Life11 Recover % of maximum Life on Kill",
+      "fullDescription": "Life11 Recover (1–2)% of maximum Life on Kill",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2DamageTakenGainedAsLife",
+      "family": "DamageTakenGainedAsLife",
+      "modifierName": "of Infusion",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "Life11 % of Damage taken Recouped as Life",
+      "fullDescription": "Life11 (2–3)% of Damage taken Recouped as Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ManaGainedOnKillPercentage",
+      "family": "ManaGainedOnKillPercentage",
+      "modifierName": "of Osmosis",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Mana11 Recover % of maximum Mana on Kill",
+      "fullDescription": "Mana11 Recover (1–2)% of maximum Mana on Kill",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary ",
+          "tag": "mana"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ManaRegeneration",
+      "family": "ManaRegeneration",
+      "modifierName": "of Energy",
+      "levelRequirement": 1,
+      "valueRange": "5–15",
+      "modifierEffect": "Mana11 % increased Mana Regeneration Rate",
+      "fullDescription": "Mana11 (5–15)% increased Mana Regeneration Rate",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary ",
+          "tag": "mana"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MaximumColdResist",
+      "family": "MaximumColdResist",
+      "modifierName": "of the Kraken",
+      "levelRequirement": 1,
+      "valueRange": "",
+      "modifierEffect": "Elemental,Cold,Resistance11 +1% to Maximum Cold Resistance",
+      "fullDescription": "Elemental,Cold,Resistance11 +1% to Maximum Cold Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary ",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary ",
+          "tag": "resistance"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MinionAttackSpeedAndCastSpeed",
+      "family": "MinionAttackSpeedAndCastSpeed",
+      "modifierName": "of Orchestration",
+      "levelRequirement": 1,
+      "valueRange": "2–4",
+      "modifierEffect": "Attack,Caster,Speed,Minion11 Minions have % increased Attack and Cast Speed",
+      "fullDescription": "Attack,Caster,Speed,Minion11 Minions have (2–4)% increased Attack and Cast Speed",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Caster",
+          "class": "badge bg-primary craftingcaster",
+          "tag": "caster"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary ",
+          "tag": "minion"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MinionChaosResistance",
+      "family": "MinionChaosResistance",
+      "modifierName": "of Righteousness",
+      "levelRequirement": 1,
+      "valueRange": "7–13",
+      "modifierEffect": "Chaos,Resistance,Minion11 Minions have % to Chaos Resistance",
+      "fullDescription": "Chaos,Resistance,Minion11 Minions have +(7–13)% to Chaos Resistance",
+      "badges": [
+        {
+          "text": "Chaos",
+          "class": "badge bg-primary craftingchaos",
+          "tag": "chaos"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary ",
+          "tag": "resistance"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary ",
+          "tag": "minion"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MinionCriticalStrikeChance",
+      "family": "MinionCriticalStrikeChance",
+      "modifierName": "of Marshalling",
+      "levelRequirement": 1,
+      "valueRange": "10–20",
+      "modifierEffect": "Minion,Critical11 Minions have % increased Critical Hit Chance",
+      "fullDescription": "Minion,Critical11 Minions have (10–20)% increased Critical Hit Chance",
+      "badges": [
+        {
+          "text": "Minion",
+          "class": "badge bg-primary ",
+          "tag": "minion"
+        },
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcrit",
+          "tag": "critical"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MinionCriticalStrikeMultiplier",
+      "family": "MinionCriticalStrikeMultiplier",
+      "modifierName": "of Gripping",
+      "levelRequirement": 1,
+      "valueRange": "15–25",
+      "modifierEffect": "Damage,Minion,Critical11 Minions have % increased Critical Damage Bonus",
+      "fullDescription": "Damage,Minion,Critical11 Minions have (15–25)% increased Critical Damage Bonus",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary ",
+          "tag": "minion"
+        },
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcrit",
+          "tag": "critical"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1MinionDamage",
+      "family": "MinionDamage",
+      "modifierName": "Authoritative",
+      "levelRequirement": 1,
+      "valueRange": "5–15",
+      "modifierEffect": "Damage,Minion11 Minions deal % increased Damage",
+      "fullDescription": "Damage,Minion11 Minions deal (5–15)% increased Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary ",
+          "tag": "minion"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MinionElementalResistances",
+      "family": "MinionElementalResistances",
+      "modifierName": "of Acclimatisation",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Elemental,Resistance,Minion11 Minions have % to all Elemental Resistances",
+      "fullDescription": "Elemental,Resistance,Minion11 Minions have +(5–10)% to all Elemental Resistances",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary ",
+          "tag": "elemental"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary ",
+          "tag": "resistance"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary ",
+          "tag": "minion"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2OfferingDuration",
+      "family": "OfferingDuration",
+      "modifierName": "of Offering",
+      "levelRequirement": 1,
+      "valueRange": "15–25",
+      "modifierEffect": "11 Offering Skills have % increased Duration",
+      "fullDescription": "11 Offering Skills have (15–25)% increased Duration",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1OfferingLife",
+      "family": "OfferingLife",
+      "modifierName": "Sacrificial",
+      "levelRequirement": 1,
+      "valueRange": "15–25",
+      "modifierEffect": "11 Offerings have % increased Maximum Life",
+      "fullDescription": "11 Offerings have (15–25)% increased Maximum Life",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2QuarterstaffFreezeBuildup",
+      "family": "QuarterstaffFreezeBuildup",
+      "modifierName": "of Glaciers",
+      "levelRequirement": 1,
+      "valueRange": "10–20",
+      "modifierEffect": "11 % increased Freeze Buildup with Quarterstaves",
+      "fullDescription": "11 (10–20)% increased Freeze Buildup with Quarterstaves",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ShockChanceIncrease",
+      "family": "ShockChanceIncrease",
+      "modifierName": "of Shocking",
+      "levelRequirement": 1,
+      "valueRange": "10–20",
+      "modifierEffect": "11 % increased chance to Shock",
+      "fullDescription": "11 (10–20)% increased chance to Shock",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ShockDuration",
+      "family": "ShockDuration",
+      "modifierName": "of Paralyzing",
+      "levelRequirement": 1,
+      "valueRange": "15–25",
+      "modifierEffect": "Elemental,Lightning,Ailment11 % increased Shock Duration",
+      "fullDescription": "Elemental,Lightning,Ailment11 (15–25)% increased Shock Duration",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary ",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1ShockEffect",
+      "family": "ShockEffect",
+      "modifierName": "Jolting",
+      "levelRequirement": 1,
+      "valueRange": "10–15",
+      "modifierEffect": "Elemental,Lightning,Ailment11 % increased Magnitude of Shock you inflict",
+      "fullDescription": "Elemental,Lightning,Ailment11 (10–15)% increased Magnitude of Shock you inflict",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary ",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2SpellCriticalStrikeChanceIncrease",
+      "family": "SpellCriticalStrikeChanceIncrease",
+      "modifierName": "of Annihilating",
+      "levelRequirement": 1,
+      "valueRange": "5–15",
+      "modifierEffect": "Caster,Critical11 % increased Critical Hit Chance for Spells",
+      "fullDescription": "Caster,Critical11 (5–15)% increased Critical Hit Chance for Spells",
+      "badges": [
+        {
+          "text": "Caster",
+          "class": "badge bg-primary craftingcaster",
+          "tag": "caster"
+        },
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcrit",
+          "tag": "critical"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1WeaponCasterDamagePrefix",
+      "family": "WeaponCasterDamagePrefix",
+      "modifierName": "Mystic",
+      "levelRequirement": 1,
+      "valueRange": "5–15",
+      "modifierEffect": "Damage,Caster11 % increased Spell Damage",
+      "fullDescription": "Damage,Caster11 (5–15)% increased Spell Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Caster",
+          "class": "badge bg-primary craftingcaster",
+          "tag": "caster"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2StunThresholdfromEnergyShield",
+      "family": "StunThresholdfromEnergyShield",
+      "modifierName": "of Barriers",
+      "levelRequirement": 1,
+      "valueRange": "5–15",
+      "modifierEffect": "11 Gain additional Stun Threshold equal to % of maximum Energy Shield",
+      "fullDescription": "11 Gain additional Stun Threshold equal to (5–15)% of maximum Energy Shield",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2AilmentThresholdfromEnergyShield",
+      "family": "AilmentThresholdfromEnergyShield",
+      "modifierName": "of Inuring",
+      "levelRequirement": 1,
+      "valueRange": "5–15",
+      "modifierEffect": "Ailment11 Gain additional Ailment Threshold equal to % of maximum Energy Shield",
+      "fullDescription": "Ailment11 Gain additional Ailment Threshold equal to (5–15)% of maximum Energy Shield",
+      "badges": [
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary ",
+          "tag": "ailment"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1DamageWithTriggeredSpells",
+      "family": "DamageWithTriggeredSpells",
+      "modifierName": "Triggered",
+      "levelRequirement": 1,
+      "valueRange": "10–18",
+      "modifierEffect": "Damage,Caster11 Triggered Spells deal % increased Spell Damage",
+      "fullDescription": "Damage,Caster11 Triggered Spells deal (10–18)% increased Spell Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary ",
+          "tag": "damage"
+        },
+        {
+          "text": "Caster",
+          "class": "badge bg-primary craftingcaster",
+          "tag": "caster"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1WitheredEffect",
+      "family": "WitheredEffect",
+      "modifierName": "Withering",
+      "levelRequirement": 1,
+      "valueRange": "5–10",
+      "modifierEffect": "Chaos11 % increased Withered Magnitude",
+      "fullDescription": "Chaos11 (5–10)% increased Withered Magnitude",
+      "badges": [
+        {
+          "text": "Chaos",
+          "class": "badge bg-primary craftingchaos",
+          "tag": "chaos"
+        },
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal2VolatilityOnKillChance",
+      "family": "VolatilityOnKillChance",
+      "modifierName": "of Volatility",
+      "levelRequirement": 1,
+      "valueRange": "2–3",
+      "modifierEffect": "11 % chance to gain Volatility on Kill",
+      "fullDescription": "11 (2–3)% chance to gain Volatility on Kill",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    },
+    {
+      "modalId": "collapseOnenormal1PresenceRadius",
+      "family": "PresenceRadius",
+      "modifierName": "Iconic",
+      "levelRequirement": 1,
+      "valueRange": "15–25",
+      "modifierEffect": "11 % increased Presence Area of Effect",
+      "fullDescription": "11 (15–25)% increased Presence Area of Effect",
+      "badges": [
+        {
+          "text": "1",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sapphire#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:06:12.878Z"
+    }
+  ]
+}

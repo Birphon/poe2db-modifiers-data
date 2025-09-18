@@ -1,0 +1,4671 @@
+{
+  "metadata": {
+    "scrapedAt": "2025-09-18T10:08:12.932Z",
+    "totalRecords": 155,
+    "license": "CC BY-NC-SA 3.0",
+    "source": "poe2db.tw",
+    "page": "Body_Armours_dex_int"
+  },
+  "modifiers": [
+    {
+      "modalId": "collapseOnenormal2Dexterity",
+      "family": "Dexterity",
+      "modifierName": "of the Mongoose",
+      "levelRequirement": 1,
+      "valueRange": "5–8",
+      "modifierEffect": "Attribute5001  to Dexterity",
+      "fullDescription": "Attribute5001 +(5–8) to Dexterity",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.813Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Dexterity",
+      "family": "Dexterity",
+      "modifierName": "of the Lynx",
+      "levelRequirement": 11,
+      "valueRange": "9–12",
+      "modifierEffect": "Attribute50011  to Dexterity",
+      "fullDescription": "Attribute50011 +(9–12) to Dexterity",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "11",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.813Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Dexterity",
+      "family": "Dexterity",
+      "modifierName": "of the Fox",
+      "levelRequirement": 22,
+      "valueRange": "13–16",
+      "modifierEffect": "Attribute50022  to Dexterity",
+      "fullDescription": "Attribute50022 +(13–16) to Dexterity",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "22",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.813Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Dexterity",
+      "family": "Dexterity",
+      "modifierName": "of the Falcon",
+      "levelRequirement": 33,
+      "valueRange": "17–20",
+      "modifierEffect": "Attribute50033  to Dexterity",
+      "fullDescription": "Attribute50033 +(17–20) to Dexterity",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "33",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.813Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Dexterity",
+      "family": "Dexterity",
+      "modifierName": "of the Panther",
+      "levelRequirement": 44,
+      "valueRange": "21–24",
+      "modifierEffect": "Attribute50044  to Dexterity",
+      "fullDescription": "Attribute50044 +(21–24) to Dexterity",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "44",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.813Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Dexterity",
+      "family": "Dexterity",
+      "modifierName": "of the Leopard",
+      "levelRequirement": 55,
+      "valueRange": "25–27",
+      "modifierEffect": "Attribute50055  to Dexterity",
+      "fullDescription": "Attribute50055 +(25–27) to Dexterity",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "55",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.813Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Dexterity",
+      "family": "Dexterity",
+      "modifierName": "of the Jaguar",
+      "levelRequirement": 66,
+      "valueRange": "28–30",
+      "modifierEffect": "Attribute50066  to Dexterity",
+      "fullDescription": "Attribute50066 +(28–30) to Dexterity",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "66",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.813Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Dexterity",
+      "family": "Dexterity",
+      "modifierName": "of the Phantom",
+      "levelRequirement": 74,
+      "valueRange": "31–33",
+      "modifierEffect": "Attribute50074  to Dexterity",
+      "fullDescription": "Attribute50074 +(31–33) to Dexterity",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "74",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.813Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Intelligence",
+      "family": "Intelligence",
+      "modifierName": "of the Pupil",
+      "levelRequirement": 1,
+      "valueRange": "5–8",
+      "modifierEffect": "Attribute5001  to Intelligence",
+      "fullDescription": "Attribute5001 +(5–8) to Intelligence",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.813Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Intelligence",
+      "family": "Intelligence",
+      "modifierName": "of the Student",
+      "levelRequirement": 11,
+      "valueRange": "9–12",
+      "modifierEffect": "Attribute50011  to Intelligence",
+      "fullDescription": "Attribute50011 +(9–12) to Intelligence",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "11",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.813Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Intelligence",
+      "family": "Intelligence",
+      "modifierName": "of the Prodigy",
+      "levelRequirement": 22,
+      "valueRange": "13–16",
+      "modifierEffect": "Attribute50022  to Intelligence",
+      "fullDescription": "Attribute50022 +(13–16) to Intelligence",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "22",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.813Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Intelligence",
+      "family": "Intelligence",
+      "modifierName": "of the Augur",
+      "levelRequirement": 33,
+      "valueRange": "17–20",
+      "modifierEffect": "Attribute50033  to Intelligence",
+      "fullDescription": "Attribute50033 +(17–20) to Intelligence",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "33",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.813Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Intelligence",
+      "family": "Intelligence",
+      "modifierName": "of the Philosopher",
+      "levelRequirement": 44,
+      "valueRange": "21–24",
+      "modifierEffect": "Attribute50044  to Intelligence",
+      "fullDescription": "Attribute50044 +(21–24) to Intelligence",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "44",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.813Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Intelligence",
+      "family": "Intelligence",
+      "modifierName": "of the Sage",
+      "levelRequirement": 55,
+      "valueRange": "25–27",
+      "modifierEffect": "Attribute50055  to Intelligence",
+      "fullDescription": "Attribute50055 +(25–27) to Intelligence",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "55",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.813Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Intelligence",
+      "family": "Intelligence",
+      "modifierName": "of the Savant",
+      "levelRequirement": 66,
+      "valueRange": "28–30",
+      "modifierEffect": "Attribute50066  to Intelligence",
+      "fullDescription": "Attribute50066 +(28–30) to Intelligence",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "66",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.813Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Intelligence",
+      "family": "Intelligence",
+      "modifierName": "of the Virtuoso",
+      "levelRequirement": 74,
+      "valueRange": "31–33",
+      "modifierEffect": "Attribute50074  to Intelligence",
+      "fullDescription": "Attribute50074 +(31–33) to Intelligence",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "74",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FireResistance",
+      "family": "FireResistance",
+      "modifierName": "of the Whelpling",
+      "levelRequirement": 1,
+      "valueRange": "6–10",
+      "modifierEffect": "Elemental,Fire,Resistance10001 % to Fire Resistance",
+      "fullDescription": "Elemental,Fire,Resistance10001 +(6–10)% to Fire Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FireResistance",
+      "family": "FireResistance",
+      "modifierName": "of the Salamander",
+      "levelRequirement": 12,
+      "valueRange": "11–15",
+      "modifierEffect": "Elemental,Fire,Resistance100012 % to Fire Resistance",
+      "fullDescription": "Elemental,Fire,Resistance100012 +(11–15)% to Fire Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "12",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FireResistance",
+      "family": "FireResistance",
+      "modifierName": "of the Drake",
+      "levelRequirement": 24,
+      "valueRange": "16–20",
+      "modifierEffect": "Elemental,Fire,Resistance100024 % to Fire Resistance",
+      "fullDescription": "Elemental,Fire,Resistance100024 +(16–20)% to Fire Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "24",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FireResistance",
+      "family": "FireResistance",
+      "modifierName": "of the Kiln",
+      "levelRequirement": 36,
+      "valueRange": "21–25",
+      "modifierEffect": "Elemental,Fire,Resistance100036 % to Fire Resistance",
+      "fullDescription": "Elemental,Fire,Resistance100036 +(21–25)% to Fire Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "36",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FireResistance",
+      "family": "FireResistance",
+      "modifierName": "of the Furnace",
+      "levelRequirement": 48,
+      "valueRange": "26–30",
+      "modifierEffect": "Elemental,Fire,Resistance100048 % to Fire Resistance",
+      "fullDescription": "Elemental,Fire,Resistance100048 +(26–30)% to Fire Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "48",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FireResistance",
+      "family": "FireResistance",
+      "modifierName": "of the Volcano",
+      "levelRequirement": 60,
+      "valueRange": "31–35",
+      "modifierEffect": "Elemental,Fire,Resistance100060 % to Fire Resistance",
+      "fullDescription": "Elemental,Fire,Resistance100060 +(31–35)% to Fire Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FireResistance",
+      "family": "FireResistance",
+      "modifierName": "of Magma",
+      "levelRequirement": 71,
+      "valueRange": "36–40",
+      "modifierEffect": "Elemental,Fire,Resistance100071 % to Fire Resistance",
+      "fullDescription": "Elemental,Fire,Resistance100071 +(36–40)% to Fire Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "71",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2FireResistance",
+      "family": "FireResistance",
+      "modifierName": "of Tzteosh",
+      "levelRequirement": 82,
+      "valueRange": "41–45",
+      "modifierEffect": "Elemental,Fire,Resistance100082 % to Fire Resistance",
+      "fullDescription": "Elemental,Fire,Resistance100082 +(41–45)% to Fire Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "82",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ColdResistance",
+      "family": "ColdResistance",
+      "modifierName": "of the Seal",
+      "levelRequirement": 1,
+      "valueRange": "6–10",
+      "modifierEffect": "Elemental,Cold,Resistance10001 % to Cold Resistance",
+      "fullDescription": "Elemental,Cold,Resistance10001 +(6–10)% to Cold Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ColdResistance",
+      "family": "ColdResistance",
+      "modifierName": "of the Penguin",
+      "levelRequirement": 14,
+      "valueRange": "11–15",
+      "modifierEffect": "Elemental,Cold,Resistance100014 % to Cold Resistance",
+      "fullDescription": "Elemental,Cold,Resistance100014 +(11–15)% to Cold Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "14",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ColdResistance",
+      "family": "ColdResistance",
+      "modifierName": "of the Narwhal",
+      "levelRequirement": 26,
+      "valueRange": "16–20",
+      "modifierEffect": "Elemental,Cold,Resistance100026 % to Cold Resistance",
+      "fullDescription": "Elemental,Cold,Resistance100026 +(16–20)% to Cold Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "26",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ColdResistance",
+      "family": "ColdResistance",
+      "modifierName": "of the Yeti",
+      "levelRequirement": 38,
+      "valueRange": "21–25",
+      "modifierEffect": "Elemental,Cold,Resistance100038 % to Cold Resistance",
+      "fullDescription": "Elemental,Cold,Resistance100038 +(21–25)% to Cold Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "38",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ColdResistance",
+      "family": "ColdResistance",
+      "modifierName": "of the Walrus",
+      "levelRequirement": 50,
+      "valueRange": "26–30",
+      "modifierEffect": "Elemental,Cold,Resistance100050 % to Cold Resistance",
+      "fullDescription": "Elemental,Cold,Resistance100050 +(26–30)% to Cold Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "50",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ColdResistance",
+      "family": "ColdResistance",
+      "modifierName": "of the Polar Bear",
+      "levelRequirement": 60,
+      "valueRange": "31–35",
+      "modifierEffect": "Elemental,Cold,Resistance100060 % to Cold Resistance",
+      "fullDescription": "Elemental,Cold,Resistance100060 +(31–35)% to Cold Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ColdResistance",
+      "family": "ColdResistance",
+      "modifierName": "of the Ice",
+      "levelRequirement": 71,
+      "valueRange": "36–40",
+      "modifierEffect": "Elemental,Cold,Resistance100071 % to Cold Resistance",
+      "fullDescription": "Elemental,Cold,Resistance100071 +(36–40)% to Cold Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "71",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ColdResistance",
+      "family": "ColdResistance",
+      "modifierName": "of Haast",
+      "levelRequirement": 82,
+      "valueRange": "41–45",
+      "modifierEffect": "Elemental,Cold,Resistance100082 % to Cold Resistance",
+      "fullDescription": "Elemental,Cold,Resistance100082 +(41–45)% to Cold Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "82",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LightningResistance",
+      "family": "LightningResistance",
+      "modifierName": "of the Cloud",
+      "levelRequirement": 1,
+      "valueRange": "6–10",
+      "modifierEffect": "Elemental,Lightning,Resistance10001 % to Lightning Resistance",
+      "fullDescription": "Elemental,Lightning,Resistance10001 +(6–10)% to Lightning Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LightningResistance",
+      "family": "LightningResistance",
+      "modifierName": "of the Squall",
+      "levelRequirement": 13,
+      "valueRange": "11–15",
+      "modifierEffect": "Elemental,Lightning,Resistance100013 % to Lightning Resistance",
+      "fullDescription": "Elemental,Lightning,Resistance100013 +(11–15)% to Lightning Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "13",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LightningResistance",
+      "family": "LightningResistance",
+      "modifierName": "of the Storm",
+      "levelRequirement": 25,
+      "valueRange": "16–20",
+      "modifierEffect": "Elemental,Lightning,Resistance100025 % to Lightning Resistance",
+      "fullDescription": "Elemental,Lightning,Resistance100025 +(16–20)% to Lightning Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "25",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LightningResistance",
+      "family": "LightningResistance",
+      "modifierName": "of the Thunderhead",
+      "levelRequirement": 37,
+      "valueRange": "21–25",
+      "modifierEffect": "Elemental,Lightning,Resistance100037 % to Lightning Resistance",
+      "fullDescription": "Elemental,Lightning,Resistance100037 +(21–25)% to Lightning Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "37",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LightningResistance",
+      "family": "LightningResistance",
+      "modifierName": "of the Tempest",
+      "levelRequirement": 49,
+      "valueRange": "26–30",
+      "modifierEffect": "Elemental,Lightning,Resistance100049 % to Lightning Resistance",
+      "fullDescription": "Elemental,Lightning,Resistance100049 +(26–30)% to Lightning Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "49",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LightningResistance",
+      "family": "LightningResistance",
+      "modifierName": "of the Maelstrom",
+      "levelRequirement": 60,
+      "valueRange": "31–35",
+      "modifierEffect": "Elemental,Lightning,Resistance100060 % to Lightning Resistance",
+      "fullDescription": "Elemental,Lightning,Resistance100060 +(31–35)% to Lightning Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LightningResistance",
+      "family": "LightningResistance",
+      "modifierName": "of the Lightning",
+      "levelRequirement": 71,
+      "valueRange": "36–40",
+      "modifierEffect": "Elemental,Lightning,Resistance100071 % to Lightning Resistance",
+      "fullDescription": "Elemental,Lightning,Resistance100071 +(36–40)% to Lightning Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "71",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LightningResistance",
+      "family": "LightningResistance",
+      "modifierName": "of Ephij",
+      "levelRequirement": 82,
+      "valueRange": "41–45",
+      "modifierEffect": "Elemental,Lightning,Resistance100082 % to Lightning Resistance",
+      "fullDescription": "Elemental,Lightning,Resistance100082 +(41–45)% to Lightning Resistance",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "82",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ChaosResistance",
+      "family": "ChaosResistance",
+      "modifierName": "of the Lost",
+      "levelRequirement": 16,
+      "valueRange": "4–7",
+      "modifierEffect": "Chaos,Resistance25016 % to Chaos Resistance",
+      "fullDescription": "Chaos,Resistance25016 +(4–7)% to Chaos Resistance",
+      "badges": [
+        {
+          "text": "Chaos",
+          "class": "badge bg-primary craftingchaos",
+          "tag": "chaos"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "250",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "16",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ChaosResistance",
+      "family": "ChaosResistance",
+      "modifierName": "of Banishment",
+      "levelRequirement": 30,
+      "valueRange": "8–11",
+      "modifierEffect": "Chaos,Resistance25030 % to Chaos Resistance",
+      "fullDescription": "Chaos,Resistance25030 +(8–11)% to Chaos Resistance",
+      "badges": [
+        {
+          "text": "Chaos",
+          "class": "badge bg-primary craftingchaos",
+          "tag": "chaos"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "250",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "30",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ChaosResistance",
+      "family": "ChaosResistance",
+      "modifierName": "of Eviction",
+      "levelRequirement": 44,
+      "valueRange": "12–15",
+      "modifierEffect": "Chaos,Resistance25044 % to Chaos Resistance",
+      "fullDescription": "Chaos,Resistance25044 +(12–15)% to Chaos Resistance",
+      "badges": [
+        {
+          "text": "Chaos",
+          "class": "badge bg-primary craftingchaos",
+          "tag": "chaos"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "250",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "44",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ChaosResistance",
+      "family": "ChaosResistance",
+      "modifierName": "of Expulsion",
+      "levelRequirement": 56,
+      "valueRange": "16–19",
+      "modifierEffect": "Chaos,Resistance25056 % to Chaos Resistance",
+      "fullDescription": "Chaos,Resistance25056 +(16–19)% to Chaos Resistance",
+      "badges": [
+        {
+          "text": "Chaos",
+          "class": "badge bg-primary craftingchaos",
+          "tag": "chaos"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "250",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "56",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ChaosResistance",
+      "family": "ChaosResistance",
+      "modifierName": "of Exile",
+      "levelRequirement": 68,
+      "valueRange": "20–23",
+      "modifierEffect": "Chaos,Resistance25068 % to Chaos Resistance",
+      "fullDescription": "Chaos,Resistance25068 +(20–23)% to Chaos Resistance",
+      "badges": [
+        {
+          "text": "Chaos",
+          "class": "badge bg-primary craftingchaos",
+          "tag": "chaos"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "250",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "68",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ChaosResistance",
+      "family": "ChaosResistance",
+      "modifierName": "of Bameth",
+      "levelRequirement": 81,
+      "valueRange": "24–27",
+      "modifierEffect": "Chaos,Resistance25081 % to Chaos Resistance",
+      "fullDescription": "Chaos,Resistance25081 +(24–27)% to Chaos Resistance",
+      "badges": [
+        {
+          "text": "Chaos",
+          "class": "badge bg-primary craftingchaos",
+          "tag": "chaos"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "250",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "81",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedLife",
+      "family": "IncreasedLife",
+      "modifierName": "Hale",
+      "levelRequirement": 1,
+      "valueRange": "10–19",
+      "modifierEffect": "Life10001  to maximum Life",
+      "fullDescription": "Life10001 +(10–19) to maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedLife",
+      "family": "IncreasedLife",
+      "modifierName": "Healthy",
+      "levelRequirement": 6,
+      "valueRange": "20–29",
+      "modifierEffect": "Life10006  to maximum Life",
+      "fullDescription": "Life10006 +(20–29) to maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "6",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedLife",
+      "family": "IncreasedLife",
+      "modifierName": "Sanguine",
+      "levelRequirement": 16,
+      "valueRange": "30–39",
+      "modifierEffect": "Life100016  to maximum Life",
+      "fullDescription": "Life100016 +(30–39) to maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "16",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedLife",
+      "family": "IncreasedLife",
+      "modifierName": "Stalwart",
+      "levelRequirement": 24,
+      "valueRange": "40–59",
+      "modifierEffect": "Life100024  to maximum Life",
+      "fullDescription": "Life100024 +(40–59) to maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "24",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedLife",
+      "family": "IncreasedLife",
+      "modifierName": "Stout",
+      "levelRequirement": 33,
+      "valueRange": "60–69",
+      "modifierEffect": "Life100033  to maximum Life",
+      "fullDescription": "Life100033 +(60–69) to maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "33",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedLife",
+      "family": "IncreasedLife",
+      "modifierName": "Robust",
+      "levelRequirement": 38,
+      "valueRange": "70–84",
+      "modifierEffect": "Life100038  to maximum Life",
+      "fullDescription": "Life100038 +(70–84) to maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "38",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedLife",
+      "family": "IncreasedLife",
+      "modifierName": "Rotund",
+      "levelRequirement": 46,
+      "valueRange": "85–99",
+      "modifierEffect": "Life100046  to maximum Life",
+      "fullDescription": "Life100046 +(85–99) to maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "46",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedLife",
+      "family": "IncreasedLife",
+      "modifierName": "Virile",
+      "levelRequirement": 54,
+      "valueRange": "100–119",
+      "modifierEffect": "Life100054  to maximum Life",
+      "fullDescription": "Life100054 +(100–119) to maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "54",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedLife",
+      "family": "IncreasedLife",
+      "modifierName": "Athlete's",
+      "levelRequirement": 60,
+      "valueRange": "120–149",
+      "modifierEffect": "Life100060  to maximum Life",
+      "fullDescription": "Life100060 +(120–149) to maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedLife",
+      "family": "IncreasedLife",
+      "modifierName": "Fecund",
+      "levelRequirement": 65,
+      "valueRange": "150–174",
+      "modifierEffect": "Life100065  to maximum Life",
+      "fullDescription": "Life100065 +(150–174) to maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "65",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedLife",
+      "family": "IncreasedLife",
+      "modifierName": "Vigorous",
+      "levelRequirement": 70,
+      "valueRange": "175–189",
+      "modifierEffect": "Life100070  to maximum Life",
+      "fullDescription": "Life100070 +(175–189) to maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "70",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedLife",
+      "family": "IncreasedLife",
+      "modifierName": "Rapturous",
+      "levelRequirement": 75,
+      "valueRange": "190–199",
+      "modifierEffect": "Life100075  to maximum Life",
+      "fullDescription": "Life100075 +(190–199) to maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "75",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedLife",
+      "family": "IncreasedLife",
+      "modifierName": "Prime",
+      "levelRequirement": 80,
+      "valueRange": "200–214",
+      "modifierEffect": "Life100080  to maximum Life",
+      "fullDescription": "Life100080 +(200–214) to maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "80",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefences",
+      "family": "BaseLocalDefences",
+      "modifierName": "Will-o-wisp's",
+      "levelRequirement": 1,
+      "valueRange": "6–9",
+      "modifierEffect": "Defences10001  to Evasion Rating+(5–8) to maximum Energy Shield",
+      "fullDescription": "Defences10001 +(6–9) to Evasion Rating+(5–8) to maximum Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefences",
+      "family": "BaseLocalDefences",
+      "modifierName": "Nymph's",
+      "levelRequirement": 16,
+      "valueRange": "10–30",
+      "modifierEffect": "Defences100016  to Evasion Rating+(9–15) to maximum Energy Shield",
+      "fullDescription": "Defences100016 +(10–30) to Evasion Rating+(9–15) to maximum Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "16",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefences",
+      "family": "BaseLocalDefences",
+      "modifierName": "Sylph's",
+      "levelRequirement": 33,
+      "valueRange": "31–46",
+      "modifierEffect": "Defences100033  to Evasion Rating+(16–21) to maximum Energy Shield",
+      "fullDescription": "Defences100033 +(31–46) to Evasion Rating+(16–21) to maximum Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "33",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefences",
+      "family": "BaseLocalDefences",
+      "modifierName": "Cherub's",
+      "levelRequirement": 46,
+      "valueRange": "47–57",
+      "modifierEffect": "Defences100046  to Evasion Rating+(22–25) to maximum Energy Shield",
+      "fullDescription": "Defences100046 +(47–57) to Evasion Rating+(22–25) to maximum Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "46",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefences",
+      "family": "BaseLocalDefences",
+      "modifierName": "Spirit's",
+      "levelRequirement": 54,
+      "valueRange": "58–69",
+      "modifierEffect": "Defences100054  to Evasion Rating+(26–29) to maximum Energy Shield",
+      "fullDescription": "Defences100054 +(58–69) to Evasion Rating+(26–29) to maximum Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "54",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefences",
+      "family": "BaseLocalDefences",
+      "modifierName": "Eidolon's",
+      "levelRequirement": 60,
+      "valueRange": "70–88",
+      "modifierEffect": "Defences100060  to Evasion Rating+(30–36) to maximum Energy Shield",
+      "fullDescription": "Defences100060 +(70–88) to Evasion Rating+(30–36) to maximum Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefences",
+      "family": "BaseLocalDefences",
+      "modifierName": "Apparition's",
+      "levelRequirement": 65,
+      "valueRange": "89–107",
+      "modifierEffect": "Defences100065  to Evasion Rating+(37–42) to maximum Energy Shield",
+      "fullDescription": "Defences100065 +(89–107) to Evasion Rating+(37–42) to maximum Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "65",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefences",
+      "family": "BaseLocalDefences",
+      "modifierName": "Banshee's",
+      "levelRequirement": 75,
+      "valueRange": "108–126",
+      "modifierEffect": "Defences100075  to Evasion Rating+(43–48) to maximum Energy Shield",
+      "fullDescription": "Defences100075 +(108–126) to Evasion Rating+(43–48) to maximum Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "75",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1DefencesPercent",
+      "family": "DefencesPercent",
+      "modifierName": "Shadowy",
+      "levelRequirement": 2,
+      "valueRange": "15–26",
+      "modifierEffect": "Defences10002 % increased Evasion and Energy Shield",
+      "fullDescription": "Defences10002 (15–26)% increased Evasion and Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "2",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1DefencesPercent",
+      "family": "DefencesPercent",
+      "modifierName": "Ethereal",
+      "levelRequirement": 16,
+      "valueRange": "27–42",
+      "modifierEffect": "Defences100016 % increased Evasion and Energy Shield",
+      "fullDescription": "Defences100016 (27–42)% increased Evasion and Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "16",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1DefencesPercent",
+      "family": "DefencesPercent",
+      "modifierName": "Unworldly",
+      "levelRequirement": 33,
+      "valueRange": "43–55",
+      "modifierEffect": "Defences100033 % increased Evasion and Energy Shield",
+      "fullDescription": "Defences100033 (43–55)% increased Evasion and Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "33",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1DefencesPercent",
+      "family": "DefencesPercent",
+      "modifierName": "Ephemeral",
+      "levelRequirement": 46,
+      "valueRange": "56–67",
+      "modifierEffect": "Defences100046 % increased Evasion and Energy Shield",
+      "fullDescription": "Defences100046 (56–67)% increased Evasion and Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "46",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1DefencesPercent",
+      "family": "DefencesPercent",
+      "modifierName": "Evanescent",
+      "levelRequirement": 54,
+      "valueRange": "68–79",
+      "modifierEffect": "Defences100054 % increased Evasion and Energy Shield",
+      "fullDescription": "Defences100054 (68–79)% increased Evasion and Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "54",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1DefencesPercent",
+      "family": "DefencesPercent",
+      "modifierName": "Unreal",
+      "levelRequirement": 60,
+      "valueRange": "80–91",
+      "modifierEffect": "Defences100060 % increased Evasion and Energy Shield",
+      "fullDescription": "Defences100060 (80–91)% increased Evasion and Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1DefencesPercent",
+      "family": "DefencesPercent",
+      "modifierName": "Illusory",
+      "levelRequirement": 65,
+      "valueRange": "92–100",
+      "modifierEffect": "Defences100065 % increased Evasion and Energy Shield",
+      "fullDescription": "Defences100065 (92–100)% increased Evasion and Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "65",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1DefencesPercent",
+      "family": "DefencesPercent",
+      "modifierName": "Incorporeal",
+      "levelRequirement": 75,
+      "valueRange": "101–110",
+      "modifierEffect": "Defences100075 % increased Evasion and Energy Shield",
+      "fullDescription": "Defences100075 (101–110)% increased Evasion and Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "75",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefencesAndLife",
+      "family": "BaseLocalDefencesAndLife",
+      "modifierName": "Poet's",
+      "levelRequirement": 8,
+      "valueRange": "6–13",
+      "modifierEffect": "Life,Defences10008 % increased Evasion and Energy Shield+(7–10) to maximum Life",
+      "fullDescription": "Life,Defences10008 (6–13)% increased Evasion and Energy Shield+(7–10) to maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "8",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefencesAndLife",
+      "family": "BaseLocalDefencesAndLife",
+      "modifierName": "Musician's",
+      "levelRequirement": 16,
+      "valueRange": "14–20",
+      "modifierEffect": "Life,Defences100016 % increased Evasion and Energy Shield+(11–19) to maximum Life",
+      "fullDescription": "Life,Defences100016 (14–20)% increased Evasion and Energy Shield+(11–19) to maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "16",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefencesAndLife",
+      "family": "BaseLocalDefencesAndLife",
+      "modifierName": "Troubadour's",
+      "levelRequirement": 33,
+      "valueRange": "21–26",
+      "modifierEffect": "Life,Defences100033 % increased Evasion and Energy Shield+(20–25) to maximum Life",
+      "fullDescription": "Life,Defences100033 (21–26)% increased Evasion and Energy Shield+(20–25) to maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "33",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefencesAndLife",
+      "family": "BaseLocalDefencesAndLife",
+      "modifierName": "Bard's",
+      "levelRequirement": 46,
+      "valueRange": "27–32",
+      "modifierEffect": "Life,Defences100046 % increased Evasion and Energy Shield+(26–32) to maximum Life",
+      "fullDescription": "Life,Defences100046 (27–32)% increased Evasion and Energy Shield+(26–32) to maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "46",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefencesAndLife",
+      "family": "BaseLocalDefencesAndLife",
+      "modifierName": "Minstrel's",
+      "levelRequirement": 60,
+      "valueRange": "33–38",
+      "modifierEffect": "Life,Defences100060 % increased Evasion and Energy Shield+(33–41) to maximum Life",
+      "fullDescription": "Life,Defences100060 (33–38)% increased Evasion and Energy Shield+(33–41) to maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefencesAndLife",
+      "family": "BaseLocalDefencesAndLife",
+      "modifierName": "Maestro's",
+      "levelRequirement": 78,
+      "valueRange": "39–42",
+      "modifierEffect": "Life,Defences100078 % increased Evasion and Energy Shield+(42–49) to maximum Life",
+      "fullDescription": "Life,Defences100078 (39–42)% increased Evasion and Energy Shield+(42–49) to maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "78",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefencesAndDefencePercent",
+      "family": "BaseLocalDefencesAndDefencePercent",
+      "modifierName": "Pursuer's",
+      "levelRequirement": 8,
+      "valueRange": "3–5",
+      "modifierEffect": "Defences10008  to Evasion Rating+(2–4) to maximum Energy Shield(6–13)% increased Evasion and Energy Shield",
+      "fullDescription": "Defences10008 +(3–5) to Evasion Rating+(2–4) to maximum Energy Shield(6–13)% increased Evasion and Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "8",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefencesAndDefencePercent",
+      "family": "BaseLocalDefencesAndDefencePercent",
+      "modifierName": "Tracker's",
+      "levelRequirement": 16,
+      "valueRange": "6–12",
+      "modifierEffect": "Defences100016  to Evasion Rating+(5–6) to maximum Energy Shield(14–20)% increased Evasion and Energy Shield",
+      "fullDescription": "Defences100016 +(6–12) to Evasion Rating+(5–6) to maximum Energy Shield(14–20)% increased Evasion and Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "16",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefencesAndDefencePercent",
+      "family": "BaseLocalDefencesAndDefencePercent",
+      "modifierName": "Chaser's",
+      "levelRequirement": 33,
+      "valueRange": "13–17",
+      "modifierEffect": "Defences100033  to Evasion Rating+(7–8) to maximum Energy Shield(21–26)% increased Evasion and Energy Shield",
+      "fullDescription": "Defences100033 +(13–17) to Evasion Rating+(7–8) to maximum Energy Shield(21–26)% increased Evasion and Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "33",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefencesAndDefencePercent",
+      "family": "BaseLocalDefencesAndDefencePercent",
+      "modifierName": "Phantom's",
+      "levelRequirement": 46,
+      "valueRange": "18–24",
+      "modifierEffect": "Defences100046  to Evasion Rating+(9–10) to maximum Energy Shield(27–32)% increased Evasion and Energy Shield",
+      "fullDescription": "Defences100046 +(18–24) to Evasion Rating+(9–10) to maximum Energy Shield(27–32)% increased Evasion and Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "46",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefencesAndDefencePercent",
+      "family": "BaseLocalDefencesAndDefencePercent",
+      "modifierName": "Rogue's",
+      "levelRequirement": 60,
+      "valueRange": "25–31",
+      "modifierEffect": "Defences100060  to Evasion Rating+(11–12) to maximum Energy Shield(33–38)% increased Evasion and Energy Shield",
+      "fullDescription": "Defences100060 +(25–31) to Evasion Rating+(11–12) to maximum Energy Shield(33–38)% increased Evasion and Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseLocalDefencesAndDefencePercent",
+      "family": "BaseLocalDefencesAndDefencePercent",
+      "modifierName": "Stalker's",
+      "levelRequirement": 78,
+      "valueRange": "32–39",
+      "modifierEffect": "Defences100078  to Evasion Rating+(13–15) to maximum Energy Shield(39–42)% increased Evasion and Energy Shield",
+      "fullDescription": "Defences100078 +(32–39) to Evasion Rating+(13–15) to maximum Energy Shield(39–42)% increased Evasion and Energy Shield",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "78",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LocalAttributeRequirements",
+      "family": "LocalAttributeRequirements",
+      "modifierName": "of the Worthy",
+      "levelRequirement": 24,
+      "valueRange": "",
+      "modifierEffect": "90024 15% reduced Attribute Requirements",
+      "fullDescription": "90024 15% reduced Attribute Requirements",
+      "badges": [
+        {
+          "text": "900",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "24",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LocalAttributeRequirements",
+      "family": "LocalAttributeRequirements",
+      "modifierName": "of the Apt",
+      "levelRequirement": 32,
+      "valueRange": "",
+      "modifierEffect": "90032 20% reduced Attribute Requirements",
+      "fullDescription": "90032 20% reduced Attribute Requirements",
+      "badges": [
+        {
+          "text": "900",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "32",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LocalAttributeRequirements",
+      "family": "LocalAttributeRequirements",
+      "modifierName": "of the Talented",
+      "levelRequirement": 40,
+      "valueRange": "",
+      "modifierEffect": "90040 25% reduced Attribute Requirements",
+      "fullDescription": "90040 25% reduced Attribute Requirements",
+      "badges": [
+        {
+          "text": "900",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "40",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LocalAttributeRequirements",
+      "family": "LocalAttributeRequirements",
+      "modifierName": "of the Skilled",
+      "levelRequirement": 52,
+      "valueRange": "",
+      "modifierEffect": "90052 30% reduced Attribute Requirements",
+      "fullDescription": "90052 30% reduced Attribute Requirements",
+      "badges": [
+        {
+          "text": "900",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "52",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LocalAttributeRequirements",
+      "family": "LocalAttributeRequirements",
+      "modifierName": "of the Proficient",
+      "levelRequirement": 60,
+      "valueRange": "",
+      "modifierEffect": "90060 35% reduced Attribute Requirements",
+      "fullDescription": "90060 35% reduced Attribute Requirements",
+      "badges": [
+        {
+          "text": "900",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2StunThreshold",
+      "family": "StunThreshold",
+      "modifierName": "of Thick Skin",
+      "levelRequirement": 1,
+      "valueRange": "6–11",
+      "modifierEffect": "8001  to Stun Threshold",
+      "fullDescription": "8001 +(6–11) to Stun Threshold",
+      "badges": [
+        {
+          "text": "800",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2StunThreshold",
+      "family": "StunThreshold",
+      "modifierName": "of Reinforced Skin",
+      "levelRequirement": 8,
+      "valueRange": "12–29",
+      "modifierEffect": "8008  to Stun Threshold",
+      "fullDescription": "8008 +(12–29) to Stun Threshold",
+      "badges": [
+        {
+          "text": "800",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "8",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2StunThreshold",
+      "family": "StunThreshold",
+      "modifierName": "of Stone Skin",
+      "levelRequirement": 15,
+      "valueRange": "30–49",
+      "modifierEffect": "80015  to Stun Threshold",
+      "fullDescription": "80015 +(30–49) to Stun Threshold",
+      "badges": [
+        {
+          "text": "800",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "15",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2StunThreshold",
+      "family": "StunThreshold",
+      "modifierName": "of Iron Skin",
+      "levelRequirement": 22,
+      "valueRange": "50–72",
+      "modifierEffect": "80022  to Stun Threshold",
+      "fullDescription": "80022 +(50–72) to Stun Threshold",
+      "badges": [
+        {
+          "text": "800",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "22",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2StunThreshold",
+      "family": "StunThreshold",
+      "modifierName": "of Steel Skin",
+      "levelRequirement": 29,
+      "valueRange": "73–97",
+      "modifierEffect": "80029  to Stun Threshold",
+      "fullDescription": "80029 +(73–97) to Stun Threshold",
+      "badges": [
+        {
+          "text": "800",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "29",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2StunThreshold",
+      "family": "StunThreshold",
+      "modifierName": "of Granite Skin",
+      "levelRequirement": 36,
+      "valueRange": "98–124",
+      "modifierEffect": "80036  to Stun Threshold",
+      "fullDescription": "80036 +(98–124) to Stun Threshold",
+      "badges": [
+        {
+          "text": "800",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "36",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2StunThreshold",
+      "family": "StunThreshold",
+      "modifierName": "of Platinum Skin",
+      "levelRequirement": 45,
+      "valueRange": "125–163",
+      "modifierEffect": "80045  to Stun Threshold",
+      "fullDescription": "80045 +(125–163) to Stun Threshold",
+      "badges": [
+        {
+          "text": "800",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "45",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2StunThreshold",
+      "family": "StunThreshold",
+      "modifierName": "of Adamantite Skin",
+      "levelRequirement": 54,
+      "valueRange": "164–206",
+      "modifierEffect": "80054  to Stun Threshold",
+      "fullDescription": "80054 +(164–206) to Stun Threshold",
+      "badges": [
+        {
+          "text": "800",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "54",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2StunThreshold",
+      "family": "StunThreshold",
+      "modifierName": "of Corundum Skin",
+      "levelRequirement": 63,
+      "valueRange": "207–253",
+      "modifierEffect": "80063  to Stun Threshold",
+      "fullDescription": "80063 +(207–253) to Stun Threshold",
+      "badges": [
+        {
+          "text": "800",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "63",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2StunThreshold",
+      "family": "StunThreshold",
+      "modifierName": "of Obsidian Skin",
+      "levelRequirement": 72,
+      "valueRange": "254–304",
+      "modifierEffect": "80072  to Stun Threshold",
+      "fullDescription": "80072 +(254–304) to Stun Threshold",
+      "badges": [
+        {
+          "text": "800",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "72",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1Thorns",
+      "family": "Thorns",
+      "modifierName": "Thorny",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Damage,Physical10001  to (3–4) Physical Thorns damage",
+      "fullDescription": "Damage,Physical10001 (1–2) to (3–4) Physical Thorns damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1Thorns",
+      "family": "Thorns",
+      "modifierName": "Spiny",
+      "levelRequirement": 10,
+      "valueRange": "5–7",
+      "modifierEffect": "Damage,Physical100010  to (7–10) Physical Thorns damage",
+      "fullDescription": "Damage,Physical100010 (5–7) to (7–10) Physical Thorns damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "10",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1Thorns",
+      "family": "Thorns",
+      "modifierName": "Barbed",
+      "levelRequirement": 19,
+      "valueRange": "11–16",
+      "modifierEffect": "Damage,Physical100019  to (15–23) Physical Thorns damage",
+      "fullDescription": "Damage,Physical100019 (11–16) to (15–23) Physical Thorns damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "19",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1Thorns",
+      "family": "Thorns",
+      "modifierName": "Pointed",
+      "levelRequirement": 38,
+      "valueRange": "24–35",
+      "modifierEffect": "Damage,Physical100038  to (35–53) Physical Thorns damage",
+      "fullDescription": "Damage,Physical100038 (24–35) to (35–53) Physical Thorns damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "38",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1Thorns",
+      "family": "Thorns",
+      "modifierName": "Spiked",
+      "levelRequirement": 48,
+      "valueRange": "40–60",
+      "modifierEffect": "Damage,Physical100048  to (61–92) Physical Thorns damage",
+      "fullDescription": "Damage,Physical100048 (40–60) to (61–92) Physical Thorns damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "48",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1Thorns",
+      "family": "Thorns",
+      "modifierName": "Edged",
+      "levelRequirement": 63,
+      "valueRange": "64–97",
+      "modifierEffect": "Damage,Physical100063  to (97–145) Physical Thorns damage",
+      "fullDescription": "Damage,Physical100063 (64–97) to (97–145) Physical Thorns damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "63",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal1Thorns",
+      "family": "Thorns",
+      "modifierName": "Jagged",
+      "levelRequirement": 74,
+      "valueRange": "101–151",
+      "modifierEffect": "Damage,Physical100074  to (146–220) Physical Thorns damage",
+      "fullDescription": "Damage,Physical100074 (101–151) to (146–220) Physical Thorns damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "74",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of the Newt",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Life10001  Life Regeneration per second",
+      "fullDescription": "Life10001 (1–2) Life Regeneration per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of the Lizard",
+      "levelRequirement": 5,
+      "valueRange": "2.1–3",
+      "modifierEffect": "Life10005  Life Regeneration per second",
+      "fullDescription": "Life10005 (2.1–3) Life Regeneration per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "5",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of the Flatworm",
+      "levelRequirement": 11,
+      "valueRange": "3.1–4",
+      "modifierEffect": "Life100011  Life Regeneration per second",
+      "fullDescription": "Life100011 (3.1–4) Life Regeneration per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "11",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of the Starfish",
+      "levelRequirement": 17,
+      "valueRange": "4.1–6",
+      "modifierEffect": "Life100017  Life Regeneration per second",
+      "fullDescription": "Life100017 (4.1–6) Life Regeneration per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "17",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of the Hydra",
+      "levelRequirement": 26,
+      "valueRange": "6.1–9",
+      "modifierEffect": "Life100026  Life Regeneration per second",
+      "fullDescription": "Life100026 (6.1–9) Life Regeneration per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "26",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of the Troll",
+      "levelRequirement": 35,
+      "valueRange": "9.1–13",
+      "modifierEffect": "Life100035  Life Regeneration per second",
+      "fullDescription": "Life100035 (9.1–13) Life Regeneration per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "35",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of Convalescence",
+      "levelRequirement": 47,
+      "valueRange": "13.1–18",
+      "modifierEffect": "Life100047  Life Regeneration per second",
+      "fullDescription": "Life100047 (13.1–18) Life Regeneration per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "47",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of Recuperation",
+      "levelRequirement": 58,
+      "valueRange": "18.1–23",
+      "modifierEffect": "Life100058  Life Regeneration per second",
+      "fullDescription": "Life100058 (18.1–23) Life Regeneration per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "58",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of Resurgence",
+      "levelRequirement": 68,
+      "valueRange": "23.1–29",
+      "modifierEffect": "Life100068  Life Regeneration per second",
+      "fullDescription": "Life100068 (23.1–29) Life Regeneration per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "68",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.814Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of Immortality",
+      "levelRequirement": 75,
+      "valueRange": "29.1–33",
+      "modifierEffect": "Life100075  Life Regeneration per second",
+      "fullDescription": "Life100075 (29.1–33) Life Regeneration per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "75",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of the Phoenix",
+      "levelRequirement": 81,
+      "valueRange": "33.1–36",
+      "modifierEffect": "Life100081  Life Regeneration per second",
+      "fullDescription": "Life100081 (33.1–36) Life Regeneration per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "81",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseSpirit",
+      "family": "BaseSpirit",
+      "modifierName": "Lady's",
+      "levelRequirement": 16,
+      "valueRange": "30–33",
+      "modifierEffect": "50016  to Spirit",
+      "fullDescription": "50016 +(30–33) to Spirit",
+      "badges": [
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "16",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseSpirit",
+      "family": "BaseSpirit",
+      "modifierName": "Baronness'",
+      "levelRequirement": 25,
+      "valueRange": "34–37",
+      "modifierEffect": "50025  to Spirit",
+      "fullDescription": "50025 +(34–37) to Spirit",
+      "badges": [
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "25",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseSpirit",
+      "family": "BaseSpirit",
+      "modifierName": "Viscountess'",
+      "levelRequirement": 33,
+      "valueRange": "38–42",
+      "modifierEffect": "50033  to Spirit",
+      "fullDescription": "50033 +(38–42) to Spirit",
+      "badges": [
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "33",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseSpirit",
+      "family": "BaseSpirit",
+      "modifierName": "Marchioness'",
+      "levelRequirement": 46,
+      "valueRange": "43–46",
+      "modifierEffect": "50046  to Spirit",
+      "fullDescription": "50046 +(43–46) to Spirit",
+      "badges": [
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "46",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseSpirit",
+      "family": "BaseSpirit",
+      "modifierName": "Countess'",
+      "levelRequirement": 54,
+      "valueRange": "47–50",
+      "modifierEffect": "40054  to Spirit",
+      "fullDescription": "40054 +(47–50) to Spirit",
+      "badges": [
+        {
+          "text": "400",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "54",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseSpirit",
+      "family": "BaseSpirit",
+      "modifierName": "Duchess'",
+      "levelRequirement": 60,
+      "valueRange": "51–53",
+      "modifierEffect": "30060  to Spirit",
+      "fullDescription": "30060 +(51–53) to Spirit",
+      "badges": [
+        {
+          "text": "300",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseSpirit",
+      "family": "BaseSpirit",
+      "modifierName": "Princess'",
+      "levelRequirement": 65,
+      "valueRange": "54–56",
+      "modifierEffect": "20065  to Spirit",
+      "fullDescription": "20065 +(54–56) to Spirit",
+      "badges": [
+        {
+          "text": "200",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "65",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal1BaseSpirit",
+      "family": "BaseSpirit",
+      "modifierName": "Queen's",
+      "levelRequirement": 78,
+      "valueRange": "57–61",
+      "modifierEffect": "10078  to Spirit",
+      "fullDescription": "10078 +(57–61) to Spirit",
+      "badges": [
+        {
+          "text": "100",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "78",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ReducedAilmentDuration",
+      "family": "ReducedAilmentDuration",
+      "modifierName": "of Sealing",
+      "levelRequirement": 21,
+      "valueRange": "36–40",
+      "modifierEffect": "Physical,Ailment50021 % reduced Duration of Bleeding on You",
+      "fullDescription": "Physical,Ailment50021 (36–40)% reduced Duration of Bleeding on You",
+      "badges": [
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary craftingailment",
+          "tag": "ailment"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "21",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ReducedAilmentDuration",
+      "family": "ReducedAilmentDuration",
+      "modifierName": "of Alleviation",
+      "levelRequirement": 37,
+      "valueRange": "41–45",
+      "modifierEffect": "Physical,Ailment50037 % reduced Duration of Bleeding on You",
+      "fullDescription": "Physical,Ailment50037 (41–45)% reduced Duration of Bleeding on You",
+      "badges": [
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary craftingailment",
+          "tag": "ailment"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "37",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ReducedAilmentDuration",
+      "family": "ReducedAilmentDuration",
+      "modifierName": "of Allaying",
+      "levelRequirement": 50,
+      "valueRange": "46–50",
+      "modifierEffect": "Physical,Ailment50050 % reduced Duration of Bleeding on You",
+      "fullDescription": "Physical,Ailment50050 (46–50)% reduced Duration of Bleeding on You",
+      "badges": [
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary craftingailment",
+          "tag": "ailment"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "50",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ReducedAilmentDuration",
+      "family": "ReducedAilmentDuration",
+      "modifierName": "of Assuaging",
+      "levelRequirement": 64,
+      "valueRange": "51–55",
+      "modifierEffect": "Physical,Ailment50064 % reduced Duration of Bleeding on You",
+      "fullDescription": "Physical,Ailment50064 (51–55)% reduced Duration of Bleeding on You",
+      "badges": [
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary craftingailment",
+          "tag": "ailment"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "64",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ReducedAilmentDuration",
+      "family": "ReducedAilmentDuration",
+      "modifierName": "of Staunching",
+      "levelRequirement": 76,
+      "valueRange": "56–60",
+      "modifierEffect": "Physical,Ailment50076 % reduced Duration of Bleeding on You",
+      "fullDescription": "Physical,Ailment50076 (56–60)% reduced Duration of Bleeding on You",
+      "badges": [
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary craftingailment",
+          "tag": "ailment"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "76",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ReducedAilmentDuration",
+      "family": "ReducedAilmentDuration",
+      "modifierName": "of the Antitoxin",
+      "levelRequirement": 21,
+      "valueRange": "36–40",
+      "modifierEffect": "Chaos,Ailment50021 % reduced Poison Duration on you",
+      "fullDescription": "Chaos,Ailment50021 (36–40)% reduced Poison Duration on you",
+      "badges": [
+        {
+          "text": "Chaos",
+          "class": "badge bg-primary craftingchaos",
+          "tag": "chaos"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary craftingailment",
+          "tag": "ailment"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "21",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ReducedAilmentDuration",
+      "family": "ReducedAilmentDuration",
+      "modifierName": "of the Remedy",
+      "levelRequirement": 37,
+      "valueRange": "41–45",
+      "modifierEffect": "Chaos,Ailment50037 % reduced Poison Duration on you",
+      "fullDescription": "Chaos,Ailment50037 (41–45)% reduced Poison Duration on you",
+      "badges": [
+        {
+          "text": "Chaos",
+          "class": "badge bg-primary craftingchaos",
+          "tag": "chaos"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary craftingailment",
+          "tag": "ailment"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "37",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ReducedAilmentDuration",
+      "family": "ReducedAilmentDuration",
+      "modifierName": "of the Cure",
+      "levelRequirement": 50,
+      "valueRange": "46–50",
+      "modifierEffect": "Chaos,Ailment50050 % reduced Poison Duration on you",
+      "fullDescription": "Chaos,Ailment50050 (46–50)% reduced Poison Duration on you",
+      "badges": [
+        {
+          "text": "Chaos",
+          "class": "badge bg-primary craftingchaos",
+          "tag": "chaos"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary craftingailment",
+          "tag": "ailment"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "50",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ReducedAilmentDuration",
+      "family": "ReducedAilmentDuration",
+      "modifierName": "of the Panacea",
+      "levelRequirement": 64,
+      "valueRange": "51–55",
+      "modifierEffect": "Chaos,Ailment50064 % reduced Poison Duration on you",
+      "fullDescription": "Chaos,Ailment50064 (51–55)% reduced Poison Duration on you",
+      "badges": [
+        {
+          "text": "Chaos",
+          "class": "badge bg-primary craftingchaos",
+          "tag": "chaos"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary craftingailment",
+          "tag": "ailment"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "64",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ReducedAilmentDuration",
+      "family": "ReducedAilmentDuration",
+      "modifierName": "of the Antidote",
+      "levelRequirement": 76,
+      "valueRange": "56–60",
+      "modifierEffect": "Chaos,Ailment50076 % reduced Poison Duration on you",
+      "fullDescription": "Chaos,Ailment50076 (56–60)% reduced Poison Duration on you",
+      "badges": [
+        {
+          "text": "Chaos",
+          "class": "badge bg-primary craftingchaos",
+          "tag": "chaos"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary craftingailment",
+          "tag": "ailment"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "76",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ReducedAilmentDuration",
+      "family": "ReducedAilmentDuration",
+      "modifierName": "of Damping",
+      "levelRequirement": 21,
+      "valueRange": "36–40",
+      "modifierEffect": "Elemental,Fire,Ailment50021 % reduced Ignite Duration on you",
+      "fullDescription": "Elemental,Fire,Ailment50021 (36–40)% reduced Ignite Duration on you",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary craftingailment",
+          "tag": "ailment"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "21",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ReducedAilmentDuration",
+      "family": "ReducedAilmentDuration",
+      "modifierName": "of Quashing",
+      "levelRequirement": 37,
+      "valueRange": "41–45",
+      "modifierEffect": "Elemental,Fire,Ailment50037 % reduced Ignite Duration on you",
+      "fullDescription": "Elemental,Fire,Ailment50037 (41–45)% reduced Ignite Duration on you",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary craftingailment",
+          "tag": "ailment"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "37",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ReducedAilmentDuration",
+      "family": "ReducedAilmentDuration",
+      "modifierName": "of Quelling",
+      "levelRequirement": 50,
+      "valueRange": "46–50",
+      "modifierEffect": "Elemental,Fire,Ailment50050 % reduced Ignite Duration on you",
+      "fullDescription": "Elemental,Fire,Ailment50050 (46–50)% reduced Ignite Duration on you",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary craftingailment",
+          "tag": "ailment"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "50",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ReducedAilmentDuration",
+      "family": "ReducedAilmentDuration",
+      "modifierName": "of Quenching",
+      "levelRequirement": 64,
+      "valueRange": "51–55",
+      "modifierEffect": "Elemental,Fire,Ailment50064 % reduced Ignite Duration on you",
+      "fullDescription": "Elemental,Fire,Ailment50064 (51–55)% reduced Ignite Duration on you",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary craftingailment",
+          "tag": "ailment"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "64",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ReducedAilmentDuration",
+      "family": "ReducedAilmentDuration",
+      "modifierName": "of Dousing",
+      "levelRequirement": 76,
+      "valueRange": "56–60",
+      "modifierEffect": "Elemental,Fire,Ailment50076 % reduced Ignite Duration on you",
+      "fullDescription": "Elemental,Fire,Ailment50076 (56–60)% reduced Ignite Duration on you",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Ailment",
+          "class": "badge bg-primary craftingailment",
+          "tag": "ailment"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "76",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2EnergyShieldDelay",
+      "family": "EnergyShieldDelay",
+      "modifierName": "of Impatience",
+      "levelRequirement": 1,
+      "valueRange": "26–30",
+      "modifierEffect": "Defences5001 % faster start of Energy Shield Recharge",
+      "fullDescription": "Defences5001 (26–30)% faster start of Energy Shield Recharge",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2EnergyShieldDelay",
+      "family": "EnergyShieldDelay",
+      "modifierName": "of Restlessness",
+      "levelRequirement": 16,
+      "valueRange": "31–35",
+      "modifierEffect": "Defences50016 % faster start of Energy Shield Recharge",
+      "fullDescription": "Defences50016 (31–35)% faster start of Energy Shield Recharge",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "16",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2EnergyShieldDelay",
+      "family": "EnergyShieldDelay",
+      "modifierName": "of Fretfulness",
+      "levelRequirement": 36,
+      "valueRange": "36–40",
+      "modifierEffect": "Defences50036 % faster start of Energy Shield Recharge",
+      "fullDescription": "Defences50036 (36–40)% faster start of Energy Shield Recharge",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "36",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2EnergyShieldDelay",
+      "family": "EnergyShieldDelay",
+      "modifierName": "of Motivation",
+      "levelRequirement": 48,
+      "valueRange": "41–45",
+      "modifierEffect": "Defences50048 % faster start of Energy Shield Recharge",
+      "fullDescription": "Defences50048 (41–45)% faster start of Energy Shield Recharge",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "48",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2EnergyShieldDelay",
+      "family": "EnergyShieldDelay",
+      "modifierName": "of Excitement",
+      "levelRequirement": 66,
+      "valueRange": "46–50",
+      "modifierEffect": "Defences50066 % faster start of Energy Shield Recharge",
+      "fullDescription": "Defences50066 (46–50)% faster start of Energy Shield Recharge",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "66",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2EnergyShieldDelay",
+      "family": "EnergyShieldDelay",
+      "modifierName": "of Anticipation",
+      "levelRequirement": 81,
+      "valueRange": "51–55",
+      "modifierEffect": "Defences50081 % faster start of Energy Shield Recharge",
+      "fullDescription": "Defences50081 (51–55)% faster start of Energy Shield Recharge",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "81",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2EvasionAppliesToDeflection",
+      "family": "EvasionAppliesToDeflection",
+      "modifierName": "of Deflecting",
+      "levelRequirement": 1,
+      "valueRange": "8–11",
+      "modifierEffect": "Defences5001 Gain Deflection Rating equal to % of Evasion Rating",
+      "fullDescription": "Defences5001 Gain Deflection Rating equal to (8–11)% of Evasion Rating",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2EvasionAppliesToDeflection",
+      "family": "EvasionAppliesToDeflection",
+      "modifierName": "of Bending",
+      "levelRequirement": 16,
+      "valueRange": "12–14",
+      "modifierEffect": "Defences50016 Gain Deflection Rating equal to % of Evasion Rating",
+      "fullDescription": "Defences50016 Gain Deflection Rating equal to (12–14)% of Evasion Rating",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "16",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2EvasionAppliesToDeflection",
+      "family": "EvasionAppliesToDeflection",
+      "modifierName": "of Curvation",
+      "levelRequirement": 36,
+      "valueRange": "15–17",
+      "modifierEffect": "Defences50036 Gain Deflection Rating equal to % of Evasion Rating",
+      "fullDescription": "Defences50036 Gain Deflection Rating equal to (15–17)% of Evasion Rating",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "36",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2EvasionAppliesToDeflection",
+      "family": "EvasionAppliesToDeflection",
+      "modifierName": "of Diversion",
+      "levelRequirement": 48,
+      "valueRange": "18–20",
+      "modifierEffect": "Defences50048 Gain Deflection Rating equal to % of Evasion Rating",
+      "fullDescription": "Defences50048 Gain Deflection Rating equal to (18–20)% of Evasion Rating",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "48",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2EvasionAppliesToDeflection",
+      "family": "EvasionAppliesToDeflection",
+      "modifierName": "of Flexure",
+      "levelRequirement": 66,
+      "valueRange": "21–23",
+      "modifierEffect": "Defences50066 Gain Deflection Rating equal to % of Evasion Rating",
+      "fullDescription": "Defences50066 Gain Deflection Rating equal to (21–23)% of Evasion Rating",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "66",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    },
+    {
+      "modalId": "collapseOnenormal2EvasionAppliesToDeflection",
+      "family": "EvasionAppliesToDeflection",
+      "modifierName": "of Warping",
+      "levelRequirement": 81,
+      "valueRange": "24–26",
+      "modifierEffect": "Defences50081 Gain Deflection Rating equal to % of Evasion Rating",
+      "fullDescription": "Defences50081 Gain Deflection Rating equal to (24–26)% of Evasion Rating",
+      "badges": [
+        {
+          "text": "Defences",
+          "class": "badge bg-primary craftingdefences",
+          "tag": "defences"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "81",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Body_Armours_dex_int#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:05:04.815Z"
+    }
+  ]
+}

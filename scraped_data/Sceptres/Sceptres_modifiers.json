@@ -1,0 +1,4736 @@
+{
+  "metadata": {
+    "scrapedAt": "2025-09-18T10:08:12.714Z",
+    "totalRecords": 150,
+    "license": "CC BY-NC-SA 3.0",
+    "source": "poe2db.tw",
+    "page": "Sceptres"
+  },
+  "modifiers": [
+    {
+      "modalId": "collapseOnenormal2Strength",
+      "family": "Strength",
+      "modifierName": "of the Brute",
+      "levelRequirement": 1,
+      "valueRange": "5–8",
+      "modifierEffect": "Attribute2501  to Strength",
+      "fullDescription": "Attribute2501 +(5–8) to Strength",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "250",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Strength",
+      "family": "Strength",
+      "modifierName": "of the Wrestler",
+      "levelRequirement": 11,
+      "valueRange": "9–12",
+      "modifierEffect": "Attribute25011  to Strength",
+      "fullDescription": "Attribute25011 +(9–12) to Strength",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "250",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "11",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Strength",
+      "family": "Strength",
+      "modifierName": "of the Bear",
+      "levelRequirement": 22,
+      "valueRange": "13–16",
+      "modifierEffect": "Attribute25022  to Strength",
+      "fullDescription": "Attribute25022 +(13–16) to Strength",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "250",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "22",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Strength",
+      "family": "Strength",
+      "modifierName": "of the Lion",
+      "levelRequirement": 33,
+      "valueRange": "17–20",
+      "modifierEffect": "Attribute25033  to Strength",
+      "fullDescription": "Attribute25033 +(17–20) to Strength",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "250",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "33",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Strength",
+      "family": "Strength",
+      "modifierName": "of the Gorilla",
+      "levelRequirement": 44,
+      "valueRange": "21–24",
+      "modifierEffect": "Attribute25044  to Strength",
+      "fullDescription": "Attribute25044 +(21–24) to Strength",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "250",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "44",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Strength",
+      "family": "Strength",
+      "modifierName": "of the Goliath",
+      "levelRequirement": 55,
+      "valueRange": "25–27",
+      "modifierEffect": "Attribute25055  to Strength",
+      "fullDescription": "Attribute25055 +(25–27) to Strength",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "250",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "55",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Strength",
+      "family": "Strength",
+      "modifierName": "of the Leviathan",
+      "levelRequirement": 66,
+      "valueRange": "28–30",
+      "modifierEffect": "Attribute25066  to Strength",
+      "fullDescription": "Attribute25066 +(28–30) to Strength",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "250",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "66",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Strength",
+      "family": "Strength",
+      "modifierName": "of the Titan",
+      "levelRequirement": 74,
+      "valueRange": "31–33",
+      "modifierEffect": "Attribute25074  to Strength",
+      "fullDescription": "Attribute25074 +(31–33) to Strength",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "250",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "74",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Intelligence",
+      "family": "Intelligence",
+      "modifierName": "of the Pupil",
+      "levelRequirement": 1,
+      "valueRange": "5–8",
+      "modifierEffect": "Attribute7501  to Intelligence",
+      "fullDescription": "Attribute7501 +(5–8) to Intelligence",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "750",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Intelligence",
+      "family": "Intelligence",
+      "modifierName": "of the Student",
+      "levelRequirement": 11,
+      "valueRange": "9–12",
+      "modifierEffect": "Attribute75011  to Intelligence",
+      "fullDescription": "Attribute75011 +(9–12) to Intelligence",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "750",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "11",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Intelligence",
+      "family": "Intelligence",
+      "modifierName": "of the Prodigy",
+      "levelRequirement": 22,
+      "valueRange": "13–16",
+      "modifierEffect": "Attribute75022  to Intelligence",
+      "fullDescription": "Attribute75022 +(13–16) to Intelligence",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "750",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "22",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Intelligence",
+      "family": "Intelligence",
+      "modifierName": "of the Augur",
+      "levelRequirement": 33,
+      "valueRange": "17–20",
+      "modifierEffect": "Attribute75033  to Intelligence",
+      "fullDescription": "Attribute75033 +(17–20) to Intelligence",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "750",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "33",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Intelligence",
+      "family": "Intelligence",
+      "modifierName": "of the Philosopher",
+      "levelRequirement": 44,
+      "valueRange": "21–24",
+      "modifierEffect": "Attribute75044  to Intelligence",
+      "fullDescription": "Attribute75044 +(21–24) to Intelligence",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "750",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "44",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Intelligence",
+      "family": "Intelligence",
+      "modifierName": "of the Sage",
+      "levelRequirement": 55,
+      "valueRange": "25–27",
+      "modifierEffect": "Attribute75055  to Intelligence",
+      "fullDescription": "Attribute75055 +(25–27) to Intelligence",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "750",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "55",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Intelligence",
+      "family": "Intelligence",
+      "modifierName": "of the Savant",
+      "levelRequirement": 66,
+      "valueRange": "28–30",
+      "modifierEffect": "Attribute75066  to Intelligence",
+      "fullDescription": "Attribute75066 +(28–30) to Intelligence",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "750",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "66",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2Intelligence",
+      "family": "Intelligence",
+      "modifierName": "of the Virtuoso",
+      "levelRequirement": 74,
+      "valueRange": "31–33",
+      "modifierEffect": "Attribute75074  to Intelligence",
+      "fullDescription": "Attribute75074 +(31–33) to Intelligence",
+      "badges": [
+        {
+          "text": "Attribute",
+          "class": "badge bg-primary craftingattribute",
+          "tag": "attribute"
+        },
+        {
+          "text": "750",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "74",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2AllResistances",
+      "family": "AllResistances",
+      "modifierName": "of Adjustment",
+      "levelRequirement": 12,
+      "valueRange": "3–5",
+      "modifierEffect": "Elemental,Resistance80012 Allies in your Presence have % to all Elemental Resistances",
+      "fullDescription": "Elemental,Resistance80012 Allies in your Presence have +(3–5)% to all Elemental Resistances",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "800",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "12",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2AllResistances",
+      "family": "AllResistances",
+      "modifierName": "of Acclimatisation",
+      "levelRequirement": 26,
+      "valueRange": "6–8",
+      "modifierEffect": "Elemental,Resistance80026 Allies in your Presence have % to all Elemental Resistances",
+      "fullDescription": "Elemental,Resistance80026 Allies in your Presence have +(6–8)% to all Elemental Resistances",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "800",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "26",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2AllResistances",
+      "family": "AllResistances",
+      "modifierName": "of Adaptation",
+      "levelRequirement": 40,
+      "valueRange": "9–11",
+      "modifierEffect": "Elemental,Resistance80040 Allies in your Presence have % to all Elemental Resistances",
+      "fullDescription": "Elemental,Resistance80040 Allies in your Presence have +(9–11)% to all Elemental Resistances",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "800",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "40",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2AllResistances",
+      "family": "AllResistances",
+      "modifierName": "of Evolution",
+      "levelRequirement": 54,
+      "valueRange": "12–14",
+      "modifierEffect": "Elemental,Resistance80054 Allies in your Presence have % to all Elemental Resistances",
+      "fullDescription": "Elemental,Resistance80054 Allies in your Presence have +(12–14)% to all Elemental Resistances",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "800",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "54",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2AllResistances",
+      "family": "AllResistances",
+      "modifierName": "of Progression",
+      "levelRequirement": 68,
+      "valueRange": "15–16",
+      "modifierEffect": "Elemental,Resistance80068 Allies in your Presence have % to all Elemental Resistances",
+      "fullDescription": "Elemental,Resistance80068 Allies in your Presence have +(15–16)% to all Elemental Resistances",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "800",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "68",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal2AllResistances",
+      "family": "AllResistances",
+      "modifierName": "of Metamorphosis",
+      "levelRequirement": 80,
+      "valueRange": "17–18",
+      "modifierEffect": "Elemental,Resistance80080 Allies in your Presence have % to all Elemental Resistances",
+      "fullDescription": "Elemental,Resistance80080 Allies in your Presence have +(17–18)% to all Elemental Resistances",
+      "badges": [
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Resistance",
+          "class": "badge bg-primary craftingresistance",
+          "tag": "resistance"
+        },
+        {
+          "text": "800",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "80",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedMana",
+      "family": "IncreasedMana",
+      "modifierName": "Beryl",
+      "levelRequirement": 1,
+      "valueRange": "10–14",
+      "modifierEffect": "Mana10001  to maximum Mana",
+      "fullDescription": "Mana10001 +(10–14) to maximum Mana",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedMana",
+      "family": "IncreasedMana",
+      "modifierName": "Cobalt",
+      "levelRequirement": 6,
+      "valueRange": "15–24",
+      "modifierEffect": "Mana10006  to maximum Mana",
+      "fullDescription": "Mana10006 +(15–24) to maximum Mana",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "6",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedMana",
+      "family": "IncreasedMana",
+      "modifierName": "Azure",
+      "levelRequirement": 16,
+      "valueRange": "25–34",
+      "modifierEffect": "Mana100016  to maximum Mana",
+      "fullDescription": "Mana100016 +(25–34) to maximum Mana",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "16",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedMana",
+      "family": "IncreasedMana",
+      "modifierName": "Teal",
+      "levelRequirement": 25,
+      "valueRange": "35–54",
+      "modifierEffect": "Mana100025  to maximum Mana",
+      "fullDescription": "Mana100025 +(35–54) to maximum Mana",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "25",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.105Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedMana",
+      "family": "IncreasedMana",
+      "modifierName": "Cerulean",
+      "levelRequirement": 33,
+      "valueRange": "55–64",
+      "modifierEffect": "Mana100033  to maximum Mana",
+      "fullDescription": "Mana100033 +(55–64) to maximum Mana",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "33",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedMana",
+      "family": "IncreasedMana",
+      "modifierName": "Aqua",
+      "levelRequirement": 38,
+      "valueRange": "65–79",
+      "modifierEffect": "Mana100038  to maximum Mana",
+      "fullDescription": "Mana100038 +(65–79) to maximum Mana",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "38",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedMana",
+      "family": "IncreasedMana",
+      "modifierName": "Opalescent",
+      "levelRequirement": 46,
+      "valueRange": "80–89",
+      "modifierEffect": "Mana100046  to maximum Mana",
+      "fullDescription": "Mana100046 +(80–89) to maximum Mana",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "46",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedMana",
+      "family": "IncreasedMana",
+      "modifierName": "Gentian",
+      "levelRequirement": 54,
+      "valueRange": "90–104",
+      "modifierEffect": "Mana100054  to maximum Mana",
+      "fullDescription": "Mana100054 +(90–104) to maximum Mana",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "54",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedMana",
+      "family": "IncreasedMana",
+      "modifierName": "Chalybeous",
+      "levelRequirement": 60,
+      "valueRange": "105–124",
+      "modifierEffect": "Mana100060  to maximum Mana",
+      "fullDescription": "Mana100060 +(105–124) to maximum Mana",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedMana",
+      "family": "IncreasedMana",
+      "modifierName": "Mazarine",
+      "levelRequirement": 65,
+      "valueRange": "125–149",
+      "modifierEffect": "Mana100065  to maximum Mana",
+      "fullDescription": "Mana100065 +(125–149) to maximum Mana",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "65",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1IncreasedMana",
+      "family": "IncreasedMana",
+      "modifierName": "Blue",
+      "levelRequirement": 70,
+      "valueRange": "150–164",
+      "modifierEffect": "Mana100070  to maximum Mana",
+      "fullDescription": "Mana100070 +(150–164) to maximum Mana",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "70",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LocalAttributeRequirements",
+      "family": "LocalAttributeRequirements",
+      "modifierName": "of the Worthy",
+      "levelRequirement": 24,
+      "valueRange": "",
+      "modifierEffect": "100024 15% reduced Attribute Requirements",
+      "fullDescription": "100024 15% reduced Attribute Requirements",
+      "badges": [
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "24",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LocalAttributeRequirements",
+      "family": "LocalAttributeRequirements",
+      "modifierName": "of the Apt",
+      "levelRequirement": 32,
+      "valueRange": "",
+      "modifierEffect": "100032 20% reduced Attribute Requirements",
+      "fullDescription": "100032 20% reduced Attribute Requirements",
+      "badges": [
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "32",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LocalAttributeRequirements",
+      "family": "LocalAttributeRequirements",
+      "modifierName": "of the Talented",
+      "levelRequirement": 40,
+      "valueRange": "",
+      "modifierEffect": "100040 25% reduced Attribute Requirements",
+      "fullDescription": "100040 25% reduced Attribute Requirements",
+      "badges": [
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "40",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LocalAttributeRequirements",
+      "family": "LocalAttributeRequirements",
+      "modifierName": "of the Skilled",
+      "levelRequirement": 52,
+      "valueRange": "",
+      "modifierEffect": "100052 30% reduced Attribute Requirements",
+      "fullDescription": "100052 30% reduced Attribute Requirements",
+      "badges": [
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "52",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LocalAttributeRequirements",
+      "family": "LocalAttributeRequirements",
+      "modifierName": "of the Proficient",
+      "levelRequirement": 60,
+      "valueRange": "",
+      "modifierEffect": "100060 35% reduced Attribute Requirements",
+      "fullDescription": "100060 35% reduced Attribute Requirements",
+      "badges": [
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1PhysicalDamage",
+      "family": "PhysicalDamage",
+      "modifierName": "Glinting",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Damage,Physical,Attack5001 Allies in your Presence deal  to (3–4) added Attack Physical Damage",
+      "fullDescription": "Damage,Physical,Attack5001 Allies in your Presence deal (1–2) to (3–4) added Attack Physical Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1PhysicalDamage",
+      "family": "PhysicalDamage",
+      "modifierName": "Burnished",
+      "levelRequirement": 8,
+      "valueRange": "2–3",
+      "modifierEffect": "Damage,Physical,Attack5008 Allies in your Presence deal  to (4–6) added Attack Physical Damage",
+      "fullDescription": "Damage,Physical,Attack5008 Allies in your Presence deal (2–3) to (4–6) added Attack Physical Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "8",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1PhysicalDamage",
+      "family": "PhysicalDamage",
+      "modifierName": "Polished",
+      "levelRequirement": 16,
+      "valueRange": "2–4",
+      "modifierEffect": "Damage,Physical,Attack50016 Allies in your Presence deal  to (5–8) added Attack Physical Damage",
+      "fullDescription": "Damage,Physical,Attack50016 Allies in your Presence deal (2–4) to (5–8) added Attack Physical Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "16",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1PhysicalDamage",
+      "family": "PhysicalDamage",
+      "modifierName": "Honed",
+      "levelRequirement": 33,
+      "valueRange": "4–6",
+      "modifierEffect": "Damage,Physical,Attack50033 Allies in your Presence deal  to (8–11) added Attack Physical Damage",
+      "fullDescription": "Damage,Physical,Attack50033 Allies in your Presence deal (4–6) to (8–11) added Attack Physical Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "33",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1PhysicalDamage",
+      "family": "PhysicalDamage",
+      "modifierName": "Gleaming",
+      "levelRequirement": 46,
+      "valueRange": "5–7",
+      "modifierEffect": "Damage,Physical,Attack50046 Allies in your Presence deal  to (9–13) added Attack Physical Damage",
+      "fullDescription": "Damage,Physical,Attack50046 Allies in your Presence deal (5–7) to (9–13) added Attack Physical Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "46",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1PhysicalDamage",
+      "family": "PhysicalDamage",
+      "modifierName": "Annealed",
+      "levelRequirement": 54,
+      "valueRange": "6–10",
+      "modifierEffect": "Damage,Physical,Attack50054 Allies in your Presence deal  to (12–17) added Attack Physical Damage",
+      "fullDescription": "Damage,Physical,Attack50054 Allies in your Presence deal (6–10) to (12–17) added Attack Physical Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "54",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1PhysicalDamage",
+      "family": "PhysicalDamage",
+      "modifierName": "Razor-sharp",
+      "levelRequirement": 60,
+      "valueRange": "7–11",
+      "modifierEffect": "Damage,Physical,Attack40060 Allies in your Presence deal  to (14–20) added Attack Physical Damage",
+      "fullDescription": "Damage,Physical,Attack40060 Allies in your Presence deal (7–11) to (14–20) added Attack Physical Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "400",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1PhysicalDamage",
+      "family": "PhysicalDamage",
+      "modifierName": "Tempered",
+      "levelRequirement": 65,
+      "valueRange": "10–15",
+      "modifierEffect": "Damage,Physical,Attack30065 Allies in your Presence deal  to (18–26) added Attack Physical Damage",
+      "fullDescription": "Damage,Physical,Attack30065 Allies in your Presence deal (10–15) to (18–26) added Attack Physical Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "300",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "65",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1PhysicalDamage",
+      "family": "PhysicalDamage",
+      "modifierName": "Flaring",
+      "levelRequirement": 75,
+      "valueRange": "12–19",
+      "modifierEffect": "Damage,Physical,Attack20075 Allies in your Presence deal  to (22–32) added Attack Physical Damage",
+      "fullDescription": "Damage,Physical,Attack20075 Allies in your Presence deal (12–19) to (22–32) added Attack Physical Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Physical",
+          "class": "badge bg-primary craftingphysical",
+          "tag": "physical"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "200",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "75",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FireDamage",
+      "family": "FireDamage",
+      "modifierName": "Heated",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Damage,Elemental,Fire,Attack5001 Allies in your Presence deal  to (3–4) added Attack Fire Damage",
+      "fullDescription": "Damage,Elemental,Fire,Attack5001 Allies in your Presence deal (1–2) to (3–4) added Attack Fire Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FireDamage",
+      "family": "FireDamage",
+      "modifierName": "Smouldering",
+      "levelRequirement": 8,
+      "valueRange": "3–5",
+      "modifierEffect": "Damage,Elemental,Fire,Attack5008 Allies in your Presence deal  to (6–9) added Attack Fire Damage",
+      "fullDescription": "Damage,Elemental,Fire,Attack5008 Allies in your Presence deal (3–5) to (6–9) added Attack Fire Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "8",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FireDamage",
+      "family": "FireDamage",
+      "modifierName": "Smoking",
+      "levelRequirement": 16,
+      "valueRange": "6–8",
+      "modifierEffect": "Damage,Elemental,Fire,Attack50016 Allies in your Presence deal  to (10–13) added Attack Fire Damage",
+      "fullDescription": "Damage,Elemental,Fire,Attack50016 Allies in your Presence deal (6–8) to (10–13) added Attack Fire Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "16",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FireDamage",
+      "family": "FireDamage",
+      "modifierName": "Burning",
+      "levelRequirement": 33,
+      "valueRange": "9–11",
+      "modifierEffect": "Damage,Elemental,Fire,Attack50033 Allies in your Presence deal  to (14–17) added Attack Fire Damage",
+      "fullDescription": "Damage,Elemental,Fire,Attack50033 Allies in your Presence deal (9–11) to (14–17) added Attack Fire Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "33",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FireDamage",
+      "family": "FireDamage",
+      "modifierName": "Flaming",
+      "levelRequirement": 46,
+      "valueRange": "12–13",
+      "modifierEffect": "Damage,Elemental,Fire,Attack50046 Allies in your Presence deal  to (18–20) added Attack Fire Damage",
+      "fullDescription": "Damage,Elemental,Fire,Attack50046 Allies in your Presence deal (12–13) to (18–20) added Attack Fire Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "46",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FireDamage",
+      "family": "FireDamage",
+      "modifierName": "Scorching",
+      "levelRequirement": 54,
+      "valueRange": "14–16",
+      "modifierEffect": "Damage,Elemental,Fire,Attack50054 Allies in your Presence deal  to (21–26) added Attack Fire Damage",
+      "fullDescription": "Damage,Elemental,Fire,Attack50054 Allies in your Presence deal (14–16) to (21–26) added Attack Fire Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "54",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FireDamage",
+      "family": "FireDamage",
+      "modifierName": "Incinerating",
+      "levelRequirement": 60,
+      "valueRange": "17–19",
+      "modifierEffect": "Damage,Elemental,Fire,Attack40060 Allies in your Presence deal  to (27–30) added Attack Fire Damage",
+      "fullDescription": "Damage,Elemental,Fire,Attack40060 Allies in your Presence deal (17–19) to (27–30) added Attack Fire Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "400",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FireDamage",
+      "family": "FireDamage",
+      "modifierName": "Blasting",
+      "levelRequirement": 65,
+      "valueRange": "20–24",
+      "modifierEffect": "Damage,Elemental,Fire,Attack30065 Allies in your Presence deal  to (31–38) added Attack Fire Damage",
+      "fullDescription": "Damage,Elemental,Fire,Attack30065 Allies in your Presence deal (20–24) to (31–38) added Attack Fire Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "300",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "65",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1FireDamage",
+      "family": "FireDamage",
+      "modifierName": "Cremating",
+      "levelRequirement": 75,
+      "valueRange": "25–29",
+      "modifierEffect": "Damage,Elemental,Fire,Attack20075 Allies in your Presence deal  to (39–45) added Attack Fire Damage",
+      "fullDescription": "Damage,Elemental,Fire,Attack20075 Allies in your Presence deal (25–29) to (39–45) added Attack Fire Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Fire",
+          "class": "badge bg-primary craftingfire",
+          "tag": "fire"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "200",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "75",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1ColdDamage",
+      "family": "ColdDamage",
+      "modifierName": "Frosted",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Damage,Elemental,Cold,Attack5001 Allies in your Presence deal  to (3–4) added Attack Cold Damage",
+      "fullDescription": "Damage,Elemental,Cold,Attack5001 Allies in your Presence deal (1–2) to (3–4) added Attack Cold Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1ColdDamage",
+      "family": "ColdDamage",
+      "modifierName": "Chilled",
+      "levelRequirement": 8,
+      "valueRange": "3–4",
+      "modifierEffect": "Damage,Elemental,Cold,Attack5008 Allies in your Presence deal  to (5–8) added Attack Cold Damage",
+      "fullDescription": "Damage,Elemental,Cold,Attack5008 Allies in your Presence deal (3–4) to (5–8) added Attack Cold Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "8",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1ColdDamage",
+      "family": "ColdDamage",
+      "modifierName": "Icy",
+      "levelRequirement": 16,
+      "valueRange": "5–6",
+      "modifierEffect": "Damage,Elemental,Cold,Attack50016 Allies in your Presence deal  to (9–11) added Attack Cold Damage",
+      "fullDescription": "Damage,Elemental,Cold,Attack50016 Allies in your Presence deal (5–6) to (9–11) added Attack Cold Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "16",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1ColdDamage",
+      "family": "ColdDamage",
+      "modifierName": "Frigid",
+      "levelRequirement": 33,
+      "valueRange": "7–8",
+      "modifierEffect": "Damage,Elemental,Cold,Attack50033 Allies in your Presence deal  to (12–14) added Attack Cold Damage",
+      "fullDescription": "Damage,Elemental,Cold,Attack50033 Allies in your Presence deal (7–8) to (12–14) added Attack Cold Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "33",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1ColdDamage",
+      "family": "ColdDamage",
+      "modifierName": "Freezing",
+      "levelRequirement": 46,
+      "valueRange": "9–10",
+      "modifierEffect": "Damage,Elemental,Cold,Attack50046 Allies in your Presence deal  to (15–17) added Attack Cold Damage",
+      "fullDescription": "Damage,Elemental,Cold,Attack50046 Allies in your Presence deal (9–10) to (15–17) added Attack Cold Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "46",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1ColdDamage",
+      "family": "ColdDamage",
+      "modifierName": "Frozen",
+      "levelRequirement": 54,
+      "valueRange": "11–13",
+      "modifierEffect": "Damage,Elemental,Cold,Attack50054 Allies in your Presence deal  to (18–21) added Attack Cold Damage",
+      "fullDescription": "Damage,Elemental,Cold,Attack50054 Allies in your Presence deal (11–13) to (18–21) added Attack Cold Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "54",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1ColdDamage",
+      "family": "ColdDamage",
+      "modifierName": "Glaciated",
+      "levelRequirement": 60,
+      "valueRange": "14–15",
+      "modifierEffect": "Damage,Elemental,Cold,Attack40060 Allies in your Presence deal  to (22–24) added Attack Cold Damage",
+      "fullDescription": "Damage,Elemental,Cold,Attack40060 Allies in your Presence deal (14–15) to (22–24) added Attack Cold Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "400",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1ColdDamage",
+      "family": "ColdDamage",
+      "modifierName": "Polar",
+      "levelRequirement": 65,
+      "valueRange": "16–20",
+      "modifierEffect": "Damage,Elemental,Cold,Attack30065 Allies in your Presence deal  to (25–31) added Attack Cold Damage",
+      "fullDescription": "Damage,Elemental,Cold,Attack30065 Allies in your Presence deal (16–20) to (25–31) added Attack Cold Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "300",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "65",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1ColdDamage",
+      "family": "ColdDamage",
+      "modifierName": "Entombing",
+      "levelRequirement": 75,
+      "valueRange": "21–24",
+      "modifierEffect": "Damage,Elemental,Cold,Attack20075 Allies in your Presence deal  to (32–37) added Attack Cold Damage",
+      "fullDescription": "Damage,Elemental,Cold,Attack20075 Allies in your Presence deal (21–24) to (32–37) added Attack Cold Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Cold",
+          "class": "badge bg-primary craftingcold",
+          "tag": "cold"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "200",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "75",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LightningDamage",
+      "family": "LightningDamage",
+      "modifierName": "Humming",
+      "levelRequirement": 1,
+      "valueRange": "5–7",
+      "modifierEffect": "Damage,Elemental,Lightning,Attack5001 Allies in your Presence deal 1 to  added Attack Lightning Damage",
+      "fullDescription": "Damage,Elemental,Lightning,Attack5001 Allies in your Presence deal 1 to (5–7) added Attack Lightning Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LightningDamage",
+      "family": "LightningDamage",
+      "modifierName": "Buzzing",
+      "levelRequirement": 8,
+      "valueRange": "10–15",
+      "modifierEffect": "Damage,Elemental,Lightning,Attack5008 Allies in your Presence deal 1 to  added Attack Lightning Damage",
+      "fullDescription": "Damage,Elemental,Lightning,Attack5008 Allies in your Presence deal 1 to (10–15) added Attack Lightning Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "8",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LightningDamage",
+      "family": "LightningDamage",
+      "modifierName": "Snapping",
+      "levelRequirement": 16,
+      "valueRange": "16–22",
+      "modifierEffect": "Damage,Elemental,Lightning,Attack50016 Allies in your Presence deal 1 to  added Attack Lightning Damage",
+      "fullDescription": "Damage,Elemental,Lightning,Attack50016 Allies in your Presence deal 1 to (16–22) added Attack Lightning Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "16",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LightningDamage",
+      "family": "LightningDamage",
+      "modifierName": "Crackling",
+      "levelRequirement": 33,
+      "valueRange": "23–27",
+      "modifierEffect": "Damage,Elemental,Lightning,Attack50033 Allies in your Presence deal 1 to  added Attack Lightning Damage",
+      "fullDescription": "Damage,Elemental,Lightning,Attack50033 Allies in your Presence deal 1 to (23–27) added Attack Lightning Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "33",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LightningDamage",
+      "family": "LightningDamage",
+      "modifierName": "Sparking",
+      "levelRequirement": 46,
+      "valueRange": "28–32",
+      "modifierEffect": "Damage,Elemental,Lightning,Attack50046 Allies in your Presence deal 1 to  added Attack Lightning Damage",
+      "fullDescription": "Damage,Elemental,Lightning,Attack50046 Allies in your Presence deal 1 to (28–32) added Attack Lightning Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "46",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LightningDamage",
+      "family": "LightningDamage",
+      "modifierName": "Arcing",
+      "levelRequirement": 54,
+      "valueRange": "1–2",
+      "modifierEffect": "Damage,Elemental,Lightning,Attack50054 Allies in your Presence deal  to (33–40) added Attack Lightning Damage",
+      "fullDescription": "Damage,Elemental,Lightning,Attack50054 Allies in your Presence deal (1–2) to (33–40) added Attack Lightning Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "54",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LightningDamage",
+      "family": "LightningDamage",
+      "modifierName": "Shocking",
+      "levelRequirement": 60,
+      "valueRange": "1–2",
+      "modifierEffect": "Damage,Elemental,Lightning,Attack40060 Allies in your Presence deal  to (41–47) added Attack Lightning Damage",
+      "fullDescription": "Damage,Elemental,Lightning,Attack40060 Allies in your Presence deal (1–2) to (41–47) added Attack Lightning Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "400",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LightningDamage",
+      "family": "LightningDamage",
+      "modifierName": "Discharging",
+      "levelRequirement": 65,
+      "valueRange": "1–3",
+      "modifierEffect": "Damage,Elemental,Lightning,Attack30065 Allies in your Presence deal  to (48–59) added Attack Lightning Damage",
+      "fullDescription": "Damage,Elemental,Lightning,Attack30065 Allies in your Presence deal (1–3) to (48–59) added Attack Lightning Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "300",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "65",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LightningDamage",
+      "family": "LightningDamage",
+      "modifierName": "Electrocuting",
+      "levelRequirement": 75,
+      "valueRange": "1–4",
+      "modifierEffect": "Damage,Elemental,Lightning,Attack20075 Allies in your Presence deal  to (60–71) added Attack Lightning Damage",
+      "fullDescription": "Damage,Elemental,Lightning,Attack20075 Allies in your Presence deal (1–4) to (60–71) added Attack Lightning Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Elemental",
+          "class": "badge bg-primary craftingelemental",
+          "tag": "elemental"
+        },
+        {
+          "text": "Lightning",
+          "class": "badge bg-primary craftinglightning",
+          "tag": "lightning"
+        },
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "200",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "75",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1AllDamage",
+      "family": "AllDamage",
+      "modifierName": "Coercive",
+      "levelRequirement": 1,
+      "valueRange": "25–34",
+      "modifierEffect": "Damage10001 Allies in your Presence deal % increased Damage",
+      "fullDescription": "Damage10001 Allies in your Presence deal (25–34)% increased Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1AllDamage",
+      "family": "AllDamage",
+      "modifierName": "Agitative",
+      "levelRequirement": 8,
+      "valueRange": "35–44",
+      "modifierEffect": "Damage10008 Allies in your Presence deal % increased Damage",
+      "fullDescription": "Damage10008 Allies in your Presence deal (35–44)% increased Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "8",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1AllDamage",
+      "family": "AllDamage",
+      "modifierName": "Instigative",
+      "levelRequirement": 16,
+      "valueRange": "45–54",
+      "modifierEffect": "Damage100016 Allies in your Presence deal % increased Damage",
+      "fullDescription": "Damage100016 Allies in your Presence deal (45–54)% increased Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "16",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1AllDamage",
+      "family": "AllDamage",
+      "modifierName": "Provocative",
+      "levelRequirement": 33,
+      "valueRange": "55–64",
+      "modifierEffect": "Damage60033 Allies in your Presence deal % increased Damage",
+      "fullDescription": "Damage60033 Allies in your Presence deal (55–64)% increased Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "600",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "33",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1AllDamage",
+      "family": "AllDamage",
+      "modifierName": "Persuasive",
+      "levelRequirement": 46,
+      "valueRange": "65–74",
+      "modifierEffect": "Damage40046 Allies in your Presence deal % increased Damage",
+      "fullDescription": "Damage40046 Allies in your Presence deal (65–74)% increased Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "400",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "46",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1AllDamage",
+      "family": "AllDamage",
+      "modifierName": "Motivating",
+      "levelRequirement": 60,
+      "valueRange": "75–89",
+      "modifierEffect": "Damage20060 Allies in your Presence deal % increased Damage",
+      "fullDescription": "Damage20060 Allies in your Presence deal (75–89)% increased Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "200",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1AllDamage",
+      "family": "AllDamage",
+      "modifierName": "Inspirational",
+      "levelRequirement": 70,
+      "valueRange": "90–104",
+      "modifierEffect": "Damage10070 Allies in your Presence deal % increased Damage",
+      "fullDescription": "Damage10070 Allies in your Presence deal (90–104)% increased Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "100",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "70",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal1AllDamage",
+      "family": "AllDamage",
+      "modifierName": "Empowering",
+      "levelRequirement": 82,
+      "valueRange": "105–119",
+      "modifierEffect": "Damage5082 Allies in your Presence deal % increased Damage",
+      "fullDescription": "Damage5082 Allies in your Presence deal (105–119)% increased Damage",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "50",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "82",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2IncreaseSocketedGemLevel",
+      "family": "IncreaseSocketedGemLevel",
+      "modifierName": "of the Taskmaster",
+      "levelRequirement": 2,
+      "valueRange": "",
+      "modifierEffect": "Minion,Gem7502 +1 to Level of all Minion Skills",
+      "fullDescription": "Minion,Gem7502 +1 to Level of all Minion Skills",
+      "badges": [
+        {
+          "text": "Minion",
+          "class": "badge bg-primary craftingminion",
+          "tag": "minion"
+        },
+        {
+          "text": "Gem",
+          "class": "badge bg-primary craftinggem",
+          "tag": "gem"
+        },
+        {
+          "text": "750",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "2",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2IncreaseSocketedGemLevel",
+      "family": "IncreaseSocketedGemLevel",
+      "modifierName": "of the Despot",
+      "levelRequirement": 25,
+      "valueRange": "",
+      "modifierEffect": "Minion,Gem50025 +2 to Level of all Minion Skills",
+      "fullDescription": "Minion,Gem50025 +2 to Level of all Minion Skills",
+      "badges": [
+        {
+          "text": "Minion",
+          "class": "badge bg-primary craftingminion",
+          "tag": "minion"
+        },
+        {
+          "text": "Gem",
+          "class": "badge bg-primary craftinggem",
+          "tag": "gem"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "25",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2IncreaseSocketedGemLevel",
+      "family": "IncreaseSocketedGemLevel",
+      "modifierName": "of the Overseer",
+      "levelRequirement": 55,
+      "valueRange": "",
+      "modifierEffect": "Minion,Gem25055 +3 to Level of all Minion Skills",
+      "fullDescription": "Minion,Gem25055 +3 to Level of all Minion Skills",
+      "badges": [
+        {
+          "text": "Minion",
+          "class": "badge bg-primary craftingminion",
+          "tag": "minion"
+        },
+        {
+          "text": "Gem",
+          "class": "badge bg-primary craftinggem",
+          "tag": "gem"
+        },
+        {
+          "text": "250",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "55",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2IncreaseSocketedGemLevel",
+      "family": "IncreaseSocketedGemLevel",
+      "modifierName": "of the Slavedriver",
+      "levelRequirement": 78,
+      "valueRange": "",
+      "modifierEffect": "Minion,Gem10078 +4 to Level of all Minion Skills",
+      "fullDescription": "Minion,Gem10078 +4 to Level of all Minion Skills",
+      "badges": [
+        {
+          "text": "Minion",
+          "class": "badge bg-primary craftingminion",
+          "tag": "minion"
+        },
+        {
+          "text": "Gem",
+          "class": "badge bg-primary craftinggem",
+          "tag": "gem"
+        },
+        {
+          "text": "100",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "78",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of the Newt",
+      "levelRequirement": 1,
+      "valueRange": "1–2",
+      "modifierEffect": "Life10001 Allies in your Presence Regenerate  Life per second",
+      "fullDescription": "Life10001 Allies in your Presence Regenerate (1–2) Life per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of the Lizard",
+      "levelRequirement": 5,
+      "valueRange": "2.1–3",
+      "modifierEffect": "Life10005 Allies in your Presence Regenerate  Life per second",
+      "fullDescription": "Life10005 Allies in your Presence Regenerate (2.1–3) Life per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "5",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of the Flatworm",
+      "levelRequirement": 11,
+      "valueRange": "3.1–4",
+      "modifierEffect": "Life100011 Allies in your Presence Regenerate  Life per second",
+      "fullDescription": "Life100011 Allies in your Presence Regenerate (3.1–4) Life per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "11",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of the Starfish",
+      "levelRequirement": 17,
+      "valueRange": "4.1–6",
+      "modifierEffect": "Life100017 Allies in your Presence Regenerate  Life per second",
+      "fullDescription": "Life100017 Allies in your Presence Regenerate (4.1–6) Life per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "17",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of the Hydra",
+      "levelRequirement": 26,
+      "valueRange": "6.1–9",
+      "modifierEffect": "Life100026 Allies in your Presence Regenerate  Life per second",
+      "fullDescription": "Life100026 Allies in your Presence Regenerate (6.1–9) Life per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "26",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of the Troll",
+      "levelRequirement": 35,
+      "valueRange": "9.1–13",
+      "modifierEffect": "Life100035 Allies in your Presence Regenerate  Life per second",
+      "fullDescription": "Life100035 Allies in your Presence Regenerate (9.1–13) Life per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "35",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of Convalescence",
+      "levelRequirement": 47,
+      "valueRange": "13.1–18",
+      "modifierEffect": "Life100047 Allies in your Presence Regenerate  Life per second",
+      "fullDescription": "Life100047 Allies in your Presence Regenerate (13.1–18) Life per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "47",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of Recuperation",
+      "levelRequirement": 58,
+      "valueRange": "18.1–23",
+      "modifierEffect": "Life100058 Allies in your Presence Regenerate  Life per second",
+      "fullDescription": "Life100058 Allies in your Presence Regenerate (18.1–23) Life per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "58",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of Resurgence",
+      "levelRequirement": 68,
+      "valueRange": "23.1–29",
+      "modifierEffect": "Life100068 Allies in your Presence Regenerate  Life per second",
+      "fullDescription": "Life100068 Allies in your Presence Regenerate (23.1–29) Life per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "68",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LifeRegeneration",
+      "family": "LifeRegeneration",
+      "modifierName": "of Immortality",
+      "levelRequirement": 75,
+      "valueRange": "29.1–33",
+      "modifierEffect": "Life100075 Allies in your Presence Regenerate  Life per second",
+      "fullDescription": "Life100075 Allies in your Presence Regenerate (29.1–33) Life per second",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "75",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ManaRegeneration",
+      "family": "ManaRegeneration",
+      "modifierName": "of Excitement",
+      "levelRequirement": 1,
+      "valueRange": "10–19",
+      "modifierEffect": "Mana10001 % increased Mana Regeneration Rate",
+      "fullDescription": "Mana10001 (10–19)% increased Mana Regeneration Rate",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ManaRegeneration",
+      "family": "ManaRegeneration",
+      "modifierName": "of Joy",
+      "levelRequirement": 18,
+      "valueRange": "20–29",
+      "modifierEffect": "Mana100018 % increased Mana Regeneration Rate",
+      "fullDescription": "Mana100018 (20–29)% increased Mana Regeneration Rate",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "18",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ManaRegeneration",
+      "family": "ManaRegeneration",
+      "modifierName": "of Elation",
+      "levelRequirement": 29,
+      "valueRange": "30–39",
+      "modifierEffect": "Mana100029 % increased Mana Regeneration Rate",
+      "fullDescription": "Mana100029 (30–39)% increased Mana Regeneration Rate",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "29",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ManaRegeneration",
+      "family": "ManaRegeneration",
+      "modifierName": "of Bliss",
+      "levelRequirement": 42,
+      "valueRange": "40–49",
+      "modifierEffect": "Mana100042 % increased Mana Regeneration Rate",
+      "fullDescription": "Mana100042 (40–49)% increased Mana Regeneration Rate",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "42",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ManaRegeneration",
+      "family": "ManaRegeneration",
+      "modifierName": "of Euphoria",
+      "levelRequirement": 55,
+      "valueRange": "50–59",
+      "modifierEffect": "Mana100055 % increased Mana Regeneration Rate",
+      "fullDescription": "Mana100055 (50–59)% increased Mana Regeneration Rate",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "55",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2ManaRegeneration",
+      "family": "ManaRegeneration",
+      "modifierName": "of Nirvana",
+      "levelRequirement": 79,
+      "valueRange": "60–69",
+      "modifierEffect": "Mana100079 % increased Mana Regeneration Rate",
+      "fullDescription": "Mana100079 (60–69)% increased Mana Regeneration Rate",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "79",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2IncreasedAttackSpeed",
+      "family": "IncreasedAttackSpeed",
+      "modifierName": "of Skill",
+      "levelRequirement": 5,
+      "valueRange": "5–7",
+      "modifierEffect": "Attack,Speed10005 Allies in your Presence have % increased Attack Speed",
+      "fullDescription": "Attack,Speed10005 Allies in your Presence have (5–7)% increased Attack Speed",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "5",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2IncreasedAttackSpeed",
+      "family": "IncreasedAttackSpeed",
+      "modifierName": "of Ease",
+      "levelRequirement": 20,
+      "valueRange": "8–10",
+      "modifierEffect": "Attack,Speed100020 Allies in your Presence have % increased Attack Speed",
+      "fullDescription": "Attack,Speed100020 Allies in your Presence have (8–10)% increased Attack Speed",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "20",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2IncreasedAttackSpeed",
+      "family": "IncreasedAttackSpeed",
+      "modifierName": "of Mastery",
+      "levelRequirement": 35,
+      "valueRange": "11–13",
+      "modifierEffect": "Attack,Speed100035 Allies in your Presence have % increased Attack Speed",
+      "fullDescription": "Attack,Speed100035 Allies in your Presence have (11–13)% increased Attack Speed",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "35",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2IncreasedAttackSpeed",
+      "family": "IncreasedAttackSpeed",
+      "modifierName": "of Renown",
+      "levelRequirement": 55,
+      "valueRange": "14–16",
+      "modifierEffect": "Attack,Speed100055 Allies in your Presence have % increased Attack Speed",
+      "fullDescription": "Attack,Speed100055 Allies in your Presence have (14–16)% increased Attack Speed",
+      "badges": [
+        {
+          "text": "Attack",
+          "class": "badge bg-primary craftingattack",
+          "tag": "attack"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "55",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2IncreasedCastSpeed",
+      "family": "IncreasedCastSpeed",
+      "modifierName": "of Talent",
+      "levelRequirement": 6,
+      "valueRange": "5–8",
+      "modifierEffect": "Caster,Speed10006 Allies in your Presence have % increased Cast Speed",
+      "fullDescription": "Caster,Speed10006 Allies in your Presence have (5–8)% increased Cast Speed",
+      "badges": [
+        {
+          "text": "Caster",
+          "class": "badge bg-primary craftingcaster",
+          "tag": "caster"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "6",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2IncreasedCastSpeed",
+      "family": "IncreasedCastSpeed",
+      "modifierName": "of Nimbleness",
+      "levelRequirement": 21,
+      "valueRange": "9–12",
+      "modifierEffect": "Caster,Speed100021 Allies in your Presence have % increased Cast Speed",
+      "fullDescription": "Caster,Speed100021 Allies in your Presence have (9–12)% increased Cast Speed",
+      "badges": [
+        {
+          "text": "Caster",
+          "class": "badge bg-primary craftingcaster",
+          "tag": "caster"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "21",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2IncreasedCastSpeed",
+      "family": "IncreasedCastSpeed",
+      "modifierName": "of Expertise",
+      "levelRequirement": 36,
+      "valueRange": "13–16",
+      "modifierEffect": "Caster,Speed100036 Allies in your Presence have % increased Cast Speed",
+      "fullDescription": "Caster,Speed100036 Allies in your Presence have (13–16)% increased Cast Speed",
+      "badges": [
+        {
+          "text": "Caster",
+          "class": "badge bg-primary craftingcaster",
+          "tag": "caster"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "36",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2IncreasedCastSpeed",
+      "family": "IncreasedCastSpeed",
+      "modifierName": "of Sortilege",
+      "levelRequirement": 56,
+      "valueRange": "17–20",
+      "modifierEffect": "Caster,Speed100056 Allies in your Presence have % increased Cast Speed",
+      "fullDescription": "Caster,Speed100056 Allies in your Presence have (17–20)% increased Cast Speed",
+      "badges": [
+        {
+          "text": "Caster",
+          "class": "badge bg-primary craftingcaster",
+          "tag": "caster"
+        },
+        {
+          "text": "Speed",
+          "class": "badge bg-primary craftingspeed",
+          "tag": "speed"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "56",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CriticalStrikeChanceIncrease",
+      "family": "CriticalStrikeChanceIncrease",
+      "modifierName": "of Menace",
+      "levelRequirement": 11,
+      "valueRange": "10–14",
+      "modifierEffect": "Critical100011 Allies in your Presence have % increased Critical Hit Chance",
+      "fullDescription": "Critical100011 Allies in your Presence have (10–14)% increased Critical Hit Chance",
+      "badges": [
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcritical",
+          "tag": "critical"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "11",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CriticalStrikeChanceIncrease",
+      "family": "CriticalStrikeChanceIncrease",
+      "modifierName": "of Havoc",
+      "levelRequirement": 21,
+      "valueRange": "15–19",
+      "modifierEffect": "Critical100021 Allies in your Presence have % increased Critical Hit Chance",
+      "fullDescription": "Critical100021 Allies in your Presence have (15–19)% increased Critical Hit Chance",
+      "badges": [
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcritical",
+          "tag": "critical"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "21",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CriticalStrikeChanceIncrease",
+      "family": "CriticalStrikeChanceIncrease",
+      "modifierName": "of Disaster",
+      "levelRequirement": 28,
+      "valueRange": "20–24",
+      "modifierEffect": "Critical100028 Allies in your Presence have % increased Critical Hit Chance",
+      "fullDescription": "Critical100028 Allies in your Presence have (20–24)% increased Critical Hit Chance",
+      "badges": [
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcritical",
+          "tag": "critical"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "28",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CriticalStrikeChanceIncrease",
+      "family": "CriticalStrikeChanceIncrease",
+      "modifierName": "of Calamity",
+      "levelRequirement": 41,
+      "valueRange": "25–29",
+      "modifierEffect": "Critical50041 Allies in your Presence have % increased Critical Hit Chance",
+      "fullDescription": "Critical50041 Allies in your Presence have (25–29)% increased Critical Hit Chance",
+      "badges": [
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcritical",
+          "tag": "critical"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "41",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CriticalStrikeChanceIncrease",
+      "family": "CriticalStrikeChanceIncrease",
+      "modifierName": "of Ruin",
+      "levelRequirement": 59,
+      "valueRange": "30–34",
+      "modifierEffect": "Critical25059 Allies in your Presence have % increased Critical Hit Chance",
+      "fullDescription": "Critical25059 Allies in your Presence have (30–34)% increased Critical Hit Chance",
+      "badges": [
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcritical",
+          "tag": "critical"
+        },
+        {
+          "text": "250",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "59",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CriticalStrikeChanceIncrease",
+      "family": "CriticalStrikeChanceIncrease",
+      "modifierName": "of Unmaking",
+      "levelRequirement": 76,
+      "valueRange": "35–38",
+      "modifierEffect": "Critical12576 Allies in your Presence have % increased Critical Hit Chance",
+      "fullDescription": "Critical12576 Allies in your Presence have (35–38)% increased Critical Hit Chance",
+      "badges": [
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcritical",
+          "tag": "critical"
+        },
+        {
+          "text": "125",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "76",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CriticalStrikeMultiplier",
+      "family": "CriticalStrikeMultiplier",
+      "modifierName": "of Ire",
+      "levelRequirement": 8,
+      "valueRange": "10–14",
+      "modifierEffect": "Damage,Critical10008 Allies in your Presence have % increased Critical Damage Bonus",
+      "fullDescription": "Damage,Critical10008 Allies in your Presence have (10–14)% increased Critical Damage Bonus",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcritical",
+          "tag": "critical"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "8",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CriticalStrikeMultiplier",
+      "family": "CriticalStrikeMultiplier",
+      "modifierName": "of Anger",
+      "levelRequirement": 21,
+      "valueRange": "15–19",
+      "modifierEffect": "Damage,Critical100021 Allies in your Presence have % increased Critical Damage Bonus",
+      "fullDescription": "Damage,Critical100021 Allies in your Presence have (15–19)% increased Critical Damage Bonus",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcritical",
+          "tag": "critical"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "21",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CriticalStrikeMultiplier",
+      "family": "CriticalStrikeMultiplier",
+      "modifierName": "of Rage",
+      "levelRequirement": 30,
+      "valueRange": "20–24",
+      "modifierEffect": "Damage,Critical100030 Allies in your Presence have % increased Critical Damage Bonus",
+      "fullDescription": "Damage,Critical100030 Allies in your Presence have (20–24)% increased Critical Damage Bonus",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcritical",
+          "tag": "critical"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "30",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CriticalStrikeMultiplier",
+      "family": "CriticalStrikeMultiplier",
+      "modifierName": "of Fury",
+      "levelRequirement": 44,
+      "valueRange": "25–29",
+      "modifierEffect": "Damage,Critical50044 Allies in your Presence have % increased Critical Damage Bonus",
+      "fullDescription": "Damage,Critical50044 Allies in your Presence have (25–29)% increased Critical Damage Bonus",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcritical",
+          "tag": "critical"
+        },
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "44",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CriticalStrikeMultiplier",
+      "family": "CriticalStrikeMultiplier",
+      "modifierName": "of Ferocity",
+      "levelRequirement": 59,
+      "valueRange": "30–34",
+      "modifierEffect": "Damage,Critical25059 Allies in your Presence have % increased Critical Damage Bonus",
+      "fullDescription": "Damage,Critical25059 Allies in your Presence have (30–34)% increased Critical Damage Bonus",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcritical",
+          "tag": "critical"
+        },
+        {
+          "text": "250",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "59",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2CriticalStrikeMultiplier",
+      "family": "CriticalStrikeMultiplier",
+      "modifierName": "of Destruction",
+      "levelRequirement": 73,
+      "valueRange": "35–39",
+      "modifierEffect": "Damage,Critical12573 Allies in your Presence have % increased Critical Damage Bonus",
+      "fullDescription": "Damage,Critical12573 Allies in your Presence have (35–39)% increased Critical Damage Bonus",
+      "badges": [
+        {
+          "text": "Damage",
+          "class": "badge bg-primary craftingdamage",
+          "tag": "damage"
+        },
+        {
+          "text": "Critical",
+          "class": "badge bg-primary craftingcritical",
+          "tag": "critical"
+        },
+        {
+          "text": "125",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "73",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LightRadiusAndManaRegeneration",
+      "family": "LightRadiusAndManaRegeneration",
+      "modifierName": "of Warmth",
+      "levelRequirement": 8,
+      "valueRange": "8–12",
+      "modifierEffect": "Mana10008 % increased Mana Regeneration Rate5% increased Light Radius",
+      "fullDescription": "Mana10008 (8–12)% increased Mana Regeneration Rate5% increased Light Radius",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "8",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LightRadiusAndManaRegeneration",
+      "family": "LightRadiusAndManaRegeneration",
+      "modifierName": "of Kindling",
+      "levelRequirement": 15,
+      "valueRange": "13–17",
+      "modifierEffect": "Mana100015 % increased Mana Regeneration Rate10% increased Light Radius",
+      "fullDescription": "Mana100015 (13–17)% increased Mana Regeneration Rate10% increased Light Radius",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "15",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.106Z"
+    },
+    {
+      "modalId": "collapseOnenormal2LightRadiusAndManaRegeneration",
+      "family": "LightRadiusAndManaRegeneration",
+      "modifierName": "of the Hearth",
+      "levelRequirement": 30,
+      "valueRange": "18–22",
+      "modifierEffect": "Mana100030 % increased Mana Regeneration Rate15% increased Light Radius",
+      "fullDescription": "Mana100030 (18–22)% increased Mana Regeneration Rate15% increased Light Radius",
+      "badges": [
+        {
+          "text": "Mana",
+          "class": "badge bg-primary craftingmana",
+          "tag": "mana"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "30",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LocalIncreasedSpiritPercent",
+      "family": "LocalIncreasedSpiritPercent",
+      "modifierName": "Lord's",
+      "levelRequirement": 1,
+      "valueRange": "30–36",
+      "modifierEffect": "10001 % increased Spirit",
+      "fullDescription": "10001 (30–36)% increased Spirit",
+      "badges": [
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "1",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LocalIncreasedSpiritPercent",
+      "family": "LocalIncreasedSpiritPercent",
+      "modifierName": "Baron's",
+      "levelRequirement": 8,
+      "valueRange": "27–32",
+      "modifierEffect": "10008 % increased Spirit",
+      "fullDescription": "10008 (27–32)% increased Spirit",
+      "badges": [
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "8",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LocalIncreasedSpiritPercent",
+      "family": "LocalIncreasedSpiritPercent",
+      "modifierName": "Viscount's",
+      "levelRequirement": 16,
+      "valueRange": "33–38",
+      "modifierEffect": "100016 % increased Spirit",
+      "fullDescription": "100016 (33–38)% increased Spirit",
+      "badges": [
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "16",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LocalIncreasedSpiritPercent",
+      "family": "LocalIncreasedSpiritPercent",
+      "modifierName": "Marquess'",
+      "levelRequirement": 33,
+      "valueRange": "39–44",
+      "modifierEffect": "60033 % increased Spirit",
+      "fullDescription": "60033 (39–44)% increased Spirit",
+      "badges": [
+        {
+          "text": "600",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "33",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LocalIncreasedSpiritPercent",
+      "family": "LocalIncreasedSpiritPercent",
+      "modifierName": "Count's",
+      "levelRequirement": 46,
+      "valueRange": "45–50",
+      "modifierEffect": "40046 % increased Spirit",
+      "fullDescription": "40046 (45–50)% increased Spirit",
+      "badges": [
+        {
+          "text": "400",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "46",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LocalIncreasedSpiritPercent",
+      "family": "LocalIncreasedSpiritPercent",
+      "modifierName": "Duke's",
+      "levelRequirement": 60,
+      "valueRange": "51–55",
+      "modifierEffect": "20060 % increased Spirit",
+      "fullDescription": "20060 (51–55)% increased Spirit",
+      "badges": [
+        {
+          "text": "200",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "60",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LocalIncreasedSpiritPercent",
+      "family": "LocalIncreasedSpiritPercent",
+      "modifierName": "Prince's",
+      "levelRequirement": 75,
+      "valueRange": "56–60",
+      "modifierEffect": "10075 % increased Spirit",
+      "fullDescription": "10075 (56–60)% increased Spirit",
+      "badges": [
+        {
+          "text": "100",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "75",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LocalIncreasedSpiritPercent",
+      "family": "LocalIncreasedSpiritPercent",
+      "modifierName": "King's",
+      "levelRequirement": 82,
+      "valueRange": "61–65",
+      "modifierEffect": "5082 % increased Spirit",
+      "fullDescription": "5082 (61–65)% increased Spirit",
+      "badges": [
+        {
+          "text": "50",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "82",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LocalIncreasedSpiritAndMana",
+      "family": "LocalIncreasedSpiritAndMana",
+      "modifierName": "Advisor's",
+      "levelRequirement": 2,
+      "valueRange": "10–14",
+      "modifierEffect": "10002 % increased Spirit+(17–20) to maximum Mana",
+      "fullDescription": "10002 (10–14)% increased Spirit+(17–20) to maximum Mana",
+      "badges": [
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "2",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LocalIncreasedSpiritAndMana",
+      "family": "LocalIncreasedSpiritAndMana",
+      "modifierName": "Counselor's",
+      "levelRequirement": 11,
+      "valueRange": "15–18",
+      "modifierEffect": "100011 % increased Spirit+(21–24) to maximum Mana",
+      "fullDescription": "100011 (15–18)% increased Spirit+(21–24) to maximum Mana",
+      "badges": [
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "11",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LocalIncreasedSpiritAndMana",
+      "family": "LocalIncreasedSpiritAndMana",
+      "modifierName": "Emissary's",
+      "levelRequirement": 26,
+      "valueRange": "19–22",
+      "modifierEffect": "100026 % increased Spirit+(25–28) to maximum Mana",
+      "fullDescription": "100026 (19–22)% increased Spirit+(25–28) to maximum Mana",
+      "badges": [
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "26",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LocalIncreasedSpiritAndMana",
+      "family": "LocalIncreasedSpiritAndMana",
+      "modifierName": "Minister's",
+      "levelRequirement": 36,
+      "valueRange": "23–26",
+      "modifierEffect": "60036 % increased Spirit+(29–33) to maximum Mana",
+      "fullDescription": "60036 (23–26)% increased Spirit+(29–33) to maximum Mana",
+      "badges": [
+        {
+          "text": "600",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "36",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LocalIncreasedSpiritAndMana",
+      "family": "LocalIncreasedSpiritAndMana",
+      "modifierName": "Envoy's",
+      "levelRequirement": 48,
+      "valueRange": "27–30",
+      "modifierEffect": "40048 % increased Spirit+(34–37) to maximum Mana",
+      "fullDescription": "40048 (27–30)% increased Spirit+(34–37) to maximum Mana",
+      "badges": [
+        {
+          "text": "400",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "48",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LocalIncreasedSpiritAndMana",
+      "family": "LocalIncreasedSpiritAndMana",
+      "modifierName": "Diplomat's",
+      "levelRequirement": 58,
+      "valueRange": "31–34",
+      "modifierEffect": "20058 % increased Spirit+(38–41) to maximum Mana",
+      "fullDescription": "20058 (31–34)% increased Spirit+(38–41) to maximum Mana",
+      "badges": [
+        {
+          "text": "200",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "58",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal1LocalIncreasedSpiritAndMana",
+      "family": "LocalIncreasedSpiritAndMana",
+      "modifierName": "Chancellor's",
+      "levelRequirement": 70,
+      "valueRange": "35–38",
+      "modifierEffect": "10070 % increased Spirit+(42–45) to maximum Mana",
+      "fullDescription": "10070 (35–38)% increased Spirit+(42–45) to maximum Mana",
+      "badges": [
+        {
+          "text": "100",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "70",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal2PresenceRadius",
+      "family": "PresenceRadius",
+      "modifierName": "of Direction",
+      "levelRequirement": 23,
+      "valueRange": "36–45",
+      "modifierEffect": "50023 % increased Presence Area of Effect",
+      "fullDescription": "50023 (36–45)% increased Presence Area of Effect",
+      "badges": [
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "23",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal2PresenceRadius",
+      "family": "PresenceRadius",
+      "modifierName": "of Outreach",
+      "levelRequirement": 40,
+      "valueRange": "46–55",
+      "modifierEffect": "50040 % increased Presence Area of Effect",
+      "fullDescription": "50040 (46–55)% increased Presence Area of Effect",
+      "badges": [
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "40",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal2PresenceRadius",
+      "family": "PresenceRadius",
+      "modifierName": "of Guidance",
+      "levelRequirement": 56,
+      "valueRange": "56–65",
+      "modifierEffect": "50056 % increased Presence Area of Effect",
+      "fullDescription": "50056 (56–65)% increased Presence Area of Effect",
+      "badges": [
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "56",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal2PresenceRadius",
+      "family": "PresenceRadius",
+      "modifierName": "of Influence",
+      "levelRequirement": 72,
+      "valueRange": "66–80",
+      "modifierEffect": "50072 % increased Presence Area of Effect",
+      "fullDescription": "50072 (66–80)% increased Presence Area of Effect",
+      "badges": [
+        {
+          "text": "500",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "72",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MinionLife",
+      "family": "MinionLife",
+      "modifierName": "of the Mentor",
+      "levelRequirement": 2,
+      "valueRange": "21–25",
+      "modifierEffect": "Life,Minion10002 Minions have % increased maximum Life",
+      "fullDescription": "Life,Minion10002 Minions have (21–25)% increased maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary craftingminion",
+          "tag": "minion"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "2",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MinionLife",
+      "family": "MinionLife",
+      "modifierName": "of the Tutor",
+      "levelRequirement": 16,
+      "valueRange": "26–30",
+      "modifierEffect": "Life,Minion100016 Minions have % increased maximum Life",
+      "fullDescription": "Life,Minion100016 Minions have (26–30)% increased maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary craftingminion",
+          "tag": "minion"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "16",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MinionLife",
+      "family": "MinionLife",
+      "modifierName": "of the Director",
+      "levelRequirement": 32,
+      "valueRange": "31–35",
+      "modifierEffect": "Life,Minion100032 Minions have % increased maximum Life",
+      "fullDescription": "Life,Minion100032 Minions have (31–35)% increased maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary craftingminion",
+          "tag": "minion"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "32",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MinionLife",
+      "family": "MinionLife",
+      "modifierName": "of the Headmaster",
+      "levelRequirement": 48,
+      "valueRange": "36–40",
+      "modifierEffect": "Life,Minion100048 Minions have % increased maximum Life",
+      "fullDescription": "Life,Minion100048 Minions have (36–40)% increased maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary craftingminion",
+          "tag": "minion"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "48",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MinionLife",
+      "family": "MinionLife",
+      "modifierName": "of the Administrator",
+      "levelRequirement": 64,
+      "valueRange": "41–45",
+      "modifierEffect": "Life,Minion100064 Minions have % increased maximum Life",
+      "fullDescription": "Life,Minion100064 Minions have (41–45)% increased maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary craftingminion",
+          "tag": "minion"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "64",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    },
+    {
+      "modalId": "collapseOnenormal2MinionLife",
+      "family": "MinionLife",
+      "modifierName": "of the Rector",
+      "levelRequirement": 80,
+      "valueRange": "46–50",
+      "modifierEffect": "Life,Minion100080 Minions have % increased maximum Life",
+      "fullDescription": "Life,Minion100080 Minions have (46–50)% increased maximum Life",
+      "badges": [
+        {
+          "text": "Life",
+          "class": "badge bg-primary craftinglife",
+          "tag": "life"
+        },
+        {
+          "text": "Minion",
+          "class": "badge bg-primary craftingminion",
+          "tag": "minion"
+        },
+        {
+          "text": "1000",
+          "class": "badge rounded-pill bg-danger",
+          "tag": ""
+        },
+        {
+          "text": "80",
+          "class": "d-none badge rounded-pill bg-secondary",
+          "tag": ""
+        }
+      ],
+      "url": "https://poe2db.tw/us/Sceptres#ModifiersCalc",
+      "scrapedAt": "2025-09-18T10:02:45.107Z"
+    }
+  ]
+}
